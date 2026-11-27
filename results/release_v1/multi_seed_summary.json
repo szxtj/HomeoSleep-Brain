@@ -1,0 +1,475 @@
+{
+  "requested_seeds": [
+    42,
+    137,
+    2026
+  ],
+  "core_exp1_v3_meta_rsi_2b": {
+    "control_static_bad": {
+      "seeds_completed": [
+        42,
+        137,
+        2026
+      ],
+      "per_seed": [
+        {
+          "seed": 42,
+          "direct_recall_pct": 52.86,
+          "cross_domain_pct": 31.43,
+          "retention_mcq_pct": 84.0,
+          "sleep_cycles": 2,
+          "dream_candidates": 24,
+          "dream_accepted": 9,
+          "incomplete_cot_count": 1,
+          "incomplete_cot_pct": 4.17,
+          "final_phi": {
+            "theta_fatigue": 0.85,
+            "lambda_kl": 0.05,
+            "nrem_epochs": 4,
+            "t_dream": 1.05
+          },
+          "peak_vram_gb": 3.198
+        },
+        {
+          "seed": 137,
+          "direct_recall_pct": 57.14,
+          "cross_domain_pct": 28.57,
+          "retention_mcq_pct": 82.0,
+          "sleep_cycles": 2,
+          "dream_candidates": 24,
+          "dream_accepted": 9,
+          "incomplete_cot_count": 2,
+          "incomplete_cot_pct": 8.33,
+          "final_phi": {
+            "theta_fatigue": 0.85,
+            "lambda_kl": 0.05,
+            "nrem_epochs": 4,
+            "t_dream": 1.05
+          },
+          "peak_vram_gb": 3.146
+        },
+        {
+          "seed": 2026,
+          "direct_recall_pct": 70.0,
+          "cross_domain_pct": 22.86,
+          "retention_mcq_pct": 78.0,
+          "sleep_cycles": 3,
+          "dream_candidates": 36,
+          "dream_accepted": 12,
+          "incomplete_cot_count": 5,
+          "incomplete_cot_pct": 13.89,
+          "final_phi": {
+            "theta_fatigue": 0.85,
+            "lambda_kl": 0.05,
+            "nrem_epochs": 4,
+            "t_dream": 1.05
+          },
+          "peak_vram_gb": 3.146
+        }
+      ],
+      "stats": {
+        "direct_recall_pct": {
+          "n": 3,
+          "mean": 60.0,
+          "std": 8.92,
+          "values": [
+            52.86,
+            57.14,
+            70.0
+          ]
+        },
+        "cross_domain_pct": {
+          "n": 3,
+          "mean": 27.62,
+          "std": 4.36,
+          "values": [
+            31.43,
+            28.57,
+            22.86
+          ]
+        },
+        "retention_mcq_pct": {
+          "n": 3,
+          "mean": 81.33,
+          "std": 3.06,
+          "values": [
+            84.0,
+            82.0,
+            78.0
+          ]
+        },
+        "incomplete_cot_pct": {
+          "n": 3,
+          "mean": 8.8,
+          "std": 4.88,
+          "values": [
+            4.17,
+            8.33,
+            13.89
+          ]
+        },
+        "sleep_cycles": {
+          "n": 3,
+          "mean": 2.33,
+          "std": 0.58,
+          "values": [
+            2.0,
+            2.0,
+            3.0
+          ]
+        },
+        "final_phi": {
+          "theta_fatigue": {
+            "n": 3,
+            "mean": 0.85,
+            "std": 0.0,
+            "values": [
+              0.85,
+              0.85,
+              0.85
+            ]
+          },
+          "lambda_kl": {
+            "n": 3,
+            "mean": 0.05,
+            "std": 0.0,
+            "values": [
+              0.05,
+              0.05,
+              0.05
+            ]
+          },
+          "nrem_epochs": {
+            "n": 3,
+            "mean": 4.0,
+            "std": 0.0,
+            "values": [
+              4.0,
+              4.0,
+              4.0
+            ]
+          },
+          "t_dream": {
+            "n": 3,
+            "mean": 1.05,
+            "std": 0.0,
+            "values": [
+              1.05,
+              1.05,
+              1.05
+            ]
+          }
+        }
+      }
+    },
+    "ours_v3_meta_bad": {
+      "seeds_completed": [
+        42,
+        137,
+        2026
+      ],
+      "per_seed": [
+        {
+          "seed": 42,
+          "direct_recall_pct": 65.71,
+          "cross_domain_pct": 40.0,
+          "retention_mcq_pct": 88.0,
+          "sleep_cycles": 3,
+          "dream_candidates": 36,
+          "dream_accepted": 15,
+          "incomplete_cot_count": 0,
+          "incomplete_cot_pct": 0.0,
+          "final_phi": {
+            "theta_fatigue": 0.76,
+            "lambda_kl": 0.05,
+            "nrem_epochs": 8,
+            "t_dream": 0.591
+          },
+          "peak_vram_gb": 3.22
+        },
+        {
+          "seed": 137,
+          "direct_recall_pct": 70.0,
+          "cross_domain_pct": 34.29,
+          "retention_mcq_pct": 76.0,
+          "sleep_cycles": 3,
+          "dream_candidates": 36,
+          "dream_accepted": 13,
+          "incomplete_cot_count": 2,
+          "incomplete_cot_pct": 5.56,
+          "final_phi": {
+            "theta_fatigue": 0.71,
+            "lambda_kl": 0.05,
+            "nrem_epochs": 8,
+            "t_dream": 0.591
+          },
+          "peak_vram_gb": 3.146
+        },
+        {
+          "seed": 2026,
+          "direct_recall_pct": 72.86,
+          "cross_domain_pct": 40.0,
+          "retention_mcq_pct": 80.0,
+          "sleep_cycles": 4,
+          "dream_candidates": 48,
+          "dream_accepted": 22,
+          "incomplete_cot_count": 4,
+          "incomplete_cot_pct": 8.33,
+          "final_phi": {
+            "theta_fatigue": 0.74,
+            "lambda_kl": 0.15,
+            "nrem_epochs": 6,
+            "t_dream": 0.3564
+          },
+          "peak_vram_gb": 3.22
+        }
+      ],
+      "stats": {
+        "direct_recall_pct": {
+          "n": 3,
+          "mean": 69.52,
+          "std": 3.6,
+          "values": [
+            65.71,
+            70.0,
+            72.86
+          ]
+        },
+        "cross_domain_pct": {
+          "n": 3,
+          "mean": 38.1,
+          "std": 3.3,
+          "values": [
+            40.0,
+            34.29,
+            40.0
+          ]
+        },
+        "retention_mcq_pct": {
+          "n": 3,
+          "mean": 81.33,
+          "std": 6.11,
+          "values": [
+            88.0,
+            76.0,
+            80.0
+          ]
+        },
+        "incomplete_cot_pct": {
+          "n": 3,
+          "mean": 4.63,
+          "std": 4.24,
+          "values": [
+            0.0,
+            5.56,
+            8.33
+          ]
+        },
+        "sleep_cycles": {
+          "n": 3,
+          "mean": 3.33,
+          "std": 0.58,
+          "values": [
+            3.0,
+            3.0,
+            4.0
+          ]
+        },
+        "final_phi": {
+          "theta_fatigue": {
+            "n": 3,
+            "mean": 0.74,
+            "std": 0.03,
+            "values": [
+              0.76,
+              0.71,
+              0.74
+            ]
+          },
+          "lambda_kl": {
+            "n": 3,
+            "mean": 0.08,
+            "std": 0.06,
+            "values": [
+              0.05,
+              0.05,
+              0.15
+            ]
+          },
+          "nrem_epochs": {
+            "n": 3,
+            "mean": 7.33,
+            "std": 1.15,
+            "values": [
+              8.0,
+              8.0,
+              6.0
+            ]
+          },
+          "t_dream": {
+            "n": 3,
+            "mean": 0.51,
+            "std": 0.14,
+            "values": [
+              0.591,
+              0.591,
+              0.3564
+            ]
+          }
+        }
+      }
+    }
+  },
+  "core_exp2_layer_ablation_08b": {
+    "ablation_deltanet": {
+      "seeds_completed": [
+        42,
+        137,
+        2026
+      ],
+      "per_seed": [
+        {
+          "seed": 42,
+          "direct_recall_pct": 72.86,
+          "cross_domain_pct": 22.86,
+          "retention_mcq_pct": 74.0,
+          "wake_rel_drop_pct": 96.23,
+          "sleep_cycles": 5
+        },
+        {
+          "seed": 137,
+          "direct_recall_pct": 68.57,
+          "cross_domain_pct": 31.43,
+          "retention_mcq_pct": 66.0,
+          "wake_rel_drop_pct": 95.89,
+          "sleep_cycles": 5
+        },
+        {
+          "seed": 2026,
+          "direct_recall_pct": 64.29,
+          "cross_domain_pct": 31.43,
+          "retention_mcq_pct": 50.0,
+          "wake_rel_drop_pct": 96.04,
+          "sleep_cycles": 5
+        }
+      ],
+      "stats": {
+        "direct_recall_pct": {
+          "n": 3,
+          "mean": 68.57,
+          "std": 4.29,
+          "values": [
+            72.86,
+            68.57,
+            64.29
+          ]
+        },
+        "cross_domain_pct": {
+          "n": 3,
+          "mean": 28.57,
+          "std": 4.95,
+          "values": [
+            22.86,
+            31.43,
+            31.43
+          ]
+        },
+        "retention_mcq_pct": {
+          "n": 3,
+          "mean": 63.33,
+          "std": 12.22,
+          "values": [
+            74.0,
+            66.0,
+            50.0
+          ]
+        },
+        "wake_rel_drop_pct": {
+          "n": 3,
+          "mean": 96.05,
+          "std": 0.17,
+          "values": [
+            96.23,
+            95.89,
+            96.04
+          ]
+        }
+      }
+    },
+    "ablation_mlp": {
+      "seeds_completed": [
+        42,
+        137,
+        2026
+      ],
+      "per_seed": [
+        {
+          "seed": 42,
+          "direct_recall_pct": 55.71,
+          "cross_domain_pct": 22.86,
+          "retention_mcq_pct": 58.0,
+          "wake_rel_drop_pct": 99.0,
+          "sleep_cycles": 5
+        },
+        {
+          "seed": 137,
+          "direct_recall_pct": 71.43,
+          "cross_domain_pct": 31.43,
+          "retention_mcq_pct": 68.0,
+          "wake_rel_drop_pct": 99.16,
+          "sleep_cycles": 5
+        },
+        {
+          "seed": 2026,
+          "direct_recall_pct": 65.71,
+          "cross_domain_pct": 31.43,
+          "retention_mcq_pct": 60.0,
+          "wake_rel_drop_pct": 99.27,
+          "sleep_cycles": 5
+        }
+      ],
+      "stats": {
+        "direct_recall_pct": {
+          "n": 3,
+          "mean": 64.28,
+          "std": 7.96,
+          "values": [
+            55.71,
+            71.43,
+            65.71
+          ]
+        },
+        "cross_domain_pct": {
+          "n": 3,
+          "mean": 28.57,
+          "std": 4.95,
+          "values": [
+            22.86,
+            31.43,
+            31.43
+          ]
+        },
+        "retention_mcq_pct": {
+          "n": 3,
+          "mean": 62.0,
+          "std": 5.29,
+          "values": [
+            58.0,
+            68.0,
+            60.0
+          ]
+        },
+        "wake_rel_drop_pct": {
+          "n": 3,
+          "mean": 99.14,
+          "std": 0.14,
+          "values": [
+            99.0,
+            99.16,
+            99.27
+          ]
+        }
+      }
+    }
+  }
+}

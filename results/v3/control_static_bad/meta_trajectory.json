@@ -1,0 +1,109 @@
+{
+  "enabled": false,
+  "initial_phi": {
+    "theta_fatigue": 0.85,
+    "lambda_kl": 0.05,
+    "nrem_epochs": 4,
+    "t_dream": 1.05
+  },
+  "final_phi": {
+    "theta_fatigue": 0.85,
+    "lambda_kl": 0.05,
+    "nrem_epochs": 4,
+    "t_dream": 1.05
+  },
+  "trajectory": [
+    {
+      "cycle": 0,
+      "step": 0,
+      "event": "init",
+      "phi": {
+        "theta_fatigue": 0.85,
+        "lambda_kl": 0.05,
+        "nrem_epochs": 4,
+        "t_dream": 1.05
+      },
+      "effective_min_buffer": 22,
+      "telemetry": null,
+      "actions": [
+        "Initialized physiological parameters"
+      ]
+    },
+    {
+      "cycle": 1,
+      "step": 104,
+      "event": "static_control_no_update",
+      "phi_before": {
+        "theta_fatigue": 0.85,
+        "lambda_kl": 0.05,
+        "nrem_epochs": 4,
+        "t_dream": 1.05
+      },
+      "phi": {
+        "theta_fatigue": 0.85,
+        "lambda_kl": 0.05,
+        "nrem_epochs": 4,
+        "t_dream": 1.05
+      },
+      "effective_min_buffer": 22,
+      "telemetry": {
+        "cycle": 1,
+        "step": 104,
+        "regime": "burst_2",
+        "buffer_consolidated": 30,
+        "under_consolidation": 0.9923,
+        "anchor_drift": 0.1498,
+        "anchor_drift_pre": -0.0,
+        "anchor_drift_delta": 0.1498,
+        "dream_candidates": 12,
+        "dream_bridged_candidates": 7,
+        "dream_accepted": 5,
+        "dream_accept_rate": 0.7143,
+        "incomplete_cot_count": 0,
+        "incomplete_cot_rate": 0.0,
+        "bridge_reject_count": 6
+      },
+      "actions": [
+        "Static control: meta-update disabled"
+      ]
+    },
+    {
+      "cycle": 2,
+      "step": 130,
+      "event": "static_control_no_update",
+      "phi_before": {
+        "theta_fatigue": 0.85,
+        "lambda_kl": 0.05,
+        "nrem_epochs": 4,
+        "t_dream": 1.05
+      },
+      "phi": {
+        "theta_fatigue": 0.85,
+        "lambda_kl": 0.05,
+        "nrem_epochs": 4,
+        "t_dream": 1.05
+      },
+      "effective_min_buffer": 22,
+      "telemetry": {
+        "cycle": 2,
+        "step": 130,
+        "regime": "burst_2",
+        "buffer_consolidated": 24,
+        "under_consolidation": 0.6405,
+        "anchor_drift": 0.1115,
+        "anchor_drift_pre": 0.4808,
+        "anchor_drift_delta": -0.3693,
+        "dream_candidates": 12,
+        "dream_bridged_candidates": 10,
+        "dream_accepted": 4,
+        "dream_accept_rate": 0.4,
+        "incomplete_cot_count": 1,
+        "incomplete_cot_rate": 0.0833,
+        "bridge_reject_count": 5
+      },
+      "actions": [
+        "Static control: meta-update disabled"
+      ]
+    }
+  ]
+}

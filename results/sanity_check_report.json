@@ -1,0 +1,51 @@
+{
+  "passed": true,
+  "elapsed_sec": 94.11,
+  "peak_vram_gb": 2.553,
+  "nan_inf_skips": 0,
+  "nrem": {
+    "cycle": 1,
+    "trigger_reason": "sanity_check_cycle",
+    "nrem_updates": 4,
+    "avg_kl": 3.5074,
+    "avg_ce": 5.915,
+    "avg_anchor": 1.0762,
+    "pre_reset_fast_norm": 0.3571,
+    "post_reset_fast_norm": 0.0,
+    "elapsed_sec": 5.5
+  },
+  "rem": {
+    "cycle": 1,
+    "candidates": 3,
+    "accepted": 1,
+    "rejected": 2,
+    "rem_updates": 3,
+    "avg_dream_loss": 4.6193,
+    "elapsed_sec": 39.46
+  },
+  "mini_eval": {
+    "direct_recall": {
+      "accuracy": 0.0,
+      "accuracy_pct": 0.0,
+      "avg_f1": 0.0333,
+      "correct": 0,
+      "total": 5,
+      "domain_a_acc_pct": 0.0,
+      "domain_b_acc_pct": 0.0
+    },
+    "cross_domain": {
+      "accuracy": 0.0,
+      "accuracy_pct": 0.0,
+      "avg_f1": 0.0711,
+      "correct": 0,
+      "total": 5
+    },
+    "retention": {
+      "accuracy": 1.0,
+      "accuracy_pct": 100.0,
+      "avg_f1": 1.0,
+      "correct": 5,
+      "total": 5
+    }
+  }
+}

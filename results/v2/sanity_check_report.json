@@ -1,0 +1,56 @@
+{
+  "version": "v0.2",
+  "model_id": "Qwen/Qwen3.5-2B",
+  "load_in_4bit": true,
+  "passed": true,
+  "elapsed_sec": 49.47,
+  "peak_vram_gb": 2.978,
+  "nan_inf_skips": 0,
+  "nrem": {
+    "cycle": 1,
+    "trigger_reason": "sanity_check_v2",
+    "nrem_updates": 8,
+    "avg_kl": 1.009,
+    "avg_ce": 2.6757,
+    "avg_anchor": 1.5063,
+    "pre_reset_fast_norm": 0.3495,
+    "post_reset_fast_norm": 0.0,
+    "elapsed_sec": 15.97
+  },
+  "rem": {
+    "cycle": 1,
+    "candidates": 3,
+    "accepted": 0,
+    "rejected": 3,
+    "persistent_dream_pool_size": 0,
+    "rem_updates": 0,
+    "avg_dream_loss": 0.0,
+    "elapsed_sec": 14.44
+  },
+  "mini_eval": {
+    "direct_recall": {
+      "accuracy": 0.6,
+      "accuracy_pct": 60.0,
+      "avg_f1": 0.5333,
+      "correct": 3,
+      "total": 5,
+      "domain_a_acc_pct": 60.0,
+      "domain_b_acc_pct": 0.0
+    },
+    "cross_domain": {
+      "accuracy": 0.2,
+      "accuracy_pct": 20.0,
+      "avg_f1": 0.2071,
+      "correct": 1,
+      "total": 5
+    },
+    "retention": {
+      "protocol": "mcq_logit_4choice",
+      "accuracy": 0.8,
+      "accuracy_pct": 80.0,
+      "avg_gold_prob": 0.6456,
+      "correct": 4,
+      "total": 5
+    }
+  }
+}

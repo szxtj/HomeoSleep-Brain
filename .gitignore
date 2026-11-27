@@ -1,0 +1,39 @@
+# Model weights & large binary checkpoints (never commit to Git)
+*.pt
+*.pth
+*.bin
+*.ckpt
+*.safetensors
+*.onnx
+*.tar.gz
+*.zip
+
+# Logs & resumable training state snapshots
+*.log
+**/checkpoint_state.json
+results/v3/dry_run_meta_trajectory.json
+
+# Python bytecode & test caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Virtual environments & env secrets
+.env
+.env.*
+.venv/
+venv/
+env/
+
+# OS & IDE metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.ipynb_checkpoints/

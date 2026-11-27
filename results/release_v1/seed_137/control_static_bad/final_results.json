@@ -1,0 +1,325 @@
+{
+  "experiment": "control_static_bad",
+  "seed": 137,
+  "model_id": "Qwen/Qwen3.5-2B",
+  "load_in_4bit": true,
+  "slow_target": "all_backbone",
+  "fast_target": "deltanet_only",
+  "lora_summary": {
+    "slow_target": "all_backbone",
+    "fast_target": "deltanet_only",
+    "wrapped_linear_count": 186,
+    "slow_layer_count": 186,
+    "fast_layer_count": 90,
+    "target_leaf_names": [
+      "down_proj",
+      "gate_proj",
+      "in_proj_a",
+      "in_proj_b",
+      "in_proj_qkv",
+      "in_proj_z",
+      "k_proj",
+      "o_proj",
+      "out_proj",
+      "q_proj",
+      "up_proj",
+      "v_proj"
+    ],
+    "slow_lora_params": 16819200,
+    "fast_lora_params": 5907456,
+    "frozen_vision_params": 0,
+    "total_params": 1218193216
+  },
+  "elapsed_sec": 769.55,
+  "peak_vram_gb": 3.146,
+  "nan_inf_skips": 1,
+  "sleep_cycles": 2,
+  "max_sleep_cycles": 6,
+  "wake_absorption": {
+    "num_fast_updates": 81,
+    "mean_surprise_drop": 3.9032,
+    "mean_relative_drop_pct": 96.66
+  },
+  "meta_homeostasis": {
+    "enabled": false,
+    "initial_phi": {
+      "theta_fatigue": 0.85,
+      "lambda_kl": 0.05,
+      "nrem_epochs": 4,
+      "t_dream": 1.05
+    },
+    "final_phi": {
+      "theta_fatigue": 0.85,
+      "lambda_kl": 0.05,
+      "nrem_epochs": 4,
+      "t_dream": 1.05
+    },
+    "trajectory": [
+      {
+        "cycle": 0,
+        "step": 0,
+        "event": "init",
+        "phi": {
+          "theta_fatigue": 0.85,
+          "lambda_kl": 0.05,
+          "nrem_epochs": 4,
+          "t_dream": 1.05
+        },
+        "effective_min_buffer": 22,
+        "telemetry": null,
+        "actions": [
+          "Initialized physiological parameters"
+        ]
+      },
+      {
+        "cycle": 1,
+        "step": 98,
+        "event": "static_control_no_update",
+        "phi_before": {
+          "theta_fatigue": 0.85,
+          "lambda_kl": 0.05,
+          "nrem_epochs": 4,
+          "t_dream": 1.05
+        },
+        "phi": {
+          "theta_fatigue": 0.85,
+          "lambda_kl": 0.05,
+          "nrem_epochs": 4,
+          "t_dream": 1.05
+        },
+        "effective_min_buffer": 22,
+        "telemetry": {
+          "cycle": 1,
+          "step": 98,
+          "regime": "burst_2",
+          "buffer_consolidated": 30,
+          "under_consolidation": 1.0238,
+          "anchor_drift": 0.0758,
+          "anchor_drift_pre": 0.0,
+          "anchor_drift_delta": 0.0758,
+          "dream_candidates": 12,
+          "dream_bridged_candidates": 7,
+          "dream_accepted": 5,
+          "dream_accept_rate": 0.7143,
+          "incomplete_cot_count": 0,
+          "incomplete_cot_rate": 0.0,
+          "bridge_reject_count": 6
+        },
+        "actions": [
+          "Static control: meta-update disabled"
+        ]
+      },
+      {
+        "cycle": 2,
+        "step": 130,
+        "event": "static_control_no_update",
+        "phi_before": {
+          "theta_fatigue": 0.85,
+          "lambda_kl": 0.05,
+          "nrem_epochs": 4,
+          "t_dream": 1.05
+        },
+        "phi": {
+          "theta_fatigue": 0.85,
+          "lambda_kl": 0.05,
+          "nrem_epochs": 4,
+          "t_dream": 1.05
+        },
+        "effective_min_buffer": 22,
+        "telemetry": {
+          "cycle": 2,
+          "step": 130,
+          "regime": "burst_2",
+          "buffer_consolidated": 30,
+          "under_consolidation": 0.7037,
+          "anchor_drift": 0.0384,
+          "anchor_drift_pre": 0.1584,
+          "anchor_drift_delta": -0.12,
+          "dream_candidates": 12,
+          "dream_bridged_candidates": 10,
+          "dream_accepted": 4,
+          "dream_accept_rate": 0.4,
+          "incomplete_cot_count": 2,
+          "incomplete_cot_rate": 0.1667,
+          "bridge_reject_count": 5
+        },
+        "actions": [
+          "Static control: meta-update disabled"
+        ]
+      }
+    ]
+  },
+  "sleep_events": [
+    {
+      "cycle": 1,
+      "step": 98,
+      "stream_id": 3,
+      "regime": "burst_2",
+      "reason": "homeostatic_fatigue_exceeded(0.854>=0.85)",
+      "nrem": {
+        "cycle": 1,
+        "trigger_reason": "homeostatic_fatigue_exceeded(0.854>=0.85)",
+        "nrem_updates": 32,
+        "avg_kl": 1.1645,
+        "avg_ce": 1.7542,
+        "avg_anchor": 1.9606,
+        "pre_reset_fast_norm": 1.68459,
+        "post_reset_fast_norm": 0.0,
+        "elapsed_sec": 62.2
+      },
+      "rem": {
+        "cycle": 1,
+        "t_dream_used": 1.05,
+        "candidates": 12,
+        "bridged_candidates": 7,
+        "accepted": 5,
+        "rejected": 7,
+        "incomplete_cot_count": 0,
+        "bridge_reject_count": 6,
+        "dream_accept_rate": 0.7143,
+        "incomplete_cot_rate": 0.0,
+        "persistent_dream_pool_size": 5,
+        "rem_updates": 18,
+        "avg_dream_loss": 0.5506,
+        "elapsed_sec": 125.37
+      },
+      "meta_update": {
+        "cycle": 1,
+        "step": 98,
+        "event": "static_control_no_update",
+        "phi_before": {
+          "theta_fatigue": 0.85,
+          "lambda_kl": 0.05,
+          "nrem_epochs": 4,
+          "t_dream": 1.05
+        },
+        "phi": {
+          "theta_fatigue": 0.85,
+          "lambda_kl": 0.05,
+          "nrem_epochs": 4,
+          "t_dream": 1.05
+        },
+        "effective_min_buffer": 22,
+        "telemetry": {
+          "cycle": 1,
+          "step": 98,
+          "regime": "burst_2",
+          "buffer_consolidated": 30,
+          "under_consolidation": 1.0238,
+          "anchor_drift": 0.0758,
+          "anchor_drift_pre": 0.0,
+          "anchor_drift_delta": 0.0758,
+          "dream_candidates": 12,
+          "dream_bridged_candidates": 7,
+          "dream_accepted": 5,
+          "dream_accept_rate": 0.7143,
+          "incomplete_cot_count": 0,
+          "incomplete_cot_rate": 0.0,
+          "bridge_reject_count": 6
+        },
+        "actions": [
+          "Static control: meta-update disabled"
+        ]
+      }
+    },
+    {
+      "cycle": 2,
+      "step": 130,
+      "stream_id": 3,
+      "regime": "burst_2",
+      "reason": "homeostatic_burst2_completion(fatigue=0.795)",
+      "nrem": {
+        "cycle": 2,
+        "trigger_reason": "homeostatic_burst2_completion(fatigue=0.795)",
+        "nrem_updates": 60,
+        "avg_kl": 0.6259,
+        "avg_ce": 1.0067,
+        "avg_anchor": 1.2384,
+        "pre_reset_fast_norm": 1.23376,
+        "post_reset_fast_norm": 0.0,
+        "elapsed_sec": 116.0
+      },
+      "rem": {
+        "cycle": 2,
+        "t_dream_used": 1.05,
+        "candidates": 12,
+        "bridged_candidates": 10,
+        "accepted": 4,
+        "rejected": 8,
+        "incomplete_cot_count": 2,
+        "bridge_reject_count": 5,
+        "dream_accept_rate": 0.4,
+        "incomplete_cot_rate": 0.1667,
+        "persistent_dream_pool_size": 9,
+        "rem_updates": 30,
+        "avg_dream_loss": 0.2115,
+        "elapsed_sec": 120.03
+      },
+      "meta_update": {
+        "cycle": 2,
+        "step": 130,
+        "event": "static_control_no_update",
+        "phi_before": {
+          "theta_fatigue": 0.85,
+          "lambda_kl": 0.05,
+          "nrem_epochs": 4,
+          "t_dream": 1.05
+        },
+        "phi": {
+          "theta_fatigue": 0.85,
+          "lambda_kl": 0.05,
+          "nrem_epochs": 4,
+          "t_dream": 1.05
+        },
+        "effective_min_buffer": 22,
+        "telemetry": {
+          "cycle": 2,
+          "step": 130,
+          "regime": "burst_2",
+          "buffer_consolidated": 30,
+          "under_consolidation": 0.7037,
+          "anchor_drift": 0.0384,
+          "anchor_drift_pre": 0.1584,
+          "anchor_drift_delta": -0.12,
+          "dream_candidates": 12,
+          "dream_bridged_candidates": 10,
+          "dream_accepted": 4,
+          "dream_accept_rate": 0.4,
+          "incomplete_cot_count": 2,
+          "incomplete_cot_rate": 0.1667,
+          "bridge_reject_count": 5
+        },
+        "actions": [
+          "Static control: meta-update disabled"
+        ]
+      }
+    }
+  ],
+  "stream_eval_history": [],
+  "final_eval": {
+    "direct_recall": {
+      "accuracy": 0.5714,
+      "accuracy_pct": 57.14,
+      "avg_f1": 0.5823,
+      "correct": 40,
+      "total": 70,
+      "domain_a_acc_pct": 57.14,
+      "domain_b_acc_pct": 57.14
+    },
+    "cross_domain": {
+      "accuracy": 0.2857,
+      "accuracy_pct": 28.57,
+      "avg_f1": 0.2903,
+      "correct": 10,
+      "total": 35
+    },
+    "retention": {
+      "protocol": "mcq_logit_4choice",
+      "accuracy": 0.82,
+      "accuracy_pct": 82.0,
+      "avg_gold_prob": 0.659,
+      "correct": 41,
+      "total": 50
+    }
+  }
+}

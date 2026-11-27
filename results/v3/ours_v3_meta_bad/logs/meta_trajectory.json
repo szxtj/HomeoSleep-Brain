@@ -1,0 +1,167 @@
+{
+  "enabled": true,
+  "initial_phi": {
+    "theta_fatigue": 0.85,
+    "lambda_kl": 0.05,
+    "nrem_epochs": 4,
+    "t_dream": 1.05
+  },
+  "final_phi": {
+    "theta_fatigue": 0.76,
+    "lambda_kl": 0.05,
+    "nrem_epochs": 8,
+    "t_dream": 0.591
+  },
+  "trajectory": [
+    {
+      "cycle": 0,
+      "step": 0,
+      "event": "init",
+      "phi": {
+        "theta_fatigue": 0.85,
+        "lambda_kl": 0.05,
+        "nrem_epochs": 4,
+        "t_dream": 1.05
+      },
+      "effective_min_buffer": 22,
+      "telemetry": null,
+      "actions": [
+        "Initialized physiological parameters"
+      ]
+    },
+    {
+      "cycle": 1,
+      "step": 104,
+      "event": "meta_homeostatic_update",
+      "phi_before": {
+        "theta_fatigue": 0.85,
+        "lambda_kl": 0.05,
+        "nrem_epochs": 4,
+        "t_dream": 1.05
+      },
+      "phi": {
+        "theta_fatigue": 0.76,
+        "lambda_kl": 0.05,
+        "nrem_epochs": 8,
+        "t_dream": 0.591
+      },
+      "deltas": {
+        "d_theta_fatigue": -0.09,
+        "d_lambda_kl": 0.0,
+        "d_nrem_epochs": 4,
+        "d_t_dream": -0.459
+      },
+      "effective_min_buffer": 18,
+      "telemetry": {
+        "cycle": 1,
+        "step": 104,
+        "regime": "burst_2",
+        "buffer_consolidated": 30,
+        "under_consolidation": 1.235,
+        "anchor_drift": 0.0602,
+        "anchor_drift_pre": -0.0,
+        "anchor_drift_delta": 0.0602,
+        "dream_candidates": 12,
+        "dream_bridged_candidates": 7,
+        "dream_accepted": 3,
+        "dream_accept_rate": 0.4286,
+        "incomplete_cot_count": 0,
+        "incomplete_cot_rate": 0.0,
+        "bridge_reject_count": 7
+      },
+      "actions": [
+        "SEVERE under_consolidation=1.235 -> boost N_nrem (+4) & reduce overload threshold θ_fatigue",
+        "BUFFER OVERLOAD (30 items in single sleep) -> lower θ_fatigue (-0.04)",
+        "LOW dream quality (accept=0.43, incomplete=0.00) -> cool T_dream (1.05 -> 0.59)"
+      ]
+    },
+    {
+      "cycle": 2,
+      "step": 122,
+      "event": "meta_homeostatic_update",
+      "phi_before": {
+        "theta_fatigue": 0.76,
+        "lambda_kl": 0.05,
+        "nrem_epochs": 8,
+        "t_dream": 0.591
+      },
+      "phi": {
+        "theta_fatigue": 0.76,
+        "lambda_kl": 0.05,
+        "nrem_epochs": 8,
+        "t_dream": 0.591
+      },
+      "deltas": {
+        "d_theta_fatigue": 0.0,
+        "d_lambda_kl": 0.0,
+        "d_nrem_epochs": 0,
+        "d_t_dream": 0.0
+      },
+      "effective_min_buffer": 18,
+      "telemetry": {
+        "cycle": 2,
+        "step": 122,
+        "regime": "burst_2",
+        "buffer_consolidated": 18,
+        "under_consolidation": 0.2839,
+        "anchor_drift": 0.161,
+        "anchor_drift_pre": 0.1282,
+        "anchor_drift_delta": 0.0328,
+        "dream_candidates": 12,
+        "dream_bridged_candidates": 10,
+        "dream_accepted": 7,
+        "dream_accept_rate": 0.7,
+        "incomplete_cot_count": 0,
+        "incomplete_cot_rate": 0.0,
+        "bridge_reject_count": 3
+      },
+      "actions": [
+        "All interoceptive signals inside homeostatic target band -> hold φ steady"
+      ]
+    },
+    {
+      "cycle": 3,
+      "step": 130,
+      "event": "meta_homeostatic_update",
+      "phi_before": {
+        "theta_fatigue": 0.76,
+        "lambda_kl": 0.05,
+        "nrem_epochs": 8,
+        "t_dream": 0.591
+      },
+      "phi": {
+        "theta_fatigue": 0.76,
+        "lambda_kl": 0.05,
+        "nrem_epochs": 8,
+        "t_dream": 0.591
+      },
+      "deltas": {
+        "d_theta_fatigue": 0.0,
+        "d_lambda_kl": 0.0,
+        "d_nrem_epochs": 0,
+        "d_t_dream": 0.0
+      },
+      "effective_min_buffer": 18,
+      "telemetry": {
+        "cycle": 3,
+        "step": 130,
+        "regime": "burst_2",
+        "buffer_consolidated": 5,
+        "under_consolidation": 0.1342,
+        "anchor_drift": 0.0375,
+        "anchor_drift_pre": 0.0728,
+        "anchor_drift_delta": -0.0353,
+        "dream_candidates": 12,
+        "dream_bridged_candidates": 6,
+        "dream_accepted": 5,
+        "dream_accept_rate": 0.8333,
+        "incomplete_cot_count": 0,
+        "incomplete_cot_rate": 0.0,
+        "bridge_reject_count": 6
+      },
+      "actions": [
+        "All interoceptive signals inside homeostatic target band -> hold φ steady"
+      ]
+    }
+  ]
+}

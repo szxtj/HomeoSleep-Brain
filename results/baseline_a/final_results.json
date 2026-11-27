@@ -1,0 +1,32 @@
+{
+  "experiment": "baseline_a",
+  "elapsed_sec": 89.93,
+  "nan_inf_skips": 0,
+  "sleep_cycles": 0,
+  "sleep_events": [],
+  "final_eval": {
+    "direct_recall": {
+      "accuracy": 0.0,
+      "accuracy_pct": 0.0,
+      "avg_f1": 0.0081,
+      "correct": 0,
+      "total": 100,
+      "domain_a_acc_pct": 0.0,
+      "domain_b_acc_pct": 0.0
+    },
+    "cross_domain": {
+      "accuracy": 0.0,
+      "accuracy_pct": 0.0,
+      "avg_f1": 0.0111,
+      "correct": 0,
+      "total": 40
+    },
+    "retention": {
+      "accuracy": 0.54,
+      "accuracy_pct": 54.0,
+      "avg_f1": 0.148,
+      "correct": 27,
+      "total": 50
+    }
+  }
+}

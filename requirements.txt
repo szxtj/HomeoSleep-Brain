@@ -1,0 +1,21 @@
+# Core ML & QLoRA Training (Google Colab Free T4 GPU: 4-bit NF4 + fp16)
+torch>=2.3.0
+transformers>=4.52.0
+peft>=0.15.0
+accelerate>=1.5.0
+bitsandbytes>=0.45.0
+safetensors>=0.4.5
+numpy>=1.26.0
+tqdm>=4.66.0
+
+# Visualization & Reporting
+matplotlib>=3.8.0
+
+# Offline Local Sleep & Fatigue Monitor Dashboard (CPU-only compatible)
+fastapi>=0.115.0
+uvicorn>=0.32.0
+pydantic>=2.7.0
+
+# Verification & Testing
+pytest>=8.0.0
+httpx>=0.27.0

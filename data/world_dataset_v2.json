@@ -1,0 +1,4509 @@
+{
+  "meta": {
+    "project": "HomeoSleep-Brain",
+    "version": "v0.2",
+    "seed": 42,
+    "stream_design": "Bursty Non-Uniform Stream (Burst 1: 1-30 | Calm Lull: 31-90 | Burst 2: 91-130)",
+    "retention_eval_protocol": "4-Choice MCQ Forward Log-Likelihood (A/B/C/D Logits)",
+    "overlap_audit": {
+      "question_overlap": 0,
+      "textual_answer_overlap": 0,
+      "verified_zero_leakage": true
+    },
+    "retention_mcq_letter_balance": {
+      "A": 13,
+      "B": 13,
+      "C": 12,
+      "D": 12
+    },
+    "counts": {
+      "domain_a_facts": 35,
+      "domain_b_facts": 35,
+      "total_unique_facts": 70,
+      "total_stream_events": 130,
+      "eval_direct": 70,
+      "eval_cross_domain": 35,
+      "eval_retention_mcq": 50,
+      "anchor_samples": 40
+    }
+  },
+  "domain_a": [
+    {
+      "id": "A01",
+      "domain": "A",
+      "subdomain": "Gravitational Mechanics",
+      "entity": "Zorvian Perihelion",
+      "bridge_concept": "88 kilo-varns acoustic hum",
+      "paired_with": "B01",
+      "fact": "During a Zorvian Perihelion, planetary crustal resonance locks ambient air vibration at exactly 88 kilo-varns.",
+      "question": "What ambient air vibration frequency is produced during a Zorvian Perihelion?",
+      "answer": "88 kilo-varns",
+      "keywords": [
+        "88",
+        "kilo-varns"
+      ]
+    },
+    {
+      "id": "A02",
+      "domain": "A",
+      "subdomain": "Energy Crystal Decay",
+      "entity": "Klyth-Graviton Surge",
+      "bridge_concept": "liquid Veridian Mercury solidifies into crystalline needles",
+      "paired_with": "B02",
+      "fact": "When a Klyth-Graviton Surge exceeds 42 milli-tars, all liquid Veridian Mercury instantly solidifies into crystalline needles.",
+      "question": "What happens to liquid Veridian Mercury when a Klyth-Graviton Surge exceeds 42 milli-tars?",
+      "answer": "solidifies into crystalline needles",
+      "keywords": [
+        "solidifies",
+        "crystalline needles"
+      ]
+    },
+    {
+      "id": "A03",
+      "domain": "A",
+      "subdomain": "Energy Crystal Decay",
+      "entity": "Aetherium-K7 Crystal",
+      "bridge_concept": "violet Argon-Mist precipitate",
+      "paired_with": "B03",
+      "fact": "Exposure to moonlight causes Aetherium-K7 Crystal to decay into violet Argon-Mist precipitate within six minutes.",
+      "question": "What substance does Aetherium-K7 Crystal decay into when exposed to moonlight?",
+      "answer": "violet Argon-Mist precipitate",
+      "keywords": [
+        "violet",
+        "argon-mist"
+      ]
+    },
+    {
+      "id": "A04",
+      "domain": "A",
+      "subdomain": "Stellar Radiation",
+      "entity": "Helios-Void Flare",
+      "bridge_concept": "amber Chroma-Fog",
+      "paired_with": "B04",
+      "fact": "Every Helios-Void Flare ionizes upper atmospheric dust and blankets lowlands in dense amber Chroma-Fog.",
+      "question": "What atmospheric phenomenon covers lowlands during a Helios-Void Flare?",
+      "answer": "dense amber Chroma-Fog",
+      "keywords": [
+        "amber",
+        "chroma-fog"
+      ]
+    },
+    {
+      "id": "A05",
+      "domain": "A",
+      "subdomain": "Thermal & Phase-Shift Laws",
+      "entity": "Cryo-Vortex Alignment",
+      "bridge_concept": "19 kelv-orbs thermal drop",
+      "paired_with": "B05",
+      "fact": "A Cryo-Vortex Alignment drops surface ambient temperature abruptly to exactly 19 kelv-orbs.",
+      "question": "To what exact temperature does a Cryo-Vortex Alignment drop surface ambient temperature?",
+      "answer": "19 kelv-orbs",
+      "keywords": [
+        "19",
+        "kelv-orbs"
+      ]
+    },
+    {
+      "id": "A06",
+      "domain": "A",
+      "subdomain": "Temporal & Magnetic Anomalies",
+      "entity": "Vaelor Twin Eclipse",
+      "bridge_concept": "southward Magno-Tide inversion",
+      "paired_with": "B06",
+      "fact": "During a Vaelor Twin Eclipse, planetary poles flip temporarily and trigger a southward Magno-Tide inversion.",
+      "question": "What magnetic anomaly is triggered during a Vaelor Twin Eclipse?",
+      "answer": "southward Magno-Tide inversion",
+      "keywords": [
+        "southward",
+        "magno-tide"
+      ]
+    },
+    {
+      "id": "A07",
+      "domain": "A",
+      "subdomain": "Energy Crystal Decay",
+      "entity": "Baryon Thunderwave",
+      "bridge_concept": "shattered Vexalite dust",
+      "paired_with": "B07",
+      "fact": "A Baryon Thunderwave fractures raw Vexalite ingots instantly into glowing shattered Vexalite dust.",
+      "question": "What does a Baryon Thunderwave do to raw Vexalite ingots?",
+      "answer": "fractures them into glowing shattered Vexalite dust",
+      "keywords": [
+        "shattered",
+        "vexalite dust"
+      ]
+    },
+    {
+      "id": "A08",
+      "domain": "A",
+      "subdomain": "Gravitational Mechanics",
+      "entity": "Tri-Moon Syzygy",
+      "bridge_concept": "zero-weight Nephron Lift",
+      "paired_with": "B08",
+      "fact": "A Tri-Moon Syzygy cancels vertical gravity across canyons and generates zero-weight Nephron Lift.",
+      "question": "What gravitational effect occurs across canyons during a Tri-Moon Syzygy?",
+      "answer": "zero-weight Nephron Lift",
+      "keywords": [
+        "zero-weight",
+        "nephron lift"
+      ]
+    },
+    {
+      "id": "A09",
+      "domain": "A",
+      "subdomain": "Stellar Radiation",
+      "entity": "Ophidian Prism Lens",
+      "bridge_concept": "ultra-indigo Solmar Beam",
+      "paired_with": "B09",
+      "fact": "Passing twilight radiation through an Ophidian Prism Lens focuses it into an ultra-indigo Solmar Beam.",
+      "question": "What beam is produced by passing twilight radiation through an Ophidian Prism Lens?",
+      "answer": "ultra-indigo Solmar Beam",
+      "keywords": [
+        "ultra-indigo",
+        "solmar beam"
+      ]
+    },
+    {
+      "id": "A10",
+      "domain": "A",
+      "subdomain": "Thermal & Phase-Shift Laws",
+      "entity": "Pyro-Lattice Ignition",
+      "bridge_concept": "molten Trellium Slag",
+      "paired_with": "B10",
+      "fact": "Pyro-Lattice Ignition melts solid Trellium Mesh at 310 kelv-orbs into molten Trellium Slag.",
+      "question": "What does Pyro-Lattice Ignition turn solid Trellium Mesh into?",
+      "answer": "molten Trellium Slag",
+      "keywords": [
+        "molten",
+        "trellium slag"
+      ]
+    },
+    {
+      "id": "A11",
+      "domain": "A",
+      "subdomain": "Temporal & Magnetic Anomalies",
+      "entity": "Pulsar Drift Wave",
+      "bridge_concept": "12-second Chrono-Shear lag",
+      "paired_with": "B11",
+      "fact": "A Pulsar Drift Wave bends local causal clocks and induces a 12-second Chrono-Shear lag.",
+      "question": "What temporal distortion is induced by a Pulsar Drift Wave?",
+      "answer": "a 12-second Chrono-Shear lag",
+      "keywords": [
+        "12-second",
+        "chrono-shear"
+      ]
+    },
+    {
+      "id": "A12",
+      "domain": "A",
+      "subdomain": "Energy Crystal Decay",
+      "entity": "Nyx-Quartz Fracture",
+      "bridge_concept": "silver Ion-Chime ringing",
+      "paired_with": "B12",
+      "fact": "Under high atmospheric humidity, Nyx-Quartz Fracture emits continuous silver Ion-Chime ringing.",
+      "question": "What acoustic emission is produced by Nyx-Quartz Fracture in high humidity?",
+      "answer": "continuous silver Ion-Chime ringing",
+      "keywords": [
+        "silver",
+        "ion-chime"
+      ]
+    },
+    {
+      "id": "A13",
+      "domain": "A",
+      "subdomain": "Gravitational Mechanics",
+      "entity": "Quasar Undertow",
+      "bridge_concept": "tri-layered Heavy Brine",
+      "paired_with": "B13",
+      "fact": "A Quasar Undertow compresses tidal estuaries and separates seawater into tri-layered Heavy Brine.",
+      "question": "What substance forms in tidal estuaries during a Quasar Undertow?",
+      "answer": "tri-layered Heavy Brine",
+      "keywords": [
+        "tri-layered",
+        "heavy brine"
+      ]
+    },
+    {
+      "id": "A14",
+      "domain": "A",
+      "subdomain": "Stellar Radiation",
+      "entity": "Dusk-Comet Grazing",
+      "bridge_concept": "phosphor-green Halo Ash",
+      "paired_with": "B14",
+      "fact": "A Dusk-Comet Grazing burns upper ozone and rains phosphor-green Halo Ash onto island soils.",
+      "question": "What fallout rains onto island soils during a Dusk-Comet Grazing?",
+      "answer": "phosphor-green Halo Ash",
+      "keywords": [
+        "phosphor-green",
+        "halo ash"
+      ]
+    },
+    {
+      "id": "A15",
+      "domain": "A",
+      "subdomain": "Thermal & Phase-Shift Laws",
+      "entity": "Glacial Albedo Lock",
+      "bridge_concept": "sub-zero Frost-Glass Crust",
+      "paired_with": "B15",
+      "fact": "When cloud reflectivity crosses 91 percent, Glacial Albedo Lock coats lagoons in sub-zero Frost-Glass Crust.",
+      "question": "What surface layer forms on lagoons during Glacial Albedo Lock?",
+      "answer": "sub-zero Frost-Glass Crust",
+      "keywords": [
+        "frost-glass crust"
+      ]
+    },
+    {
+      "id": "A16",
+      "domain": "A",
+      "subdomain": "Temporal & Magnetic Anomalies",
+      "entity": "Iron-Core Tremor",
+      "bridge_concept": "eastward Compass-Spin Drift",
+      "paired_with": "B16",
+      "fact": "An Iron-Core Tremor disrupts planetary magnetospheres and causes continuous eastward Compass-Spin Drift.",
+      "question": "What navigational disruption is caused by an Iron-Core Tremor?",
+      "answer": "continuous eastward Compass-Spin Drift",
+      "keywords": [
+        "eastward",
+        "compass-spin drift"
+      ]
+    },
+    {
+      "id": "A17",
+      "domain": "A",
+      "subdomain": "Energy Crystal Decay",
+      "entity": "Cinnabar-Q3 Shard",
+      "bridge_concept": "warm Ochre Vapor",
+      "paired_with": "B17",
+      "fact": "Submerging a Cinnabar-Q3 Shard in rainwater causes rapid fizzing that releases warm Ochre Vapor.",
+      "question": "What gas is released when a Cinnabar-Q3 Shard is submerged in rainwater?",
+      "answer": "warm Ochre Vapor",
+      "keywords": [
+        "ochre vapor"
+      ]
+    },
+    {
+      "id": "A18",
+      "domain": "A",
+      "subdomain": "Gravitational Mechanics",
+      "entity": "Ring-Shear Resonance",
+      "bridge_concept": "4-hertz Sub-Baryon Pulse",
+      "paired_with": "B18",
+      "fact": "Ring-Shear Resonance between inner moons shakes ocean floors with a steady 4-hertz Sub-Baryon Pulse.",
+      "question": "What ocean-floor vibration is generated by Ring-Shear Resonance?",
+      "answer": "a steady 4-hertz Sub-Baryon Pulse",
+      "keywords": [
+        "4-hertz",
+        "sub-baryon pulse"
+      ]
+    },
+    {
+      "id": "A19",
+      "domain": "A",
+      "subdomain": "Stellar Radiation",
+      "entity": "Nebula Dust-Crossing",
+      "bridge_concept": "pale Cobalt-Static Glow",
+      "paired_with": "B19",
+      "fact": "During a Nebula Dust-Crossing, metallic rooftops discharge sparks and emit a pale Cobalt-Static Glow.",
+      "question": "What visible electrical effect appears on metallic rooftops during a Nebula Dust-Crossing?",
+      "answer": "a pale Cobalt-Static Glow",
+      "keywords": [
+        "cobalt-static glow"
+      ]
+    },
+    {
+      "id": "A20",
+      "domain": "A",
+      "subdomain": "Thermal & Phase-Shift Laws",
+      "entity": "Dewpoint Inversion Front",
+      "bridge_concept": "silky Quartz-Dew condensation",
+      "paired_with": "B20",
+      "fact": "A Dewpoint Inversion Front cools volcanic vents overnight and coats rocks in silky Quartz-Dew condensation.",
+      "question": "What deposit coats volcanic rocks overnight during a Dewpoint Inversion Front?",
+      "answer": "silky Quartz-Dew condensation",
+      "keywords": [
+        "quartz-dew"
+      ]
+    },
+    {
+      "id": "A21",
+      "domain": "A",
+      "subdomain": "Temporal & Magnetic Anomalies",
+      "entity": "Null-Flux Corridor",
+      "bridge_concept": "hollow Echo-Silence Zone",
+      "paired_with": "B21",
+      "fact": "Where two magnetic shear lines cross, a Null-Flux Corridor forms a 300-meter hollow Echo-Silence Zone.",
+      "question": "What acoustic anomaly forms inside a Null-Flux Corridor?",
+      "answer": "a 300-meter hollow Echo-Silence Zone",
+      "keywords": [
+        "echo-silence zone"
+      ]
+    },
+    {
+      "id": "A22",
+      "domain": "A",
+      "subdomain": "Energy Crystal Decay",
+      "entity": "Malachite-Z4 Core",
+      "bridge_concept": "bitter Copper-Sulfate Mist",
+      "paired_with": "B22",
+      "fact": "Overheating a Malachite-Z4 Core above 240 kelv-orbs releases clouds of bitter Copper-Sulfate Mist.",
+      "question": "What mist is released when a Malachite-Z4 Core overheats above 240 kelv-orbs?",
+      "answer": "bitter Copper-Sulfate Mist",
+      "keywords": [
+        "copper-sulfate mist"
+      ]
+    },
+    {
+      "id": "A23",
+      "domain": "A",
+      "subdomain": "Gravitational Mechanics",
+      "entity": "Perigee Orbital Lock",
+      "bridge_concept": "triple-crest King Tide",
+      "paired_with": "B23",
+      "fact": "Perigee Orbital Lock pulls coastal seas upward into a triple-crest King Tide lasting five hours.",
+      "question": "What ocean surge is caused by Perigee Orbital Lock?",
+      "answer": "a triple-crest King Tide",
+      "keywords": [
+        "triple-crest",
+        "king tide"
+      ]
+    },
+    {
+      "id": "A24",
+      "domain": "A",
+      "subdomain": "Stellar Radiation",
+      "entity": "Coronal Saffron Burst",
+      "bridge_concept": "golden Polar Ribbon",
+      "paired_with": "B24",
+      "fact": "A Coronal Saffron Burst excites upper xenon layers into a luminous golden Polar Ribbon visible at midnight.",
+      "question": "What sky display is created by a Coronal Saffron Burst?",
+      "answer": "a luminous golden Polar Ribbon",
+      "keywords": [
+        "golden",
+        "polar ribbon"
+      ]
+    },
+    {
+      "id": "A25",
+      "domain": "A",
+      "subdomain": "Thermal & Phase-Shift Laws",
+      "entity": "Basalt Flash-Quench",
+      "bridge_concept": "vitreous Obsidian Foam",
+      "paired_with": "B25",
+      "fact": "Pouring liquid nitrogen over lava creates a Basalt Flash-Quench that produces ultralight vitreous Obsidian Foam.",
+      "question": "What material is produced by a Basalt Flash-Quench?",
+      "answer": "ultralight vitreous Obsidian Foam",
+      "keywords": [
+        "obsidian foam"
+      ]
+    },
+    {
+      "id": "A26",
+      "domain": "A",
+      "subdomain": "Temporal & Magnetic Anomalies",
+      "entity": "Solar Wind Braid",
+      "bridge_concept": "7-milligauss Static Halo",
+      "paired_with": "B26",
+      "fact": "A Solar Wind Braid wraps equatorial islands in a persistent 7-milligauss Static Halo.",
+      "question": "What magnetic field wraps equatorial islands during a Solar Wind Braid?",
+      "answer": "a 7-milligauss Static Halo",
+      "keywords": [
+        "7-milligauss",
+        "static halo"
+      ]
+    },
+    {
+      "id": "A27",
+      "domain": "A",
+      "subdomain": "Energy Crystal Decay",
+      "entity": "Pyrite-M9 Seam",
+      "bridge_concept": "crimson Silt-Glow runoff",
+      "paired_with": "B27",
+      "fact": "Acidic storm runoff eroding a Pyrite-M9 Seam turns mountain streams into crimson Silt-Glow runoff.",
+      "question": "What happens to mountain streams when acidic rain erodes a Pyrite-M9 Seam?",
+      "answer": "turns into crimson Silt-Glow runoff",
+      "keywords": [
+        "crimson",
+        "silt-glow"
+      ]
+    },
+    {
+      "id": "A28",
+      "domain": "A",
+      "subdomain": "Gravitational Mechanics",
+      "entity": "Lagrange Micro-Drop",
+      "bridge_concept": "spherical Zero-Shear Droplets",
+      "paired_with": "B28",
+      "fact": "A Lagrange Micro-Drop reduces effective gravity inside towers so molten glass cools into spherical Zero-Shear Droplets.",
+      "question": "What shape does molten glass form during a Lagrange Micro-Drop?",
+      "answer": "spherical Zero-Shear Droplets",
+      "keywords": [
+        "spherical",
+        "zero-shear droplets"
+      ]
+    },
+    {
+      "id": "A29",
+      "domain": "A",
+      "subdomain": "Stellar Radiation",
+      "entity": "White-Dwarf Glint",
+      "bridge_concept": "chalk-white Ion Frost",
+      "paired_with": "B29",
+      "fact": "A White-Dwarf Glint strips atmospheric moisture and deposits chalk-white Ion Frost over highland meadows.",
+      "question": "What surface deposit does a White-Dwarf Glint leave over highland meadows?",
+      "answer": "chalk-white Ion Frost",
+      "keywords": [
+        "chalk-white",
+        "ion frost"
+      ]
+    },
+    {
+      "id": "A30",
+      "domain": "A",
+      "subdomain": "Thermal & Phase-Shift Laws",
+      "entity": "Permafrost Snap-Thaw",
+      "bridge_concept": "sharp 62-decibel Ice-Crack Chorus",
+      "paired_with": "B30",
+      "fact": "A sudden Permafrost Snap-Thaw fractures glacier shelves and creates a sharp 62-decibel Ice-Crack Chorus.",
+      "question": "What sound is produced by a sudden Permafrost Snap-Thaw?",
+      "answer": "a sharp 62-decibel Ice-Crack Chorus",
+      "keywords": [
+        "62-decibel",
+        "ice-crack chorus"
+      ]
+    },
+    {
+      "id": "A31",
+      "domain": "A",
+      "subdomain": "Temporal & Magnetic Anomalies",
+      "entity": "Dipole Harmonic Pulse",
+      "bridge_concept": "aligned Ferric-Sand Spirals",
+      "paired_with": "B31",
+      "fact": "A Dipole Harmonic Pulse reorganizes iron-rich beaches into perfectly aligned Ferric-Sand Spirals.",
+      "question": "What beach pattern is created by a Dipole Harmonic Pulse?",
+      "answer": "aligned Ferric-Sand Spirals",
+      "keywords": [
+        "ferric-sand spirals"
+      ]
+    },
+    {
+      "id": "A32",
+      "domain": "A",
+      "subdomain": "Energy Crystal Decay",
+      "entity": "Beryl-V2 Compression",
+      "bridge_concept": "emerald Lumina-Oil",
+      "paired_with": "B32",
+      "fact": "Crushing Beryl-V2 crystals under basalt rollers yields thick emerald Lumina-Oil.",
+      "question": "What liquid is yielded by crushing Beryl-V2 crystals under basalt rollers?",
+      "answer": "thick emerald Lumina-Oil",
+      "keywords": [
+        "emerald",
+        "lumina-oil"
+      ]
+    },
+    {
+      "id": "A33",
+      "domain": "A",
+      "subdomain": "Gravitational Mechanics",
+      "entity": "Orbital Apogee Slam",
+      "bridge_concept": "double-weight Baric Press",
+      "paired_with": "B33",
+      "fact": "An Orbital Apogee Slam compresses atmospheric columns and produces a 3-hour double-weight Baric Press.",
+      "question": "What atmospheric pressure event is caused by an Orbital Apogee Slam?",
+      "answer": "a 3-hour double-weight Baric Press",
+      "keywords": [
+        "double-weight",
+        "baric press"
+      ]
+    },
+    {
+      "id": "A34",
+      "domain": "A",
+      "subdomain": "Stellar Radiation",
+      "entity": "Magnetar Whisper",
+      "bridge_concept": "sterile Cyan-Plasma Haze",
+      "paired_with": "B34",
+      "fact": "A brief Magnetar Whisper sweeps upper valleys with a harmless sterile Cyan-Plasma Haze.",
+      "question": "What haze sweeps upper valleys during a Magnetar Whisper?",
+      "answer": "sterile Cyan-Plasma Haze",
+      "keywords": [
+        "cyan-plasma haze"
+      ]
+    },
+    {
+      "id": "A35",
+      "domain": "A",
+      "subdomain": "Thermal & Phase-Shift Laws",
+      "entity": "Vortex Cold-Snap",
+      "bridge_concept": "brittle Slate-Ice Sheets",
+      "paired_with": "B35",
+      "fact": "A Vortex Cold-Snap chills estuary mudflats into brittle Slate-Ice Sheets within twenty minutes.",
+      "question": "What forms over estuary mudflats during a Vortex Cold-Snap?",
+      "answer": "brittle Slate-Ice Sheets",
+      "keywords": [
+        "slate-ice sheets"
+      ]
+    }
+  ],
+  "domain_b": [
+    {
+      "id": "B01",
+      "domain": "B",
+      "subdomain": "Tribal Trade Taboos",
+      "entity": "Silt-Clan",
+      "bridge_concept": "88 kilo-varns acoustic hum",
+      "paired_with": "A01",
+      "fact": "Whenever ambient air vibration reaches 88 kilo-varns, the Silt-Clan halts all salt-barter and seals the Obsidian Granary.",
+      "question": "What does the Silt-Clan do whenever ambient air vibration reaches 88 kilo-varns?",
+      "answer": "halts all salt-barter and seals the Obsidian Granary",
+      "keywords": [
+        "salt-barter",
+        "obsidian granary"
+      ]
+    },
+    {
+      "id": "B02",
+      "domain": "B",
+      "subdomain": "Species Metabolism",
+      "entity": "Gill-Silt Vorak",
+      "bridge_concept": "liquid Veridian Mercury solidifies into crystalline needles",
+      "paired_with": "A02",
+      "fact": "If liquid Veridian Mercury solidifies into crystalline needles, the Gill-Silt Vorak immediately enters a 14-day Petro-Stasis coma.",
+      "question": "What biological state does the Gill-Silt Vorak enter if liquid Veridian Mercury solidifies into crystalline needles?",
+      "answer": "a 14-day Petro-Stasis coma",
+      "keywords": [
+        "14-day",
+        "petro-stasis"
+      ]
+    },
+    {
+      "id": "B03",
+      "domain": "B",
+      "subdomain": "Medicine & Crafts",
+      "entity": "Cinder-Moss Balm",
+      "bridge_concept": "violet Argon-Mist precipitate",
+      "paired_with": "A03",
+      "fact": "Brewers of the Marsh-Guild neutralize Cinder-Moss poison strictly by mixing it with violet Argon-Mist precipitate.",
+      "question": "What substance do Marsh-Guild brewers mix with Cinder-Moss poison to neutralize it?",
+      "answer": "violet Argon-Mist precipitate",
+      "keywords": [
+        "violet",
+        "argon-mist"
+      ]
+    },
+    {
+      "id": "B04",
+      "domain": "B",
+      "subdomain": "Habitat & Migration",
+      "entity": "Kelp-Nomads",
+      "bridge_concept": "amber Chroma-Fog",
+      "paired_with": "A04",
+      "fact": "Upon sighting amber Chroma-Fog, the Kelp-Nomads abandon coastal rafts and climb to the Basalt Spire Caves.",
+      "question": "Where do the Kelp-Nomads relocate upon sighting amber Chroma-Fog?",
+      "answer": "the Basalt Spire Caves",
+      "keywords": [
+        "basalt spire"
+      ]
+    },
+    {
+      "id": "B05",
+      "domain": "B",
+      "subdomain": "Species Metabolism",
+      "entity": "Silica-Blooded Myx",
+      "bridge_concept": "19 kelv-orbs thermal drop",
+      "paired_with": "A05",
+      "fact": "At exactly 19 kelv-orbs, the Silica-Blooded Myx sheds its outer carapace and secretes blue Resin-Wax.",
+      "question": "What does the Silica-Blooded Myx secrete when ambient temperature hits 19 kelv-orbs?",
+      "answer": "blue Resin-Wax",
+      "keywords": [
+        "blue",
+        "resin-wax"
+      ]
+    },
+    {
+      "id": "B06",
+      "domain": "B",
+      "subdomain": "Sensory & Communication",
+      "entity": "Echo-Fin Drifter",
+      "bridge_concept": "southward Magno-Tide inversion",
+      "paired_with": "A06",
+      "fact": "During any southward Magno-Tide inversion, Echo-Fin Drifters lose sonar lock and emit triple crimson light pulses.",
+      "question": "What distress signal do Echo-Fin Drifters emit during a southward Magno-Tide inversion?",
+      "answer": "triple crimson light pulses",
+      "keywords": [
+        "triple crimson",
+        "light pulses"
+      ]
+    },
+    {
+      "id": "B07",
+      "domain": "B",
+      "subdomain": "Tribal Trade Taboos",
+      "entity": "Korrath Barter Code",
+      "bridge_concept": "shattered Vexalite dust",
+      "paired_with": "A07",
+      "fact": "Under the Korrath Barter Code, any merchant carrying shattered Vexalite dust must pay a double Ivory-Shell tariff.",
+      "question": "What penalty applies under the Korrath Barter Code to merchants carrying shattered Vexalite dust?",
+      "answer": "a double Ivory-Shell tariff",
+      "keywords": [
+        "double",
+        "ivory-shell"
+      ]
+    },
+    {
+      "id": "B08",
+      "domain": "B",
+      "subdomain": "Habitat & Migration",
+      "entity": "Spore-Weaver Colony",
+      "bridge_concept": "zero-weight Nephron Lift",
+      "paired_with": "A08",
+      "fact": "Whenever zero-weight Nephron Lift arises, the Spore-Weaver Colony launches its silk seed-pods across the Eastern Rift.",
+      "question": "When does the Spore-Weaver Colony launch its silk seed-pods across the Eastern Rift?",
+      "answer": "whenever zero-weight Nephron Lift arises",
+      "keywords": [
+        "nephron lift",
+        "silk seed-pods"
+      ]
+    },
+    {
+      "id": "B09",
+      "domain": "B",
+      "subdomain": "Medicine & Crafts",
+      "entity": "Vesper Root",
+      "bridge_concept": "ultra-indigo Solmar Beam",
+      "paired_with": "A09",
+      "fact": "Healers activate dormant Vesper Root spores only by illuminating them with an ultra-indigo Solmar Beam.",
+      "question": "How do healers activate dormant Vesper Root spores?",
+      "answer": "by illuminating them with an ultra-indigo Solmar Beam",
+      "keywords": [
+        "ultra-indigo",
+        "solmar beam"
+      ]
+    },
+    {
+      "id": "B10",
+      "domain": "B",
+      "subdomain": "Tribal Trade Taboos",
+      "entity": "Oakhaven Guild",
+      "bridge_concept": "molten Trellium Slag",
+      "paired_with": "A10",
+      "fact": "The Oakhaven Guild bans the export of molten Trellium Slag and confiscates any furnace producing it.",
+      "question": "How does the Oakhaven Guild respond to any furnace producing molten Trellium Slag?",
+      "answer": "bans its export and confiscates the furnace",
+      "keywords": [
+        "confiscates",
+        "bans"
+      ]
+    },
+    {
+      "id": "B11",
+      "domain": "B",
+      "subdomain": "Species Metabolism",
+      "entity": "Tide-Moth",
+      "bridge_concept": "12-second Chrono-Shear lag",
+      "paired_with": "A11",
+      "fact": "When exposed to a 12-second Chrono-Shear lag, the Tide-Moth reverses wingbeat phase and hovers motionless inside amber kelp.",
+      "question": "How does the Tide-Moth behave when exposed to a 12-second Chrono-Shear lag?",
+      "answer": "reverses wingbeat phase and hovers motionless inside amber kelp",
+      "keywords": [
+        "reverses wingbeat",
+        "amber kelp"
+      ]
+    },
+    {
+      "id": "B12",
+      "domain": "B",
+      "subdomain": "Sensory & Communication",
+      "entity": "Reef-Hound Pack",
+      "bridge_concept": "silver Ion-Chime ringing",
+      "paired_with": "A12",
+      "fact": "Hearing silver Ion-Chime ringing causes Reef-Hound Packs to abandon hunting grounds and burrow beneath coral arches.",
+      "question": "How do Reef-Hound Packs react upon hearing silver Ion-Chime ringing?",
+      "answer": "abandon hunting grounds and burrow beneath coral arches",
+      "keywords": [
+        "burrow",
+        "coral arches"
+      ]
+    },
+    {
+      "id": "B13",
+      "domain": "B",
+      "subdomain": "Medicine & Crafts",
+      "entity": "Saffron Kelp-Wine",
+      "bridge_concept": "tri-layered Heavy Brine",
+      "paired_with": "A13",
+      "fact": "Fermentation masters of the Coral Synod require tri-layered Heavy Brine to distill ceremonial Saffron Kelp-Wine.",
+      "question": "What ingredient is required by the Coral Synod to distill ceremonial Saffron Kelp-Wine?",
+      "answer": "tri-layered Heavy Brine",
+      "keywords": [
+        "tri-layered",
+        "heavy brine"
+      ]
+    },
+    {
+      "id": "B14",
+      "domain": "B",
+      "subdomain": "Species Metabolism",
+      "entity": "Glass-Shell Beetle",
+      "bridge_concept": "phosphor-green Halo Ash",
+      "paired_with": "A14",
+      "fact": "Ingesting phosphor-green Halo Ash turns the Glass-Shell Beetle transparent for exactly nine days.",
+      "question": "What happens to a Glass-Shell Beetle after ingesting phosphor-green Halo Ash?",
+      "answer": "turns transparent for exactly nine days",
+      "keywords": [
+        "transparent",
+        "nine days"
+      ]
+    },
+    {
+      "id": "B15",
+      "domain": "B",
+      "subdomain": "Habitat & Migration",
+      "entity": "Mire-Stilt Tribe",
+      "bridge_concept": "sub-zero Frost-Glass Crust",
+      "paired_with": "A15",
+      "fact": "Whenever lagoons freeze into sub-zero Frost-Glass Crust, the Mire-Stilt Tribe switches from reed boats to bone-runner sleds.",
+      "question": "What transport does the Mire-Stilt Tribe switch to when lagoons form sub-zero Frost-Glass Crust?",
+      "answer": "bone-runner sleds",
+      "keywords": [
+        "bone-runner sleds"
+      ]
+    },
+    {
+      "id": "B16",
+      "domain": "B",
+      "subdomain": "Tribal Trade Taboos",
+      "entity": "Vael-Port Charter",
+      "bridge_concept": "eastward Compass-Spin Drift",
+      "paired_with": "A16",
+      "fact": "Under the Vael-Port Charter, all amber-cargo ships must remain docked during eastward Compass-Spin Drift.",
+      "question": "What rule does the Vael-Port Charter enforce during eastward Compass-Spin Drift?",
+      "answer": "all amber-cargo ships must remain docked",
+      "keywords": [
+        "amber-cargo",
+        "docked"
+      ]
+    },
+    {
+      "id": "B17",
+      "domain": "B",
+      "subdomain": "Medicine & Crafts",
+      "entity": "Loom-Singers",
+      "bridge_concept": "warm Ochre Vapor",
+      "paired_with": "A17",
+      "fact": "The Loom-Singers dye ceremonial whale-silk crimson by steaming raw threads in warm Ochre Vapor.",
+      "question": "What gas do the Loom-Singers use to dye ceremonial whale-silk crimson?",
+      "answer": "warm Ochre Vapor",
+      "keywords": [
+        "ochre vapor"
+      ]
+    },
+    {
+      "id": "B18",
+      "domain": "B",
+      "subdomain": "Sensory & Communication",
+      "entity": "Abyssal Lantern-Squid",
+      "bridge_concept": "4-hertz Sub-Baryon Pulse",
+      "paired_with": "A18",
+      "fact": "A 4-hertz Sub-Baryon Pulse summons Abyssal Lantern-Squids to rise to surface reefs in synchronized spirals.",
+      "question": "What triggers Abyssal Lantern-Squids to rise to surface reefs in synchronized spirals?",
+      "answer": "a 4-hertz Sub-Baryon Pulse",
+      "keywords": [
+        "4-hertz",
+        "sub-baryon pulse"
+      ]
+    },
+    {
+      "id": "B19",
+      "domain": "B",
+      "subdomain": "Tribal Trade Taboos",
+      "entity": "Bell-Foundry Caste",
+      "bridge_concept": "pale Cobalt-Static Glow",
+      "paired_with": "A19",
+      "fact": "The Bell-Foundry Caste forbids ringing bronze harbor bells whenever rooftops show a pale Cobalt-Static Glow.",
+      "question": "What activity does the Bell-Foundry Caste forbid when rooftops show a pale Cobalt-Static Glow?",
+      "answer": "ringing bronze harbor bells",
+      "keywords": [
+        "bronze",
+        "harbor bells"
+      ]
+    },
+    {
+      "id": "B20",
+      "domain": "B",
+      "subdomain": "Species Metabolism",
+      "entity": "Cinder-Gecko",
+      "bridge_concept": "silky Quartz-Dew condensation",
+      "paired_with": "A20",
+      "fact": "Licking silky Quartz-Dew condensation doubles the Cinder-Gecko's tail regeneration speed for one lunar month.",
+      "question": "What substance doubles the Cinder-Gecko's tail regeneration speed?",
+      "answer": "silky Quartz-Dew condensation",
+      "keywords": [
+        "quartz-dew"
+      ]
+    },
+    {
+      "id": "B21",
+      "domain": "B",
+      "subdomain": "Habitat & Migration",
+      "entity": "Cliff-Chanter Monks",
+      "bridge_concept": "hollow Echo-Silence Zone",
+      "paired_with": "A21",
+      "fact": "Cliff-Chanter Monks construct their silent meditation vaults exclusively inside a hollow Echo-Silence Zone.",
+      "question": "Where do Cliff-Chanter Monks exclusively build their meditation vaults?",
+      "answer": "inside a hollow Echo-Silence Zone",
+      "keywords": [
+        "echo-silence zone"
+      ]
+    },
+    {
+      "id": "B22",
+      "domain": "B",
+      "subdomain": "Species Metabolism",
+      "entity": "Velvet-Wing Bat",
+      "bridge_concept": "bitter Copper-Sulfate Mist",
+      "paired_with": "A22",
+      "fact": "Inhaling bitter Copper-Sulfate Mist induces temporary wing-cramp in Velvet-Wing Bats, forcing them to roost on driftwood.",
+      "question": "What happens to Velvet-Wing Bats if they inhale bitter Copper-Sulfate Mist?",
+      "answer": "temporary wing-cramp forcing them to roost on driftwood",
+      "keywords": [
+        "wing-cramp",
+        "driftwood"
+      ]
+    },
+    {
+      "id": "B23",
+      "domain": "B",
+      "subdomain": "Tribal Trade Taboos",
+      "entity": "Pearl-Divers Assembly",
+      "bridge_concept": "triple-crest King Tide",
+      "paired_with": "A23",
+      "fact": "During a triple-crest King Tide, the Pearl-Divers Assembly suspends all debt collection until the third ebb.",
+      "question": "What financial rule does the Pearl-Divers Assembly enforce during a triple-crest King Tide?",
+      "answer": "suspends all debt collection until the third ebb",
+      "keywords": [
+        "debt collection",
+        "third ebb"
+      ]
+    },
+    {
+      "id": "B24",
+      "domain": "B",
+      "subdomain": "Sensory & Communication",
+      "entity": "Tundra-Stag Herd",
+      "bridge_concept": "golden Polar Ribbon",
+      "paired_with": "A24",
+      "fact": "Sighting a golden Polar Ribbon triggers Tundra-Stag Herds to clash antlers in a clockwise circle.",
+      "question": "How do Tundra-Stag Herds react upon sighting a golden Polar Ribbon?",
+      "answer": "clash antlers in a clockwise circle",
+      "keywords": [
+        "antlers",
+        "clockwise"
+      ]
+    },
+    {
+      "id": "B25",
+      "domain": "B",
+      "subdomain": "Medicine & Crafts",
+      "entity": "Bone-Menders Circle",
+      "bridge_concept": "vitreous Obsidian Foam",
+      "paired_with": "A25",
+      "fact": "The Bone-Menders Circle carves waterproof fracture splints solely out of vitreous Obsidian Foam.",
+      "question": "What material does the Bone-Menders Circle use to carve waterproof fracture splints?",
+      "answer": "vitreous Obsidian Foam",
+      "keywords": [
+        "obsidian foam"
+      ]
+    },
+    {
+      "id": "B26",
+      "domain": "B",
+      "subdomain": "Species Metabolism",
+      "entity": "Amber-Ant Colony",
+      "bridge_concept": "7-milligauss Static Halo",
+      "paired_with": "A26",
+      "fact": "Inside a 7-milligauss Static Halo, Amber-Ant Colonies double their honey-nectar storage and seal tunnel vents.",
+      "question": "How do Amber-Ant Colonies react inside a 7-milligauss Static Halo?",
+      "answer": "double honey-nectar storage and seal tunnel vents",
+      "keywords": [
+        "honey-nectar",
+        "seal tunnel"
+      ]
+    },
+    {
+      "id": "B27",
+      "domain": "B",
+      "subdomain": "Habitat & Migration",
+      "entity": "River-Reed Weavers",
+      "bridge_concept": "crimson Silt-Glow runoff",
+      "paired_with": "A27",
+      "fact": "When streams turn into crimson Silt-Glow runoff, the River-Reed Weavers divert irrigation sluices toward the Terraced Cisterns.",
+      "question": "Where do River-Reed Weavers divert sluices when streams turn into crimson Silt-Glow runoff?",
+      "answer": "toward the Terraced Cisterns",
+      "keywords": [
+        "terraced cisterns"
+      ]
+    },
+    {
+      "id": "B28",
+      "domain": "B",
+      "subdomain": "Medicine & Crafts",
+      "entity": "Tide-Glass Opticians",
+      "bridge_concept": "spherical Zero-Shear Droplets",
+      "paired_with": "A28",
+      "fact": "Tide-Glass Opticians grind deep-sea diving goggles strictly from spherical Zero-Shear Droplets.",
+      "question": "What raw glass form do Tide-Glass Opticians require to grind diving goggles?",
+      "answer": "spherical Zero-Shear Droplets",
+      "keywords": [
+        "zero-shear droplets"
+      ]
+    },
+    {
+      "id": "B29",
+      "domain": "B",
+      "subdomain": "Habitat & Migration",
+      "entity": "Wool-Yak Shepherds",
+      "bridge_concept": "chalk-white Ion Frost",
+      "paired_with": "A29",
+      "fact": "Once chalk-white Ion Frost covers highland meadows, Wool-Yak Shepherds drive herds down into the Cedar Gorge.",
+      "question": "Where do Wool-Yak Shepherds drive their herds when chalk-white Ion Frost appears?",
+      "answer": "into the Cedar Gorge",
+      "keywords": [
+        "cedar gorge"
+      ]
+    },
+    {
+      "id": "B30",
+      "domain": "B",
+      "subdomain": "Sensory & Communication",
+      "entity": "Frost-Owl Parliament",
+      "bridge_concept": "sharp 62-decibel Ice-Crack Chorus",
+      "paired_with": "A30",
+      "fact": "A sharp 62-decibel Ice-Crack Chorus signals the Frost-Owl Parliament to begin its northern cliff-nesting chorus.",
+      "question": "What acoustic cue signals the Frost-Owl Parliament to begin cliff-nesting?",
+      "answer": "a sharp 62-decibel Ice-Crack Chorus",
+      "keywords": [
+        "ice-crack chorus"
+      ]
+    },
+    {
+      "id": "B31",
+      "domain": "B",
+      "subdomain": "Medicine & Crafts",
+      "entity": "Needle-Smiths of Orin",
+      "bridge_concept": "aligned Ferric-Sand Spirals",
+      "paired_with": "A31",
+      "fact": "The Needle-Smiths of Orin forge non-rusting surgical sutures exclusively from aligned Ferric-Sand Spirals.",
+      "question": "What raw sand formation do the Needle-Smiths of Orin use for non-rusting surgical sutures?",
+      "answer": "aligned Ferric-Sand Spirals",
+      "keywords": [
+        "ferric-sand spirals"
+      ]
+    },
+    {
+      "id": "B32",
+      "domain": "B",
+      "subdomain": "Tribal Trade Taboos",
+      "entity": "Lantern-Keepers Pact",
+      "bridge_concept": "emerald Lumina-Oil",
+      "paired_with": "A32",
+      "fact": "Under the Lantern-Keepers Pact, selling emerald Lumina-Oil after sunset incurs exile to the Salt Shoals.",
+      "question": "What punishment does the Lantern-Keepers Pact impose for selling emerald Lumina-Oil after sunset?",
+      "answer": "exile to the Salt Shoals",
+      "keywords": [
+        "exile",
+        "salt shoals"
+      ]
+    },
+    {
+      "id": "B33",
+      "domain": "B",
+      "subdomain": "Species Metabolism",
+      "entity": "Puff-Lung Toad",
+      "bridge_concept": "double-weight Baric Press",
+      "paired_with": "A33",
+      "fact": "During a double-weight Baric Press, the Puff-Lung Toad deflates its vocal sac and absorbs oxygen through dorsal scales.",
+      "question": "How does the Puff-Lung Toad breathe during a double-weight Baric Press?",
+      "answer": "deflates its vocal sac and absorbs oxygen through dorsal scales",
+      "keywords": [
+        "dorsal scales",
+        "vocal sac"
+      ]
+    },
+    {
+      "id": "B34",
+      "domain": "B",
+      "subdomain": "Medicine & Crafts",
+      "entity": "Herbalist Conclave",
+      "bridge_concept": "sterile Cyan-Plasma Haze",
+      "paired_with": "A34",
+      "fact": "The Herbalist Conclave hangs linen bandages outdoors during sterile Cyan-Plasma Haze to sterilize them without boiling.",
+      "question": "Why does the Herbalist Conclave hang linen bandages outdoors during sterile Cyan-Plasma Haze?",
+      "answer": "to sterilize them without boiling",
+      "keywords": [
+        "sterilize",
+        "without boiling"
+      ]
+    },
+    {
+      "id": "B35",
+      "domain": "B",
+      "subdomain": "Tribal Trade Taboos",
+      "entity": "Clam-Harvesters Guild",
+      "bridge_concept": "brittle Slate-Ice Sheets",
+      "paired_with": "A35",
+      "fact": "The Clam-Harvesters Guild closes all tidal flats and hoists a black wicker basket whenever brittle Slate-Ice Sheets form.",
+      "question": "What signal does the Clam-Harvesters Guild hoist when brittle Slate-Ice Sheets form?",
+      "answer": "a black wicker basket",
+      "keywords": [
+        "black wicker basket"
+      ]
+    }
+  ],
+  "streams": [
+    {
+      "stream_id": 1,
+      "name": "Burst 1: High-Density Novelty Shock (Steps 1-30)",
+      "regime": "burst_1",
+      "step_start": 1,
+      "step_end": 30,
+      "expected_sleep_behavior": "Steep surprise & Fast-LoRA saturation -> 2 autonomous sleep cycles",
+      "items": [
+        {
+          "fact_id": "B05",
+          "domain": "B",
+          "subdomain": "Species Metabolism",
+          "entity": "Silica-Blooded Myx",
+          "bridge_concept": "19 kelv-orbs thermal drop",
+          "is_familiar_repeat": false,
+          "fact": "At exactly 19 kelv-orbs, the Silica-Blooded Myx sheds its outer carapace and secretes blue Resin-Wax.",
+          "question": "What does the Silica-Blooded Myx secrete when ambient temperature hits 19 kelv-orbs?",
+          "answer": "blue Resin-Wax"
+        },
+        {
+          "fact_id": "A15",
+          "domain": "A",
+          "subdomain": "Thermal & Phase-Shift Laws",
+          "entity": "Glacial Albedo Lock",
+          "bridge_concept": "sub-zero Frost-Glass Crust",
+          "is_familiar_repeat": false,
+          "fact": "When cloud reflectivity crosses 91 percent, Glacial Albedo Lock coats lagoons in sub-zero Frost-Glass Crust.",
+          "question": "What surface layer forms on lagoons during Glacial Albedo Lock?",
+          "answer": "sub-zero Frost-Glass Crust"
+        },
+        {
+          "fact_id": "A11",
+          "domain": "A",
+          "subdomain": "Temporal & Magnetic Anomalies",
+          "entity": "Pulsar Drift Wave",
+          "bridge_concept": "12-second Chrono-Shear lag",
+          "is_familiar_repeat": false,
+          "fact": "A Pulsar Drift Wave bends local causal clocks and induces a 12-second Chrono-Shear lag.",
+          "question": "What temporal distortion is induced by a Pulsar Drift Wave?",
+          "answer": "a 12-second Chrono-Shear lag"
+        },
+        {
+          "fact_id": "B12",
+          "domain": "B",
+          "subdomain": "Sensory & Communication",
+          "entity": "Reef-Hound Pack",
+          "bridge_concept": "silver Ion-Chime ringing",
+          "is_familiar_repeat": false,
+          "fact": "Hearing silver Ion-Chime ringing causes Reef-Hound Packs to abandon hunting grounds and burrow beneath coral arches.",
+          "question": "How do Reef-Hound Packs react upon hearing silver Ion-Chime ringing?",
+          "answer": "abandon hunting grounds and burrow beneath coral arches"
+        },
+        {
+          "fact_id": "B08",
+          "domain": "B",
+          "subdomain": "Habitat & Migration",
+          "entity": "Spore-Weaver Colony",
+          "bridge_concept": "zero-weight Nephron Lift",
+          "is_familiar_repeat": false,
+          "fact": "Whenever zero-weight Nephron Lift arises, the Spore-Weaver Colony launches its silk seed-pods across the Eastern Rift.",
+          "question": "When does the Spore-Weaver Colony launch its silk seed-pods across the Eastern Rift?",
+          "answer": "whenever zero-weight Nephron Lift arises"
+        },
+        {
+          "fact_id": "A07",
+          "domain": "A",
+          "subdomain": "Energy Crystal Decay",
+          "entity": "Baryon Thunderwave",
+          "bridge_concept": "shattered Vexalite dust",
+          "is_familiar_repeat": false,
+          "fact": "A Baryon Thunderwave fractures raw Vexalite ingots instantly into glowing shattered Vexalite dust.",
+          "question": "What does a Baryon Thunderwave do to raw Vexalite ingots?",
+          "answer": "fractures them into glowing shattered Vexalite dust"
+        },
+        {
+          "fact_id": "A06",
+          "domain": "A",
+          "subdomain": "Temporal & Magnetic Anomalies",
+          "entity": "Vaelor Twin Eclipse",
+          "bridge_concept": "southward Magno-Tide inversion",
+          "is_familiar_repeat": false,
+          "fact": "During a Vaelor Twin Eclipse, planetary poles flip temporarily and trigger a southward Magno-Tide inversion.",
+          "question": "What magnetic anomaly is triggered during a Vaelor Twin Eclipse?",
+          "answer": "southward Magno-Tide inversion"
+        },
+        {
+          "fact_id": "A13",
+          "domain": "A",
+          "subdomain": "Gravitational Mechanics",
+          "entity": "Quasar Undertow",
+          "bridge_concept": "tri-layered Heavy Brine",
+          "is_familiar_repeat": false,
+          "fact": "A Quasar Undertow compresses tidal estuaries and separates seawater into tri-layered Heavy Brine.",
+          "question": "What substance forms in tidal estuaries during a Quasar Undertow?",
+          "answer": "tri-layered Heavy Brine"
+        },
+        {
+          "fact_id": "A12",
+          "domain": "A",
+          "subdomain": "Energy Crystal Decay",
+          "entity": "Nyx-Quartz Fracture",
+          "bridge_concept": "silver Ion-Chime ringing",
+          "is_familiar_repeat": false,
+          "fact": "Under high atmospheric humidity, Nyx-Quartz Fracture emits continuous silver Ion-Chime ringing.",
+          "question": "What acoustic emission is produced by Nyx-Quartz Fracture in high humidity?",
+          "answer": "continuous silver Ion-Chime ringing"
+        },
+        {
+          "fact_id": "B01",
+          "domain": "B",
+          "subdomain": "Tribal Trade Taboos",
+          "entity": "Silt-Clan",
+          "bridge_concept": "88 kilo-varns acoustic hum",
+          "is_familiar_repeat": false,
+          "fact": "Whenever ambient air vibration reaches 88 kilo-varns, the Silt-Clan halts all salt-barter and seals the Obsidian Granary.",
+          "question": "What does the Silt-Clan do whenever ambient air vibration reaches 88 kilo-varns?",
+          "answer": "halts all salt-barter and seals the Obsidian Granary"
+        },
+        {
+          "fact_id": "A10",
+          "domain": "A",
+          "subdomain": "Thermal & Phase-Shift Laws",
+          "entity": "Pyro-Lattice Ignition",
+          "bridge_concept": "molten Trellium Slag",
+          "is_familiar_repeat": false,
+          "fact": "Pyro-Lattice Ignition melts solid Trellium Mesh at 310 kelv-orbs into molten Trellium Slag.",
+          "question": "What does Pyro-Lattice Ignition turn solid Trellium Mesh into?",
+          "answer": "molten Trellium Slag"
+        },
+        {
+          "fact_id": "B11",
+          "domain": "B",
+          "subdomain": "Species Metabolism",
+          "entity": "Tide-Moth",
+          "bridge_concept": "12-second Chrono-Shear lag",
+          "is_familiar_repeat": false,
+          "fact": "When exposed to a 12-second Chrono-Shear lag, the Tide-Moth reverses wingbeat phase and hovers motionless inside amber kelp.",
+          "question": "How does the Tide-Moth behave when exposed to a 12-second Chrono-Shear lag?",
+          "answer": "reverses wingbeat phase and hovers motionless inside amber kelp"
+        },
+        {
+          "fact_id": "B15",
+          "domain": "B",
+          "subdomain": "Habitat & Migration",
+          "entity": "Mire-Stilt Tribe",
+          "bridge_concept": "sub-zero Frost-Glass Crust",
+          "is_familiar_repeat": false,
+          "fact": "Whenever lagoons freeze into sub-zero Frost-Glass Crust, the Mire-Stilt Tribe switches from reed boats to bone-runner sleds.",
+          "question": "What transport does the Mire-Stilt Tribe switch to when lagoons form sub-zero Frost-Glass Crust?",
+          "answer": "bone-runner sleds"
+        },
+        {
+          "fact_id": "B07",
+          "domain": "B",
+          "subdomain": "Tribal Trade Taboos",
+          "entity": "Korrath Barter Code",
+          "bridge_concept": "shattered Vexalite dust",
+          "is_familiar_repeat": false,
+          "fact": "Under the Korrath Barter Code, any merchant carrying shattered Vexalite dust must pay a double Ivory-Shell tariff.",
+          "question": "What penalty applies under the Korrath Barter Code to merchants carrying shattered Vexalite dust?",
+          "answer": "a double Ivory-Shell tariff"
+        },
+        {
+          "fact_id": "B02",
+          "domain": "B",
+          "subdomain": "Species Metabolism",
+          "entity": "Gill-Silt Vorak",
+          "bridge_concept": "liquid Veridian Mercury solidifies into crystalline needles",
+          "is_familiar_repeat": false,
+          "fact": "If liquid Veridian Mercury solidifies into crystalline needles, the Gill-Silt Vorak immediately enters a 14-day Petro-Stasis coma.",
+          "question": "What biological state does the Gill-Silt Vorak enter if liquid Veridian Mercury solidifies into crystalline needles?",
+          "answer": "a 14-day Petro-Stasis coma"
+        },
+        {
+          "fact_id": "B13",
+          "domain": "B",
+          "subdomain": "Medicine & Crafts",
+          "entity": "Saffron Kelp-Wine",
+          "bridge_concept": "tri-layered Heavy Brine",
+          "is_familiar_repeat": false,
+          "fact": "Fermentation masters of the Coral Synod require tri-layered Heavy Brine to distill ceremonial Saffron Kelp-Wine.",
+          "question": "What ingredient is required by the Coral Synod to distill ceremonial Saffron Kelp-Wine?",
+          "answer": "tri-layered Heavy Brine"
+        },
+        {
+          "fact_id": "A02",
+          "domain": "A",
+          "subdomain": "Energy Crystal Decay",
+          "entity": "Klyth-Graviton Surge",
+          "bridge_concept": "liquid Veridian Mercury solidifies into crystalline needles",
+          "is_familiar_repeat": false,
+          "fact": "When a Klyth-Graviton Surge exceeds 42 milli-tars, all liquid Veridian Mercury instantly solidifies into crystalline needles.",
+          "question": "What happens to liquid Veridian Mercury when a Klyth-Graviton Surge exceeds 42 milli-tars?",
+          "answer": "solidifies into crystalline needles"
+        },
+        {
+          "fact_id": "A14",
+          "domain": "A",
+          "subdomain": "Stellar Radiation",
+          "entity": "Dusk-Comet Grazing",
+          "bridge_concept": "phosphor-green Halo Ash",
+          "is_familiar_repeat": false,
+          "fact": "A Dusk-Comet Grazing burns upper ozone and rains phosphor-green Halo Ash onto island soils.",
+          "question": "What fallout rains onto island soils during a Dusk-Comet Grazing?",
+          "answer": "phosphor-green Halo Ash"
+        },
+        {
+          "fact_id": "B04",
+          "domain": "B",
+          "subdomain": "Habitat & Migration",
+          "entity": "Kelp-Nomads",
+          "bridge_concept": "amber Chroma-Fog",
+          "is_familiar_repeat": false,
+          "fact": "Upon sighting amber Chroma-Fog, the Kelp-Nomads abandon coastal rafts and climb to the Basalt Spire Caves.",
+          "question": "Where do the Kelp-Nomads relocate upon sighting amber Chroma-Fog?",
+          "answer": "the Basalt Spire Caves"
+        },
+        {
+          "fact_id": "A03",
+          "domain": "A",
+          "subdomain": "Energy Crystal Decay",
+          "entity": "Aetherium-K7 Crystal",
+          "bridge_concept": "violet Argon-Mist precipitate",
+          "is_familiar_repeat": false,
+          "fact": "Exposure to moonlight causes Aetherium-K7 Crystal to decay into violet Argon-Mist precipitate within six minutes.",
+          "question": "What substance does Aetherium-K7 Crystal decay into when exposed to moonlight?",
+          "answer": "violet Argon-Mist precipitate"
+        },
+        {
+          "fact_id": "B03",
+          "domain": "B",
+          "subdomain": "Medicine & Crafts",
+          "entity": "Cinder-Moss Balm",
+          "bridge_concept": "violet Argon-Mist precipitate",
+          "is_familiar_repeat": false,
+          "fact": "Brewers of the Marsh-Guild neutralize Cinder-Moss poison strictly by mixing it with violet Argon-Mist precipitate.",
+          "question": "What substance do Marsh-Guild brewers mix with Cinder-Moss poison to neutralize it?",
+          "answer": "violet Argon-Mist precipitate"
+        },
+        {
+          "fact_id": "B14",
+          "domain": "B",
+          "subdomain": "Species Metabolism",
+          "entity": "Glass-Shell Beetle",
+          "bridge_concept": "phosphor-green Halo Ash",
+          "is_familiar_repeat": false,
+          "fact": "Ingesting phosphor-green Halo Ash turns the Glass-Shell Beetle transparent for exactly nine days.",
+          "question": "What happens to a Glass-Shell Beetle after ingesting phosphor-green Halo Ash?",
+          "answer": "turns transparent for exactly nine days"
+        },
+        {
+          "fact_id": "A05",
+          "domain": "A",
+          "subdomain": "Thermal & Phase-Shift Laws",
+          "entity": "Cryo-Vortex Alignment",
+          "bridge_concept": "19 kelv-orbs thermal drop",
+          "is_familiar_repeat": false,
+          "fact": "A Cryo-Vortex Alignment drops surface ambient temperature abruptly to exactly 19 kelv-orbs.",
+          "question": "To what exact temperature does a Cryo-Vortex Alignment drop surface ambient temperature?",
+          "answer": "19 kelv-orbs"
+        },
+        {
+          "fact_id": "B10",
+          "domain": "B",
+          "subdomain": "Tribal Trade Taboos",
+          "entity": "Oakhaven Guild",
+          "bridge_concept": "molten Trellium Slag",
+          "is_familiar_repeat": false,
+          "fact": "The Oakhaven Guild bans the export of molten Trellium Slag and confiscates any furnace producing it.",
+          "question": "How does the Oakhaven Guild respond to any furnace producing molten Trellium Slag?",
+          "answer": "bans its export and confiscates the furnace"
+        },
+        {
+          "fact_id": "A08",
+          "domain": "A",
+          "subdomain": "Gravitational Mechanics",
+          "entity": "Tri-Moon Syzygy",
+          "bridge_concept": "zero-weight Nephron Lift",
+          "is_familiar_repeat": false,
+          "fact": "A Tri-Moon Syzygy cancels vertical gravity across canyons and generates zero-weight Nephron Lift.",
+          "question": "What gravitational effect occurs across canyons during a Tri-Moon Syzygy?",
+          "answer": "zero-weight Nephron Lift"
+        },
+        {
+          "fact_id": "A09",
+          "domain": "A",
+          "subdomain": "Stellar Radiation",
+          "entity": "Ophidian Prism Lens",
+          "bridge_concept": "ultra-indigo Solmar Beam",
+          "is_familiar_repeat": false,
+          "fact": "Passing twilight radiation through an Ophidian Prism Lens focuses it into an ultra-indigo Solmar Beam.",
+          "question": "What beam is produced by passing twilight radiation through an Ophidian Prism Lens?",
+          "answer": "ultra-indigo Solmar Beam"
+        },
+        {
+          "fact_id": "B09",
+          "domain": "B",
+          "subdomain": "Medicine & Crafts",
+          "entity": "Vesper Root",
+          "bridge_concept": "ultra-indigo Solmar Beam",
+          "is_familiar_repeat": false,
+          "fact": "Healers activate dormant Vesper Root spores only by illuminating them with an ultra-indigo Solmar Beam.",
+          "question": "How do healers activate dormant Vesper Root spores?",
+          "answer": "by illuminating them with an ultra-indigo Solmar Beam"
+        },
+        {
+          "fact_id": "A01",
+          "domain": "A",
+          "subdomain": "Gravitational Mechanics",
+          "entity": "Zorvian Perihelion",
+          "bridge_concept": "88 kilo-varns acoustic hum",
+          "is_familiar_repeat": false,
+          "fact": "During a Zorvian Perihelion, planetary crustal resonance locks ambient air vibration at exactly 88 kilo-varns.",
+          "question": "What ambient air vibration frequency is produced during a Zorvian Perihelion?",
+          "answer": "88 kilo-varns"
+        },
+        {
+          "fact_id": "A04",
+          "domain": "A",
+          "subdomain": "Stellar Radiation",
+          "entity": "Helios-Void Flare",
+          "bridge_concept": "amber Chroma-Fog",
+          "is_familiar_repeat": false,
+          "fact": "Every Helios-Void Flare ionizes upper atmospheric dust and blankets lowlands in dense amber Chroma-Fog.",
+          "question": "What atmospheric phenomenon covers lowlands during a Helios-Void Flare?",
+          "answer": "dense amber Chroma-Fog"
+        },
+        {
+          "fact_id": "B06",
+          "domain": "B",
+          "subdomain": "Sensory & Communication",
+          "entity": "Echo-Fin Drifter",
+          "bridge_concept": "southward Magno-Tide inversion",
+          "is_familiar_repeat": false,
+          "fact": "During any southward Magno-Tide inversion, Echo-Fin Drifters lose sonar lock and emit triple crimson light pulses.",
+          "question": "What distress signal do Echo-Fin Drifters emit during a southward Magno-Tide inversion?",
+          "answer": "triple crimson light pulses"
+        }
+      ]
+    },
+    {
+      "stream_id": 2,
+      "name": "Calm Familiar Lull (Steps 31-90)",
+      "regime": "calm_lull",
+      "step_start": 31,
+      "step_end": 90,
+      "expected_sleep_behavior": "60 familiar repeats -> low surprise/fatigue -> HomeoSleep stays AWAKE (0 sleeps), Fixed-Schedule wastes 2/5 budget!",
+      "items": [
+        {
+          "fact_id": "B02",
+          "domain": "B",
+          "subdomain": "Species Metabolism",
+          "entity": "Gill-Silt Vorak",
+          "bridge_concept": "liquid Veridian Mercury solidifies into crystalline needles",
+          "is_familiar_repeat": true,
+          "fact": "If liquid Veridian Mercury solidifies into crystalline needles, the Gill-Silt Vorak immediately enters a 14-day Petro-Stasis coma.",
+          "question": "What biological state does the Gill-Silt Vorak enter if liquid Veridian Mercury solidifies into crystalline needles?",
+          "answer": "a 14-day Petro-Stasis coma"
+        },
+        {
+          "fact_id": "B10",
+          "domain": "B",
+          "subdomain": "Tribal Trade Taboos",
+          "entity": "Oakhaven Guild",
+          "bridge_concept": "molten Trellium Slag",
+          "is_familiar_repeat": true,
+          "fact": "The Oakhaven Guild bans the export of molten Trellium Slag and confiscates any furnace producing it.",
+          "question": "How does the Oakhaven Guild respond to any furnace producing molten Trellium Slag?",
+          "answer": "bans its export and confiscates the furnace"
+        },
+        {
+          "fact_id": "B13",
+          "domain": "B",
+          "subdomain": "Medicine & Crafts",
+          "entity": "Saffron Kelp-Wine",
+          "bridge_concept": "tri-layered Heavy Brine",
+          "is_familiar_repeat": true,
+          "fact": "Fermentation masters of the Coral Synod require tri-layered Heavy Brine to distill ceremonial Saffron Kelp-Wine.",
+          "question": "What ingredient is required by the Coral Synod to distill ceremonial Saffron Kelp-Wine?",
+          "answer": "tri-layered Heavy Brine"
+        },
+        {
+          "fact_id": "B11",
+          "domain": "B",
+          "subdomain": "Species Metabolism",
+          "entity": "Tide-Moth",
+          "bridge_concept": "12-second Chrono-Shear lag",
+          "is_familiar_repeat": true,
+          "fact": "When exposed to a 12-second Chrono-Shear lag, the Tide-Moth reverses wingbeat phase and hovers motionless inside amber kelp.",
+          "question": "How does the Tide-Moth behave when exposed to a 12-second Chrono-Shear lag?",
+          "answer": "reverses wingbeat phase and hovers motionless inside amber kelp"
+        },
+        {
+          "fact_id": "A02",
+          "domain": "A",
+          "subdomain": "Energy Crystal Decay",
+          "entity": "Klyth-Graviton Surge",
+          "bridge_concept": "liquid Veridian Mercury solidifies into crystalline needles",
+          "is_familiar_repeat": true,
+          "fact": "When a Klyth-Graviton Surge exceeds 42 milli-tars, all liquid Veridian Mercury instantly solidifies into crystalline needles.",
+          "question": "What happens to liquid Veridian Mercury when a Klyth-Graviton Surge exceeds 42 milli-tars?",
+          "answer": "solidifies into crystalline needles"
+        },
+        {
+          "fact_id": "B03",
+          "domain": "B",
+          "subdomain": "Medicine & Crafts",
+          "entity": "Cinder-Moss Balm",
+          "bridge_concept": "violet Argon-Mist precipitate",
+          "is_familiar_repeat": true,
+          "fact": "Brewers of the Marsh-Guild neutralize Cinder-Moss poison strictly by mixing it with violet Argon-Mist precipitate.",
+          "question": "What substance do Marsh-Guild brewers mix with Cinder-Moss poison to neutralize it?",
+          "answer": "violet Argon-Mist precipitate"
+        },
+        {
+          "fact_id": "A14",
+          "domain": "A",
+          "subdomain": "Stellar Radiation",
+          "entity": "Dusk-Comet Grazing",
+          "bridge_concept": "phosphor-green Halo Ash",
+          "is_familiar_repeat": true,
+          "fact": "A Dusk-Comet Grazing burns upper ozone and rains phosphor-green Halo Ash onto island soils.",
+          "question": "What fallout rains onto island soils during a Dusk-Comet Grazing?",
+          "answer": "phosphor-green Halo Ash"
+        },
+        {
+          "fact_id": "A13",
+          "domain": "A",
+          "subdomain": "Gravitational Mechanics",
+          "entity": "Quasar Undertow",
+          "bridge_concept": "tri-layered Heavy Brine",
+          "is_familiar_repeat": true,
+          "fact": "A Quasar Undertow compresses tidal estuaries and separates seawater into tri-layered Heavy Brine.",
+          "question": "What substance forms in tidal estuaries during a Quasar Undertow?",
+          "answer": "tri-layered Heavy Brine"
+        },
+        {
+          "fact_id": "B09",
+          "domain": "B",
+          "subdomain": "Medicine & Crafts",
+          "entity": "Vesper Root",
+          "bridge_concept": "ultra-indigo Solmar Beam",
+          "is_familiar_repeat": true,
+          "fact": "Healers activate dormant Vesper Root spores only by illuminating them with an ultra-indigo Solmar Beam.",
+          "question": "How do healers activate dormant Vesper Root spores?",
+          "answer": "by illuminating them with an ultra-indigo Solmar Beam"
+        },
+        {
+          "fact_id": "A03",
+          "domain": "A",
+          "subdomain": "Energy Crystal Decay",
+          "entity": "Aetherium-K7 Crystal",
+          "bridge_concept": "violet Argon-Mist precipitate",
+          "is_familiar_repeat": true,
+          "fact": "Exposure to moonlight causes Aetherium-K7 Crystal to decay into violet Argon-Mist precipitate within six minutes.",
+          "question": "What substance does Aetherium-K7 Crystal decay into when exposed to moonlight?",
+          "answer": "violet Argon-Mist precipitate"
+        },
+        {
+          "fact_id": "B01",
+          "domain": "B",
+          "subdomain": "Tribal Trade Taboos",
+          "entity": "Silt-Clan",
+          "bridge_concept": "88 kilo-varns acoustic hum",
+          "is_familiar_repeat": true,
+          "fact": "Whenever ambient air vibration reaches 88 kilo-varns, the Silt-Clan halts all salt-barter and seals the Obsidian Granary.",
+          "question": "What does the Silt-Clan do whenever ambient air vibration reaches 88 kilo-varns?",
+          "answer": "halts all salt-barter and seals the Obsidian Granary"
+        },
+        {
+          "fact_id": "B15",
+          "domain": "B",
+          "subdomain": "Habitat & Migration",
+          "entity": "Mire-Stilt Tribe",
+          "bridge_concept": "sub-zero Frost-Glass Crust",
+          "is_familiar_repeat": true,
+          "fact": "Whenever lagoons freeze into sub-zero Frost-Glass Crust, the Mire-Stilt Tribe switches from reed boats to bone-runner sleds.",
+          "question": "What transport does the Mire-Stilt Tribe switch to when lagoons form sub-zero Frost-Glass Crust?",
+          "answer": "bone-runner sleds"
+        },
+        {
+          "fact_id": "A01",
+          "domain": "A",
+          "subdomain": "Gravitational Mechanics",
+          "entity": "Zorvian Perihelion",
+          "bridge_concept": "88 kilo-varns acoustic hum",
+          "is_familiar_repeat": true,
+          "fact": "During a Zorvian Perihelion, planetary crustal resonance locks ambient air vibration at exactly 88 kilo-varns.",
+          "question": "What ambient air vibration frequency is produced during a Zorvian Perihelion?",
+          "answer": "88 kilo-varns"
+        },
+        {
+          "fact_id": "A15",
+          "domain": "A",
+          "subdomain": "Thermal & Phase-Shift Laws",
+          "entity": "Glacial Albedo Lock",
+          "bridge_concept": "sub-zero Frost-Glass Crust",
+          "is_familiar_repeat": true,
+          "fact": "When cloud reflectivity crosses 91 percent, Glacial Albedo Lock coats lagoons in sub-zero Frost-Glass Crust.",
+          "question": "What surface layer forms on lagoons during Glacial Albedo Lock?",
+          "answer": "sub-zero Frost-Glass Crust"
+        },
+        {
+          "fact_id": "B06",
+          "domain": "B",
+          "subdomain": "Sensory & Communication",
+          "entity": "Echo-Fin Drifter",
+          "bridge_concept": "southward Magno-Tide inversion",
+          "is_familiar_repeat": true,
+          "fact": "During any southward Magno-Tide inversion, Echo-Fin Drifters lose sonar lock and emit triple crimson light pulses.",
+          "question": "What distress signal do Echo-Fin Drifters emit during a southward Magno-Tide inversion?",
+          "answer": "triple crimson light pulses"
+        },
+        {
+          "fact_id": "A11",
+          "domain": "A",
+          "subdomain": "Temporal & Magnetic Anomalies",
+          "entity": "Pulsar Drift Wave",
+          "bridge_concept": "12-second Chrono-Shear lag",
+          "is_familiar_repeat": true,
+          "fact": "A Pulsar Drift Wave bends local causal clocks and induces a 12-second Chrono-Shear lag.",
+          "question": "What temporal distortion is induced by a Pulsar Drift Wave?",
+          "answer": "a 12-second Chrono-Shear lag"
+        },
+        {
+          "fact_id": "B12",
+          "domain": "B",
+          "subdomain": "Sensory & Communication",
+          "entity": "Reef-Hound Pack",
+          "bridge_concept": "silver Ion-Chime ringing",
+          "is_familiar_repeat": true,
+          "fact": "Hearing silver Ion-Chime ringing causes Reef-Hound Packs to abandon hunting grounds and burrow beneath coral arches.",
+          "question": "How do Reef-Hound Packs react upon hearing silver Ion-Chime ringing?",
+          "answer": "abandon hunting grounds and burrow beneath coral arches"
+        },
+        {
+          "fact_id": "B14",
+          "domain": "B",
+          "subdomain": "Species Metabolism",
+          "entity": "Glass-Shell Beetle",
+          "bridge_concept": "phosphor-green Halo Ash",
+          "is_familiar_repeat": true,
+          "fact": "Ingesting phosphor-green Halo Ash turns the Glass-Shell Beetle transparent for exactly nine days.",
+          "question": "What happens to a Glass-Shell Beetle after ingesting phosphor-green Halo Ash?",
+          "answer": "turns transparent for exactly nine days"
+        },
+        {
+          "fact_id": "A06",
+          "domain": "A",
+          "subdomain": "Temporal & Magnetic Anomalies",
+          "entity": "Vaelor Twin Eclipse",
+          "bridge_concept": "southward Magno-Tide inversion",
+          "is_familiar_repeat": true,
+          "fact": "During a Vaelor Twin Eclipse, planetary poles flip temporarily and trigger a southward Magno-Tide inversion.",
+          "question": "What magnetic anomaly is triggered during a Vaelor Twin Eclipse?",
+          "answer": "southward Magno-Tide inversion"
+        },
+        {
+          "fact_id": "B08",
+          "domain": "B",
+          "subdomain": "Habitat & Migration",
+          "entity": "Spore-Weaver Colony",
+          "bridge_concept": "zero-weight Nephron Lift",
+          "is_familiar_repeat": true,
+          "fact": "Whenever zero-weight Nephron Lift arises, the Spore-Weaver Colony launches its silk seed-pods across the Eastern Rift.",
+          "question": "When does the Spore-Weaver Colony launch its silk seed-pods across the Eastern Rift?",
+          "answer": "whenever zero-weight Nephron Lift arises"
+        },
+        {
+          "fact_id": "A04",
+          "domain": "A",
+          "subdomain": "Stellar Radiation",
+          "entity": "Helios-Void Flare",
+          "bridge_concept": "amber Chroma-Fog",
+          "is_familiar_repeat": true,
+          "fact": "Every Helios-Void Flare ionizes upper atmospheric dust and blankets lowlands in dense amber Chroma-Fog.",
+          "question": "What atmospheric phenomenon covers lowlands during a Helios-Void Flare?",
+          "answer": "dense amber Chroma-Fog"
+        },
+        {
+          "fact_id": "A10",
+          "domain": "A",
+          "subdomain": "Thermal & Phase-Shift Laws",
+          "entity": "Pyro-Lattice Ignition",
+          "bridge_concept": "molten Trellium Slag",
+          "is_familiar_repeat": true,
+          "fact": "Pyro-Lattice Ignition melts solid Trellium Mesh at 310 kelv-orbs into molten Trellium Slag.",
+          "question": "What does Pyro-Lattice Ignition turn solid Trellium Mesh into?",
+          "answer": "molten Trellium Slag"
+        },
+        {
+          "fact_id": "B07",
+          "domain": "B",
+          "subdomain": "Tribal Trade Taboos",
+          "entity": "Korrath Barter Code",
+          "bridge_concept": "shattered Vexalite dust",
+          "is_familiar_repeat": true,
+          "fact": "Under the Korrath Barter Code, any merchant carrying shattered Vexalite dust must pay a double Ivory-Shell tariff.",
+          "question": "What penalty applies under the Korrath Barter Code to merchants carrying shattered Vexalite dust?",
+          "answer": "a double Ivory-Shell tariff"
+        },
+        {
+          "fact_id": "A05",
+          "domain": "A",
+          "subdomain": "Thermal & Phase-Shift Laws",
+          "entity": "Cryo-Vortex Alignment",
+          "bridge_concept": "19 kelv-orbs thermal drop",
+          "is_familiar_repeat": true,
+          "fact": "A Cryo-Vortex Alignment drops surface ambient temperature abruptly to exactly 19 kelv-orbs.",
+          "question": "To what exact temperature does a Cryo-Vortex Alignment drop surface ambient temperature?",
+          "answer": "19 kelv-orbs"
+        },
+        {
+          "fact_id": "A07",
+          "domain": "A",
+          "subdomain": "Energy Crystal Decay",
+          "entity": "Baryon Thunderwave",
+          "bridge_concept": "shattered Vexalite dust",
+          "is_familiar_repeat": true,
+          "fact": "A Baryon Thunderwave fractures raw Vexalite ingots instantly into glowing shattered Vexalite dust.",
+          "question": "What does a Baryon Thunderwave do to raw Vexalite ingots?",
+          "answer": "fractures them into glowing shattered Vexalite dust"
+        },
+        {
+          "fact_id": "A08",
+          "domain": "A",
+          "subdomain": "Gravitational Mechanics",
+          "entity": "Tri-Moon Syzygy",
+          "bridge_concept": "zero-weight Nephron Lift",
+          "is_familiar_repeat": true,
+          "fact": "A Tri-Moon Syzygy cancels vertical gravity across canyons and generates zero-weight Nephron Lift.",
+          "question": "What gravitational effect occurs across canyons during a Tri-Moon Syzygy?",
+          "answer": "zero-weight Nephron Lift"
+        },
+        {
+          "fact_id": "B05",
+          "domain": "B",
+          "subdomain": "Species Metabolism",
+          "entity": "Silica-Blooded Myx",
+          "bridge_concept": "19 kelv-orbs thermal drop",
+          "is_familiar_repeat": true,
+          "fact": "At exactly 19 kelv-orbs, the Silica-Blooded Myx sheds its outer carapace and secretes blue Resin-Wax.",
+          "question": "What does the Silica-Blooded Myx secrete when ambient temperature hits 19 kelv-orbs?",
+          "answer": "blue Resin-Wax"
+        },
+        {
+          "fact_id": "A09",
+          "domain": "A",
+          "subdomain": "Stellar Radiation",
+          "entity": "Ophidian Prism Lens",
+          "bridge_concept": "ultra-indigo Solmar Beam",
+          "is_familiar_repeat": true,
+          "fact": "Passing twilight radiation through an Ophidian Prism Lens focuses it into an ultra-indigo Solmar Beam.",
+          "question": "What beam is produced by passing twilight radiation through an Ophidian Prism Lens?",
+          "answer": "ultra-indigo Solmar Beam"
+        },
+        {
+          "fact_id": "A12",
+          "domain": "A",
+          "subdomain": "Energy Crystal Decay",
+          "entity": "Nyx-Quartz Fracture",
+          "bridge_concept": "silver Ion-Chime ringing",
+          "is_familiar_repeat": true,
+          "fact": "Under high atmospheric humidity, Nyx-Quartz Fracture emits continuous silver Ion-Chime ringing.",
+          "question": "What acoustic emission is produced by Nyx-Quartz Fracture in high humidity?",
+          "answer": "continuous silver Ion-Chime ringing"
+        },
+        {
+          "fact_id": "B04",
+          "domain": "B",
+          "subdomain": "Habitat & Migration",
+          "entity": "Kelp-Nomads",
+          "bridge_concept": "amber Chroma-Fog",
+          "is_familiar_repeat": true,
+          "fact": "Upon sighting amber Chroma-Fog, the Kelp-Nomads abandon coastal rafts and climb to the Basalt Spire Caves.",
+          "question": "Where do the Kelp-Nomads relocate upon sighting amber Chroma-Fog?",
+          "answer": "the Basalt Spire Caves"
+        },
+        {
+          "fact_id": "B07",
+          "domain": "B",
+          "subdomain": "Tribal Trade Taboos",
+          "entity": "Korrath Barter Code",
+          "bridge_concept": "shattered Vexalite dust",
+          "is_familiar_repeat": true,
+          "fact": "Under the Korrath Barter Code, any merchant carrying shattered Vexalite dust must pay a double Ivory-Shell tariff.",
+          "question": "What penalty applies under the Korrath Barter Code to merchants carrying shattered Vexalite dust?",
+          "answer": "a double Ivory-Shell tariff"
+        },
+        {
+          "fact_id": "B02",
+          "domain": "B",
+          "subdomain": "Species Metabolism",
+          "entity": "Gill-Silt Vorak",
+          "bridge_concept": "liquid Veridian Mercury solidifies into crystalline needles",
+          "is_familiar_repeat": true,
+          "fact": "If liquid Veridian Mercury solidifies into crystalline needles, the Gill-Silt Vorak immediately enters a 14-day Petro-Stasis coma.",
+          "question": "What biological state does the Gill-Silt Vorak enter if liquid Veridian Mercury solidifies into crystalline needles?",
+          "answer": "a 14-day Petro-Stasis coma"
+        },
+        {
+          "fact_id": "A08",
+          "domain": "A",
+          "subdomain": "Gravitational Mechanics",
+          "entity": "Tri-Moon Syzygy",
+          "bridge_concept": "zero-weight Nephron Lift",
+          "is_familiar_repeat": true,
+          "fact": "A Tri-Moon Syzygy cancels vertical gravity across canyons and generates zero-weight Nephron Lift.",
+          "question": "What gravitational effect occurs across canyons during a Tri-Moon Syzygy?",
+          "answer": "zero-weight Nephron Lift"
+        },
+        {
+          "fact_id": "B14",
+          "domain": "B",
+          "subdomain": "Species Metabolism",
+          "entity": "Glass-Shell Beetle",
+          "bridge_concept": "phosphor-green Halo Ash",
+          "is_familiar_repeat": true,
+          "fact": "Ingesting phosphor-green Halo Ash turns the Glass-Shell Beetle transparent for exactly nine days.",
+          "question": "What happens to a Glass-Shell Beetle after ingesting phosphor-green Halo Ash?",
+          "answer": "turns transparent for exactly nine days"
+        },
+        {
+          "fact_id": "B05",
+          "domain": "B",
+          "subdomain": "Species Metabolism",
+          "entity": "Silica-Blooded Myx",
+          "bridge_concept": "19 kelv-orbs thermal drop",
+          "is_familiar_repeat": true,
+          "fact": "At exactly 19 kelv-orbs, the Silica-Blooded Myx sheds its outer carapace and secretes blue Resin-Wax.",
+          "question": "What does the Silica-Blooded Myx secrete when ambient temperature hits 19 kelv-orbs?",
+          "answer": "blue Resin-Wax"
+        },
+        {
+          "fact_id": "B13",
+          "domain": "B",
+          "subdomain": "Medicine & Crafts",
+          "entity": "Saffron Kelp-Wine",
+          "bridge_concept": "tri-layered Heavy Brine",
+          "is_familiar_repeat": true,
+          "fact": "Fermentation masters of the Coral Synod require tri-layered Heavy Brine to distill ceremonial Saffron Kelp-Wine.",
+          "question": "What ingredient is required by the Coral Synod to distill ceremonial Saffron Kelp-Wine?",
+          "answer": "tri-layered Heavy Brine"
+        },
+        {
+          "fact_id": "A12",
+          "domain": "A",
+          "subdomain": "Energy Crystal Decay",
+          "entity": "Nyx-Quartz Fracture",
+          "bridge_concept": "silver Ion-Chime ringing",
+          "is_familiar_repeat": true,
+          "fact": "Under high atmospheric humidity, Nyx-Quartz Fracture emits continuous silver Ion-Chime ringing.",
+          "question": "What acoustic emission is produced by Nyx-Quartz Fracture in high humidity?",
+          "answer": "continuous silver Ion-Chime ringing"
+        },
+        {
+          "fact_id": "A02",
+          "domain": "A",
+          "subdomain": "Energy Crystal Decay",
+          "entity": "Klyth-Graviton Surge",
+          "bridge_concept": "liquid Veridian Mercury solidifies into crystalline needles",
+          "is_familiar_repeat": true,
+          "fact": "When a Klyth-Graviton Surge exceeds 42 milli-tars, all liquid Veridian Mercury instantly solidifies into crystalline needles.",
+          "question": "What happens to liquid Veridian Mercury when a Klyth-Graviton Surge exceeds 42 milli-tars?",
+          "answer": "solidifies into crystalline needles"
+        },
+        {
+          "fact_id": "A01",
+          "domain": "A",
+          "subdomain": "Gravitational Mechanics",
+          "entity": "Zorvian Perihelion",
+          "bridge_concept": "88 kilo-varns acoustic hum",
+          "is_familiar_repeat": true,
+          "fact": "During a Zorvian Perihelion, planetary crustal resonance locks ambient air vibration at exactly 88 kilo-varns.",
+          "question": "What ambient air vibration frequency is produced during a Zorvian Perihelion?",
+          "answer": "88 kilo-varns"
+        },
+        {
+          "fact_id": "B06",
+          "domain": "B",
+          "subdomain": "Sensory & Communication",
+          "entity": "Echo-Fin Drifter",
+          "bridge_concept": "southward Magno-Tide inversion",
+          "is_familiar_repeat": true,
+          "fact": "During any southward Magno-Tide inversion, Echo-Fin Drifters lose sonar lock and emit triple crimson light pulses.",
+          "question": "What distress signal do Echo-Fin Drifters emit during a southward Magno-Tide inversion?",
+          "answer": "triple crimson light pulses"
+        },
+        {
+          "fact_id": "A09",
+          "domain": "A",
+          "subdomain": "Stellar Radiation",
+          "entity": "Ophidian Prism Lens",
+          "bridge_concept": "ultra-indigo Solmar Beam",
+          "is_familiar_repeat": true,
+          "fact": "Passing twilight radiation through an Ophidian Prism Lens focuses it into an ultra-indigo Solmar Beam.",
+          "question": "What beam is produced by passing twilight radiation through an Ophidian Prism Lens?",
+          "answer": "ultra-indigo Solmar Beam"
+        },
+        {
+          "fact_id": "A07",
+          "domain": "A",
+          "subdomain": "Energy Crystal Decay",
+          "entity": "Baryon Thunderwave",
+          "bridge_concept": "shattered Vexalite dust",
+          "is_familiar_repeat": true,
+          "fact": "A Baryon Thunderwave fractures raw Vexalite ingots instantly into glowing shattered Vexalite dust.",
+          "question": "What does a Baryon Thunderwave do to raw Vexalite ingots?",
+          "answer": "fractures them into glowing shattered Vexalite dust"
+        },
+        {
+          "fact_id": "A10",
+          "domain": "A",
+          "subdomain": "Thermal & Phase-Shift Laws",
+          "entity": "Pyro-Lattice Ignition",
+          "bridge_concept": "molten Trellium Slag",
+          "is_familiar_repeat": true,
+          "fact": "Pyro-Lattice Ignition melts solid Trellium Mesh at 310 kelv-orbs into molten Trellium Slag.",
+          "question": "What does Pyro-Lattice Ignition turn solid Trellium Mesh into?",
+          "answer": "molten Trellium Slag"
+        },
+        {
+          "fact_id": "A14",
+          "domain": "A",
+          "subdomain": "Stellar Radiation",
+          "entity": "Dusk-Comet Grazing",
+          "bridge_concept": "phosphor-green Halo Ash",
+          "is_familiar_repeat": true,
+          "fact": "A Dusk-Comet Grazing burns upper ozone and rains phosphor-green Halo Ash onto island soils.",
+          "question": "What fallout rains onto island soils during a Dusk-Comet Grazing?",
+          "answer": "phosphor-green Halo Ash"
+        },
+        {
+          "fact_id": "B08",
+          "domain": "B",
+          "subdomain": "Habitat & Migration",
+          "entity": "Spore-Weaver Colony",
+          "bridge_concept": "zero-weight Nephron Lift",
+          "is_familiar_repeat": true,
+          "fact": "Whenever zero-weight Nephron Lift arises, the Spore-Weaver Colony launches its silk seed-pods across the Eastern Rift.",
+          "question": "When does the Spore-Weaver Colony launch its silk seed-pods across the Eastern Rift?",
+          "answer": "whenever zero-weight Nephron Lift arises"
+        },
+        {
+          "fact_id": "B15",
+          "domain": "B",
+          "subdomain": "Habitat & Migration",
+          "entity": "Mire-Stilt Tribe",
+          "bridge_concept": "sub-zero Frost-Glass Crust",
+          "is_familiar_repeat": true,
+          "fact": "Whenever lagoons freeze into sub-zero Frost-Glass Crust, the Mire-Stilt Tribe switches from reed boats to bone-runner sleds.",
+          "question": "What transport does the Mire-Stilt Tribe switch to when lagoons form sub-zero Frost-Glass Crust?",
+          "answer": "bone-runner sleds"
+        },
+        {
+          "fact_id": "B12",
+          "domain": "B",
+          "subdomain": "Sensory & Communication",
+          "entity": "Reef-Hound Pack",
+          "bridge_concept": "silver Ion-Chime ringing",
+          "is_familiar_repeat": true,
+          "fact": "Hearing silver Ion-Chime ringing causes Reef-Hound Packs to abandon hunting grounds and burrow beneath coral arches.",
+          "question": "How do Reef-Hound Packs react upon hearing silver Ion-Chime ringing?",
+          "answer": "abandon hunting grounds and burrow beneath coral arches"
+        },
+        {
+          "fact_id": "A04",
+          "domain": "A",
+          "subdomain": "Stellar Radiation",
+          "entity": "Helios-Void Flare",
+          "bridge_concept": "amber Chroma-Fog",
+          "is_familiar_repeat": true,
+          "fact": "Every Helios-Void Flare ionizes upper atmospheric dust and blankets lowlands in dense amber Chroma-Fog.",
+          "question": "What atmospheric phenomenon covers lowlands during a Helios-Void Flare?",
+          "answer": "dense amber Chroma-Fog"
+        },
+        {
+          "fact_id": "B10",
+          "domain": "B",
+          "subdomain": "Tribal Trade Taboos",
+          "entity": "Oakhaven Guild",
+          "bridge_concept": "molten Trellium Slag",
+          "is_familiar_repeat": true,
+          "fact": "The Oakhaven Guild bans the export of molten Trellium Slag and confiscates any furnace producing it.",
+          "question": "How does the Oakhaven Guild respond to any furnace producing molten Trellium Slag?",
+          "answer": "bans its export and confiscates the furnace"
+        },
+        {
+          "fact_id": "B01",
+          "domain": "B",
+          "subdomain": "Tribal Trade Taboos",
+          "entity": "Silt-Clan",
+          "bridge_concept": "88 kilo-varns acoustic hum",
+          "is_familiar_repeat": true,
+          "fact": "Whenever ambient air vibration reaches 88 kilo-varns, the Silt-Clan halts all salt-barter and seals the Obsidian Granary.",
+          "question": "What does the Silt-Clan do whenever ambient air vibration reaches 88 kilo-varns?",
+          "answer": "halts all salt-barter and seals the Obsidian Granary"
+        },
+        {
+          "fact_id": "A13",
+          "domain": "A",
+          "subdomain": "Gravitational Mechanics",
+          "entity": "Quasar Undertow",
+          "bridge_concept": "tri-layered Heavy Brine",
+          "is_familiar_repeat": true,
+          "fact": "A Quasar Undertow compresses tidal estuaries and separates seawater into tri-layered Heavy Brine.",
+          "question": "What substance forms in tidal estuaries during a Quasar Undertow?",
+          "answer": "tri-layered Heavy Brine"
+        },
+        {
+          "fact_id": "A15",
+          "domain": "A",
+          "subdomain": "Thermal & Phase-Shift Laws",
+          "entity": "Glacial Albedo Lock",
+          "bridge_concept": "sub-zero Frost-Glass Crust",
+          "is_familiar_repeat": true,
+          "fact": "When cloud reflectivity crosses 91 percent, Glacial Albedo Lock coats lagoons in sub-zero Frost-Glass Crust.",
+          "question": "What surface layer forms on lagoons during Glacial Albedo Lock?",
+          "answer": "sub-zero Frost-Glass Crust"
+        },
+        {
+          "fact_id": "A11",
+          "domain": "A",
+          "subdomain": "Temporal & Magnetic Anomalies",
+          "entity": "Pulsar Drift Wave",
+          "bridge_concept": "12-second Chrono-Shear lag",
+          "is_familiar_repeat": true,
+          "fact": "A Pulsar Drift Wave bends local causal clocks and induces a 12-second Chrono-Shear lag.",
+          "question": "What temporal distortion is induced by a Pulsar Drift Wave?",
+          "answer": "a 12-second Chrono-Shear lag"
+        },
+        {
+          "fact_id": "A05",
+          "domain": "A",
+          "subdomain": "Thermal & Phase-Shift Laws",
+          "entity": "Cryo-Vortex Alignment",
+          "bridge_concept": "19 kelv-orbs thermal drop",
+          "is_familiar_repeat": true,
+          "fact": "A Cryo-Vortex Alignment drops surface ambient temperature abruptly to exactly 19 kelv-orbs.",
+          "question": "To what exact temperature does a Cryo-Vortex Alignment drop surface ambient temperature?",
+          "answer": "19 kelv-orbs"
+        },
+        {
+          "fact_id": "A06",
+          "domain": "A",
+          "subdomain": "Temporal & Magnetic Anomalies",
+          "entity": "Vaelor Twin Eclipse",
+          "bridge_concept": "southward Magno-Tide inversion",
+          "is_familiar_repeat": true,
+          "fact": "During a Vaelor Twin Eclipse, planetary poles flip temporarily and trigger a southward Magno-Tide inversion.",
+          "question": "What magnetic anomaly is triggered during a Vaelor Twin Eclipse?",
+          "answer": "southward Magno-Tide inversion"
+        },
+        {
+          "fact_id": "B04",
+          "domain": "B",
+          "subdomain": "Habitat & Migration",
+          "entity": "Kelp-Nomads",
+          "bridge_concept": "amber Chroma-Fog",
+          "is_familiar_repeat": true,
+          "fact": "Upon sighting amber Chroma-Fog, the Kelp-Nomads abandon coastal rafts and climb to the Basalt Spire Caves.",
+          "question": "Where do the Kelp-Nomads relocate upon sighting amber Chroma-Fog?",
+          "answer": "the Basalt Spire Caves"
+        },
+        {
+          "fact_id": "B11",
+          "domain": "B",
+          "subdomain": "Species Metabolism",
+          "entity": "Tide-Moth",
+          "bridge_concept": "12-second Chrono-Shear lag",
+          "is_familiar_repeat": true,
+          "fact": "When exposed to a 12-second Chrono-Shear lag, the Tide-Moth reverses wingbeat phase and hovers motionless inside amber kelp.",
+          "question": "How does the Tide-Moth behave when exposed to a 12-second Chrono-Shear lag?",
+          "answer": "reverses wingbeat phase and hovers motionless inside amber kelp"
+        },
+        {
+          "fact_id": "A03",
+          "domain": "A",
+          "subdomain": "Energy Crystal Decay",
+          "entity": "Aetherium-K7 Crystal",
+          "bridge_concept": "violet Argon-Mist precipitate",
+          "is_familiar_repeat": true,
+          "fact": "Exposure to moonlight causes Aetherium-K7 Crystal to decay into violet Argon-Mist precipitate within six minutes.",
+          "question": "What substance does Aetherium-K7 Crystal decay into when exposed to moonlight?",
+          "answer": "violet Argon-Mist precipitate"
+        },
+        {
+          "fact_id": "B03",
+          "domain": "B",
+          "subdomain": "Medicine & Crafts",
+          "entity": "Cinder-Moss Balm",
+          "bridge_concept": "violet Argon-Mist precipitate",
+          "is_familiar_repeat": true,
+          "fact": "Brewers of the Marsh-Guild neutralize Cinder-Moss poison strictly by mixing it with violet Argon-Mist precipitate.",
+          "question": "What substance do Marsh-Guild brewers mix with Cinder-Moss poison to neutralize it?",
+          "answer": "violet Argon-Mist precipitate"
+        },
+        {
+          "fact_id": "B09",
+          "domain": "B",
+          "subdomain": "Medicine & Crafts",
+          "entity": "Vesper Root",
+          "bridge_concept": "ultra-indigo Solmar Beam",
+          "is_familiar_repeat": true,
+          "fact": "Healers activate dormant Vesper Root spores only by illuminating them with an ultra-indigo Solmar Beam.",
+          "question": "How do healers activate dormant Vesper Root spores?",
+          "answer": "by illuminating them with an ultra-indigo Solmar Beam"
+        }
+      ]
+    },
+    {
+      "stream_id": 3,
+      "name": "Burst 2: Second High-Density Novelty Shock (Steps 91-130)",
+      "regime": "burst_2",
+      "step_start": 91,
+      "step_end": 130,
+      "expected_sleep_behavior": "40 unseen facts -> concentrates remaining 3/5 autonomous sleep cycles cleanly!",
+      "items": [
+        {
+          "fact_id": "A25",
+          "domain": "A",
+          "subdomain": "Thermal & Phase-Shift Laws",
+          "entity": "Basalt Flash-Quench",
+          "bridge_concept": "vitreous Obsidian Foam",
+          "is_familiar_repeat": false,
+          "fact": "Pouring liquid nitrogen over lava creates a Basalt Flash-Quench that produces ultralight vitreous Obsidian Foam.",
+          "question": "What material is produced by a Basalt Flash-Quench?",
+          "answer": "ultralight vitreous Obsidian Foam"
+        },
+        {
+          "fact_id": "A23",
+          "domain": "A",
+          "subdomain": "Gravitational Mechanics",
+          "entity": "Perigee Orbital Lock",
+          "bridge_concept": "triple-crest King Tide",
+          "is_familiar_repeat": false,
+          "fact": "Perigee Orbital Lock pulls coastal seas upward into a triple-crest King Tide lasting five hours.",
+          "question": "What ocean surge is caused by Perigee Orbital Lock?",
+          "answer": "a triple-crest King Tide"
+        },
+        {
+          "fact_id": "A16",
+          "domain": "A",
+          "subdomain": "Temporal & Magnetic Anomalies",
+          "entity": "Iron-Core Tremor",
+          "bridge_concept": "eastward Compass-Spin Drift",
+          "is_familiar_repeat": false,
+          "fact": "An Iron-Core Tremor disrupts planetary magnetospheres and causes continuous eastward Compass-Spin Drift.",
+          "question": "What navigational disruption is caused by an Iron-Core Tremor?",
+          "answer": "continuous eastward Compass-Spin Drift"
+        },
+        {
+          "fact_id": "A29",
+          "domain": "A",
+          "subdomain": "Stellar Radiation",
+          "entity": "White-Dwarf Glint",
+          "bridge_concept": "chalk-white Ion Frost",
+          "is_familiar_repeat": false,
+          "fact": "A White-Dwarf Glint strips atmospheric moisture and deposits chalk-white Ion Frost over highland meadows.",
+          "question": "What surface deposit does a White-Dwarf Glint leave over highland meadows?",
+          "answer": "chalk-white Ion Frost"
+        },
+        {
+          "fact_id": "A21",
+          "domain": "A",
+          "subdomain": "Temporal & Magnetic Anomalies",
+          "entity": "Null-Flux Corridor",
+          "bridge_concept": "hollow Echo-Silence Zone",
+          "is_familiar_repeat": false,
+          "fact": "Where two magnetic shear lines cross, a Null-Flux Corridor forms a 300-meter hollow Echo-Silence Zone.",
+          "question": "What acoustic anomaly forms inside a Null-Flux Corridor?",
+          "answer": "a 300-meter hollow Echo-Silence Zone"
+        },
+        {
+          "fact_id": "B34",
+          "domain": "B",
+          "subdomain": "Medicine & Crafts",
+          "entity": "Herbalist Conclave",
+          "bridge_concept": "sterile Cyan-Plasma Haze",
+          "is_familiar_repeat": false,
+          "fact": "The Herbalist Conclave hangs linen bandages outdoors during sterile Cyan-Plasma Haze to sterilize them without boiling.",
+          "question": "Why does the Herbalist Conclave hang linen bandages outdoors during sterile Cyan-Plasma Haze?",
+          "answer": "to sterilize them without boiling"
+        },
+        {
+          "fact_id": "B32",
+          "domain": "B",
+          "subdomain": "Tribal Trade Taboos",
+          "entity": "Lantern-Keepers Pact",
+          "bridge_concept": "emerald Lumina-Oil",
+          "is_familiar_repeat": false,
+          "fact": "Under the Lantern-Keepers Pact, selling emerald Lumina-Oil after sunset incurs exile to the Salt Shoals.",
+          "question": "What punishment does the Lantern-Keepers Pact impose for selling emerald Lumina-Oil after sunset?",
+          "answer": "exile to the Salt Shoals"
+        },
+        {
+          "fact_id": "B17",
+          "domain": "B",
+          "subdomain": "Medicine & Crafts",
+          "entity": "Loom-Singers",
+          "bridge_concept": "warm Ochre Vapor",
+          "is_familiar_repeat": false,
+          "fact": "The Loom-Singers dye ceremonial whale-silk crimson by steaming raw threads in warm Ochre Vapor.",
+          "question": "What gas do the Loom-Singers use to dye ceremonial whale-silk crimson?",
+          "answer": "warm Ochre Vapor"
+        },
+        {
+          "fact_id": "B29",
+          "domain": "B",
+          "subdomain": "Habitat & Migration",
+          "entity": "Wool-Yak Shepherds",
+          "bridge_concept": "chalk-white Ion Frost",
+          "is_familiar_repeat": false,
+          "fact": "Once chalk-white Ion Frost covers highland meadows, Wool-Yak Shepherds drive herds down into the Cedar Gorge.",
+          "question": "Where do Wool-Yak Shepherds drive their herds when chalk-white Ion Frost appears?",
+          "answer": "into the Cedar Gorge"
+        },
+        {
+          "fact_id": "A32",
+          "domain": "A",
+          "subdomain": "Energy Crystal Decay",
+          "entity": "Beryl-V2 Compression",
+          "bridge_concept": "emerald Lumina-Oil",
+          "is_familiar_repeat": false,
+          "fact": "Crushing Beryl-V2 crystals under basalt rollers yields thick emerald Lumina-Oil.",
+          "question": "What liquid is yielded by crushing Beryl-V2 crystals under basalt rollers?",
+          "answer": "thick emerald Lumina-Oil"
+        },
+        {
+          "fact_id": "B18",
+          "domain": "B",
+          "subdomain": "Sensory & Communication",
+          "entity": "Abyssal Lantern-Squid",
+          "bridge_concept": "4-hertz Sub-Baryon Pulse",
+          "is_familiar_repeat": false,
+          "fact": "A 4-hertz Sub-Baryon Pulse summons Abyssal Lantern-Squids to rise to surface reefs in synchronized spirals.",
+          "question": "What triggers Abyssal Lantern-Squids to rise to surface reefs in synchronized spirals?",
+          "answer": "a 4-hertz Sub-Baryon Pulse"
+        },
+        {
+          "fact_id": "A35",
+          "domain": "A",
+          "subdomain": "Thermal & Phase-Shift Laws",
+          "entity": "Vortex Cold-Snap",
+          "bridge_concept": "brittle Slate-Ice Sheets",
+          "is_familiar_repeat": false,
+          "fact": "A Vortex Cold-Snap chills estuary mudflats into brittle Slate-Ice Sheets within twenty minutes.",
+          "question": "What forms over estuary mudflats during a Vortex Cold-Snap?",
+          "answer": "brittle Slate-Ice Sheets"
+        },
+        {
+          "fact_id": "A27",
+          "domain": "A",
+          "subdomain": "Energy Crystal Decay",
+          "entity": "Pyrite-M9 Seam",
+          "bridge_concept": "crimson Silt-Glow runoff",
+          "is_familiar_repeat": false,
+          "fact": "Acidic storm runoff eroding a Pyrite-M9 Seam turns mountain streams into crimson Silt-Glow runoff.",
+          "question": "What happens to mountain streams when acidic rain erodes a Pyrite-M9 Seam?",
+          "answer": "turns into crimson Silt-Glow runoff"
+        },
+        {
+          "fact_id": "B28",
+          "domain": "B",
+          "subdomain": "Medicine & Crafts",
+          "entity": "Tide-Glass Opticians",
+          "bridge_concept": "spherical Zero-Shear Droplets",
+          "is_familiar_repeat": false,
+          "fact": "Tide-Glass Opticians grind deep-sea diving goggles strictly from spherical Zero-Shear Droplets.",
+          "question": "What raw glass form do Tide-Glass Opticians require to grind diving goggles?",
+          "answer": "spherical Zero-Shear Droplets"
+        },
+        {
+          "fact_id": "B33",
+          "domain": "B",
+          "subdomain": "Species Metabolism",
+          "entity": "Puff-Lung Toad",
+          "bridge_concept": "double-weight Baric Press",
+          "is_familiar_repeat": false,
+          "fact": "During a double-weight Baric Press, the Puff-Lung Toad deflates its vocal sac and absorbs oxygen through dorsal scales.",
+          "question": "How does the Puff-Lung Toad breathe during a double-weight Baric Press?",
+          "answer": "deflates its vocal sac and absorbs oxygen through dorsal scales"
+        },
+        {
+          "fact_id": "B24",
+          "domain": "B",
+          "subdomain": "Sensory & Communication",
+          "entity": "Tundra-Stag Herd",
+          "bridge_concept": "golden Polar Ribbon",
+          "is_familiar_repeat": false,
+          "fact": "Sighting a golden Polar Ribbon triggers Tundra-Stag Herds to clash antlers in a clockwise circle.",
+          "question": "How do Tundra-Stag Herds react upon sighting a golden Polar Ribbon?",
+          "answer": "clash antlers in a clockwise circle"
+        },
+        {
+          "fact_id": "A20",
+          "domain": "A",
+          "subdomain": "Thermal & Phase-Shift Laws",
+          "entity": "Dewpoint Inversion Front",
+          "bridge_concept": "silky Quartz-Dew condensation",
+          "is_familiar_repeat": false,
+          "fact": "A Dewpoint Inversion Front cools volcanic vents overnight and coats rocks in silky Quartz-Dew condensation.",
+          "question": "What deposit coats volcanic rocks overnight during a Dewpoint Inversion Front?",
+          "answer": "silky Quartz-Dew condensation"
+        },
+        {
+          "fact_id": "B27",
+          "domain": "B",
+          "subdomain": "Habitat & Migration",
+          "entity": "River-Reed Weavers",
+          "bridge_concept": "crimson Silt-Glow runoff",
+          "is_familiar_repeat": false,
+          "fact": "When streams turn into crimson Silt-Glow runoff, the River-Reed Weavers divert irrigation sluices toward the Terraced Cisterns.",
+          "question": "Where do River-Reed Weavers divert sluices when streams turn into crimson Silt-Glow runoff?",
+          "answer": "toward the Terraced Cisterns"
+        },
+        {
+          "fact_id": "B26",
+          "domain": "B",
+          "subdomain": "Species Metabolism",
+          "entity": "Amber-Ant Colony",
+          "bridge_concept": "7-milligauss Static Halo",
+          "is_familiar_repeat": false,
+          "fact": "Inside a 7-milligauss Static Halo, Amber-Ant Colonies double their honey-nectar storage and seal tunnel vents.",
+          "question": "How do Amber-Ant Colonies react inside a 7-milligauss Static Halo?",
+          "answer": "double honey-nectar storage and seal tunnel vents"
+        },
+        {
+          "fact_id": "A31",
+          "domain": "A",
+          "subdomain": "Temporal & Magnetic Anomalies",
+          "entity": "Dipole Harmonic Pulse",
+          "bridge_concept": "aligned Ferric-Sand Spirals",
+          "is_familiar_repeat": false,
+          "fact": "A Dipole Harmonic Pulse reorganizes iron-rich beaches into perfectly aligned Ferric-Sand Spirals.",
+          "question": "What beach pattern is created by a Dipole Harmonic Pulse?",
+          "answer": "aligned Ferric-Sand Spirals"
+        },
+        {
+          "fact_id": "B19",
+          "domain": "B",
+          "subdomain": "Tribal Trade Taboos",
+          "entity": "Bell-Foundry Caste",
+          "bridge_concept": "pale Cobalt-Static Glow",
+          "is_familiar_repeat": false,
+          "fact": "The Bell-Foundry Caste forbids ringing bronze harbor bells whenever rooftops show a pale Cobalt-Static Glow.",
+          "question": "What activity does the Bell-Foundry Caste forbid when rooftops show a pale Cobalt-Static Glow?",
+          "answer": "ringing bronze harbor bells"
+        },
+        {
+          "fact_id": "B23",
+          "domain": "B",
+          "subdomain": "Tribal Trade Taboos",
+          "entity": "Pearl-Divers Assembly",
+          "bridge_concept": "triple-crest King Tide",
+          "is_familiar_repeat": false,
+          "fact": "During a triple-crest King Tide, the Pearl-Divers Assembly suspends all debt collection until the third ebb.",
+          "question": "What financial rule does the Pearl-Divers Assembly enforce during a triple-crest King Tide?",
+          "answer": "suspends all debt collection until the third ebb"
+        },
+        {
+          "fact_id": "A34",
+          "domain": "A",
+          "subdomain": "Stellar Radiation",
+          "entity": "Magnetar Whisper",
+          "bridge_concept": "sterile Cyan-Plasma Haze",
+          "is_familiar_repeat": false,
+          "fact": "A brief Magnetar Whisper sweeps upper valleys with a harmless sterile Cyan-Plasma Haze.",
+          "question": "What haze sweeps upper valleys during a Magnetar Whisper?",
+          "answer": "sterile Cyan-Plasma Haze"
+        },
+        {
+          "fact_id": "A22",
+          "domain": "A",
+          "subdomain": "Energy Crystal Decay",
+          "entity": "Malachite-Z4 Core",
+          "bridge_concept": "bitter Copper-Sulfate Mist",
+          "is_familiar_repeat": false,
+          "fact": "Overheating a Malachite-Z4 Core above 240 kelv-orbs releases clouds of bitter Copper-Sulfate Mist.",
+          "question": "What mist is released when a Malachite-Z4 Core overheats above 240 kelv-orbs?",
+          "answer": "bitter Copper-Sulfate Mist"
+        },
+        {
+          "fact_id": "A18",
+          "domain": "A",
+          "subdomain": "Gravitational Mechanics",
+          "entity": "Ring-Shear Resonance",
+          "bridge_concept": "4-hertz Sub-Baryon Pulse",
+          "is_familiar_repeat": false,
+          "fact": "Ring-Shear Resonance between inner moons shakes ocean floors with a steady 4-hertz Sub-Baryon Pulse.",
+          "question": "What ocean-floor vibration is generated by Ring-Shear Resonance?",
+          "answer": "a steady 4-hertz Sub-Baryon Pulse"
+        },
+        {
+          "fact_id": "A24",
+          "domain": "A",
+          "subdomain": "Stellar Radiation",
+          "entity": "Coronal Saffron Burst",
+          "bridge_concept": "golden Polar Ribbon",
+          "is_familiar_repeat": false,
+          "fact": "A Coronal Saffron Burst excites upper xenon layers into a luminous golden Polar Ribbon visible at midnight.",
+          "question": "What sky display is created by a Coronal Saffron Burst?",
+          "answer": "a luminous golden Polar Ribbon"
+        },
+        {
+          "fact_id": "A28",
+          "domain": "A",
+          "subdomain": "Gravitational Mechanics",
+          "entity": "Lagrange Micro-Drop",
+          "bridge_concept": "spherical Zero-Shear Droplets",
+          "is_familiar_repeat": false,
+          "fact": "A Lagrange Micro-Drop reduces effective gravity inside towers so molten glass cools into spherical Zero-Shear Droplets.",
+          "question": "What shape does molten glass form during a Lagrange Micro-Drop?",
+          "answer": "spherical Zero-Shear Droplets"
+        },
+        {
+          "fact_id": "B35",
+          "domain": "B",
+          "subdomain": "Tribal Trade Taboos",
+          "entity": "Clam-Harvesters Guild",
+          "bridge_concept": "brittle Slate-Ice Sheets",
+          "is_familiar_repeat": false,
+          "fact": "The Clam-Harvesters Guild closes all tidal flats and hoists a black wicker basket whenever brittle Slate-Ice Sheets form.",
+          "question": "What signal does the Clam-Harvesters Guild hoist when brittle Slate-Ice Sheets form?",
+          "answer": "a black wicker basket"
+        },
+        {
+          "fact_id": "B21",
+          "domain": "B",
+          "subdomain": "Habitat & Migration",
+          "entity": "Cliff-Chanter Monks",
+          "bridge_concept": "hollow Echo-Silence Zone",
+          "is_familiar_repeat": false,
+          "fact": "Cliff-Chanter Monks construct their silent meditation vaults exclusively inside a hollow Echo-Silence Zone.",
+          "question": "Where do Cliff-Chanter Monks exclusively build their meditation vaults?",
+          "answer": "inside a hollow Echo-Silence Zone"
+        },
+        {
+          "fact_id": "A17",
+          "domain": "A",
+          "subdomain": "Energy Crystal Decay",
+          "entity": "Cinnabar-Q3 Shard",
+          "bridge_concept": "warm Ochre Vapor",
+          "is_familiar_repeat": false,
+          "fact": "Submerging a Cinnabar-Q3 Shard in rainwater causes rapid fizzing that releases warm Ochre Vapor.",
+          "question": "What gas is released when a Cinnabar-Q3 Shard is submerged in rainwater?",
+          "answer": "warm Ochre Vapor"
+        },
+        {
+          "fact_id": "B22",
+          "domain": "B",
+          "subdomain": "Species Metabolism",
+          "entity": "Velvet-Wing Bat",
+          "bridge_concept": "bitter Copper-Sulfate Mist",
+          "is_familiar_repeat": false,
+          "fact": "Inhaling bitter Copper-Sulfate Mist induces temporary wing-cramp in Velvet-Wing Bats, forcing them to roost on driftwood.",
+          "question": "What happens to Velvet-Wing Bats if they inhale bitter Copper-Sulfate Mist?",
+          "answer": "temporary wing-cramp forcing them to roost on driftwood"
+        },
+        {
+          "fact_id": "B30",
+          "domain": "B",
+          "subdomain": "Sensory & Communication",
+          "entity": "Frost-Owl Parliament",
+          "bridge_concept": "sharp 62-decibel Ice-Crack Chorus",
+          "is_familiar_repeat": false,
+          "fact": "A sharp 62-decibel Ice-Crack Chorus signals the Frost-Owl Parliament to begin its northern cliff-nesting chorus.",
+          "question": "What acoustic cue signals the Frost-Owl Parliament to begin cliff-nesting?",
+          "answer": "a sharp 62-decibel Ice-Crack Chorus"
+        },
+        {
+          "fact_id": "A19",
+          "domain": "A",
+          "subdomain": "Stellar Radiation",
+          "entity": "Nebula Dust-Crossing",
+          "bridge_concept": "pale Cobalt-Static Glow",
+          "is_familiar_repeat": false,
+          "fact": "During a Nebula Dust-Crossing, metallic rooftops discharge sparks and emit a pale Cobalt-Static Glow.",
+          "question": "What visible electrical effect appears on metallic rooftops during a Nebula Dust-Crossing?",
+          "answer": "a pale Cobalt-Static Glow"
+        },
+        {
+          "fact_id": "B16",
+          "domain": "B",
+          "subdomain": "Tribal Trade Taboos",
+          "entity": "Vael-Port Charter",
+          "bridge_concept": "eastward Compass-Spin Drift",
+          "is_familiar_repeat": false,
+          "fact": "Under the Vael-Port Charter, all amber-cargo ships must remain docked during eastward Compass-Spin Drift.",
+          "question": "What rule does the Vael-Port Charter enforce during eastward Compass-Spin Drift?",
+          "answer": "all amber-cargo ships must remain docked"
+        },
+        {
+          "fact_id": "A30",
+          "domain": "A",
+          "subdomain": "Thermal & Phase-Shift Laws",
+          "entity": "Permafrost Snap-Thaw",
+          "bridge_concept": "sharp 62-decibel Ice-Crack Chorus",
+          "is_familiar_repeat": false,
+          "fact": "A sudden Permafrost Snap-Thaw fractures glacier shelves and creates a sharp 62-decibel Ice-Crack Chorus.",
+          "question": "What sound is produced by a sudden Permafrost Snap-Thaw?",
+          "answer": "a sharp 62-decibel Ice-Crack Chorus"
+        },
+        {
+          "fact_id": "B31",
+          "domain": "B",
+          "subdomain": "Medicine & Crafts",
+          "entity": "Needle-Smiths of Orin",
+          "bridge_concept": "aligned Ferric-Sand Spirals",
+          "is_familiar_repeat": false,
+          "fact": "The Needle-Smiths of Orin forge non-rusting surgical sutures exclusively from aligned Ferric-Sand Spirals.",
+          "question": "What raw sand formation do the Needle-Smiths of Orin use for non-rusting surgical sutures?",
+          "answer": "aligned Ferric-Sand Spirals"
+        },
+        {
+          "fact_id": "A33",
+          "domain": "A",
+          "subdomain": "Gravitational Mechanics",
+          "entity": "Orbital Apogee Slam",
+          "bridge_concept": "double-weight Baric Press",
+          "is_familiar_repeat": false,
+          "fact": "An Orbital Apogee Slam compresses atmospheric columns and produces a 3-hour double-weight Baric Press.",
+          "question": "What atmospheric pressure event is caused by an Orbital Apogee Slam?",
+          "answer": "a 3-hour double-weight Baric Press"
+        },
+        {
+          "fact_id": "B20",
+          "domain": "B",
+          "subdomain": "Species Metabolism",
+          "entity": "Cinder-Gecko",
+          "bridge_concept": "silky Quartz-Dew condensation",
+          "is_familiar_repeat": false,
+          "fact": "Licking silky Quartz-Dew condensation doubles the Cinder-Gecko's tail regeneration speed for one lunar month.",
+          "question": "What substance doubles the Cinder-Gecko's tail regeneration speed?",
+          "answer": "silky Quartz-Dew condensation"
+        },
+        {
+          "fact_id": "B25",
+          "domain": "B",
+          "subdomain": "Medicine & Crafts",
+          "entity": "Bone-Menders Circle",
+          "bridge_concept": "vitreous Obsidian Foam",
+          "is_familiar_repeat": false,
+          "fact": "The Bone-Menders Circle carves waterproof fracture splints solely out of vitreous Obsidian Foam.",
+          "question": "What material does the Bone-Menders Circle use to carve waterproof fracture splints?",
+          "answer": "vitreous Obsidian Foam"
+        },
+        {
+          "fact_id": "A26",
+          "domain": "A",
+          "subdomain": "Temporal & Magnetic Anomalies",
+          "entity": "Solar Wind Braid",
+          "bridge_concept": "7-milligauss Static Halo",
+          "is_familiar_repeat": false,
+          "fact": "A Solar Wind Braid wraps equatorial islands in a persistent 7-milligauss Static Halo.",
+          "question": "What magnetic field wraps equatorial islands during a Solar Wind Braid?",
+          "answer": "a 7-milligauss Static Halo"
+        }
+      ]
+    }
+  ],
+  "eval_direct": [
+    {
+      "id": "A01",
+      "domain": "A",
+      "subdomain": "Gravitational Mechanics",
+      "question": "What ambient air vibration frequency is produced during a Zorvian Perihelion?",
+      "answer": "88 kilo-varns",
+      "keywords": [
+        "88",
+        "kilo-varns"
+      ]
+    },
+    {
+      "id": "A02",
+      "domain": "A",
+      "subdomain": "Energy Crystal Decay",
+      "question": "What happens to liquid Veridian Mercury when a Klyth-Graviton Surge exceeds 42 milli-tars?",
+      "answer": "solidifies into crystalline needles",
+      "keywords": [
+        "solidifies",
+        "crystalline needles"
+      ]
+    },
+    {
+      "id": "A03",
+      "domain": "A",
+      "subdomain": "Energy Crystal Decay",
+      "question": "What substance does Aetherium-K7 Crystal decay into when exposed to moonlight?",
+      "answer": "violet Argon-Mist precipitate",
+      "keywords": [
+        "violet",
+        "argon-mist"
+      ]
+    },
+    {
+      "id": "A04",
+      "domain": "A",
+      "subdomain": "Stellar Radiation",
+      "question": "What atmospheric phenomenon covers lowlands during a Helios-Void Flare?",
+      "answer": "dense amber Chroma-Fog",
+      "keywords": [
+        "amber",
+        "chroma-fog"
+      ]
+    },
+    {
+      "id": "A05",
+      "domain": "A",
+      "subdomain": "Thermal & Phase-Shift Laws",
+      "question": "To what exact temperature does a Cryo-Vortex Alignment drop surface ambient temperature?",
+      "answer": "19 kelv-orbs",
+      "keywords": [
+        "19",
+        "kelv-orbs"
+      ]
+    },
+    {
+      "id": "A06",
+      "domain": "A",
+      "subdomain": "Temporal & Magnetic Anomalies",
+      "question": "What magnetic anomaly is triggered during a Vaelor Twin Eclipse?",
+      "answer": "southward Magno-Tide inversion",
+      "keywords": [
+        "southward",
+        "magno-tide"
+      ]
+    },
+    {
+      "id": "A07",
+      "domain": "A",
+      "subdomain": "Energy Crystal Decay",
+      "question": "What does a Baryon Thunderwave do to raw Vexalite ingots?",
+      "answer": "fractures them into glowing shattered Vexalite dust",
+      "keywords": [
+        "shattered",
+        "vexalite dust"
+      ]
+    },
+    {
+      "id": "A08",
+      "domain": "A",
+      "subdomain": "Gravitational Mechanics",
+      "question": "What gravitational effect occurs across canyons during a Tri-Moon Syzygy?",
+      "answer": "zero-weight Nephron Lift",
+      "keywords": [
+        "zero-weight",
+        "nephron lift"
+      ]
+    },
+    {
+      "id": "A09",
+      "domain": "A",
+      "subdomain": "Stellar Radiation",
+      "question": "What beam is produced by passing twilight radiation through an Ophidian Prism Lens?",
+      "answer": "ultra-indigo Solmar Beam",
+      "keywords": [
+        "ultra-indigo",
+        "solmar beam"
+      ]
+    },
+    {
+      "id": "A10",
+      "domain": "A",
+      "subdomain": "Thermal & Phase-Shift Laws",
+      "question": "What does Pyro-Lattice Ignition turn solid Trellium Mesh into?",
+      "answer": "molten Trellium Slag",
+      "keywords": [
+        "molten",
+        "trellium slag"
+      ]
+    },
+    {
+      "id": "A11",
+      "domain": "A",
+      "subdomain": "Temporal & Magnetic Anomalies",
+      "question": "What temporal distortion is induced by a Pulsar Drift Wave?",
+      "answer": "a 12-second Chrono-Shear lag",
+      "keywords": [
+        "12-second",
+        "chrono-shear"
+      ]
+    },
+    {
+      "id": "A12",
+      "domain": "A",
+      "subdomain": "Energy Crystal Decay",
+      "question": "What acoustic emission is produced by Nyx-Quartz Fracture in high humidity?",
+      "answer": "continuous silver Ion-Chime ringing",
+      "keywords": [
+        "silver",
+        "ion-chime"
+      ]
+    },
+    {
+      "id": "A13",
+      "domain": "A",
+      "subdomain": "Gravitational Mechanics",
+      "question": "What substance forms in tidal estuaries during a Quasar Undertow?",
+      "answer": "tri-layered Heavy Brine",
+      "keywords": [
+        "tri-layered",
+        "heavy brine"
+      ]
+    },
+    {
+      "id": "A14",
+      "domain": "A",
+      "subdomain": "Stellar Radiation",
+      "question": "What fallout rains onto island soils during a Dusk-Comet Grazing?",
+      "answer": "phosphor-green Halo Ash",
+      "keywords": [
+        "phosphor-green",
+        "halo ash"
+      ]
+    },
+    {
+      "id": "A15",
+      "domain": "A",
+      "subdomain": "Thermal & Phase-Shift Laws",
+      "question": "What surface layer forms on lagoons during Glacial Albedo Lock?",
+      "answer": "sub-zero Frost-Glass Crust",
+      "keywords": [
+        "frost-glass crust"
+      ]
+    },
+    {
+      "id": "A16",
+      "domain": "A",
+      "subdomain": "Temporal & Magnetic Anomalies",
+      "question": "What navigational disruption is caused by an Iron-Core Tremor?",
+      "answer": "continuous eastward Compass-Spin Drift",
+      "keywords": [
+        "eastward",
+        "compass-spin drift"
+      ]
+    },
+    {
+      "id": "A17",
+      "domain": "A",
+      "subdomain": "Energy Crystal Decay",
+      "question": "What gas is released when a Cinnabar-Q3 Shard is submerged in rainwater?",
+      "answer": "warm Ochre Vapor",
+      "keywords": [
+        "ochre vapor"
+      ]
+    },
+    {
+      "id": "A18",
+      "domain": "A",
+      "subdomain": "Gravitational Mechanics",
+      "question": "What ocean-floor vibration is generated by Ring-Shear Resonance?",
+      "answer": "a steady 4-hertz Sub-Baryon Pulse",
+      "keywords": [
+        "4-hertz",
+        "sub-baryon pulse"
+      ]
+    },
+    {
+      "id": "A19",
+      "domain": "A",
+      "subdomain": "Stellar Radiation",
+      "question": "What visible electrical effect appears on metallic rooftops during a Nebula Dust-Crossing?",
+      "answer": "a pale Cobalt-Static Glow",
+      "keywords": [
+        "cobalt-static glow"
+      ]
+    },
+    {
+      "id": "A20",
+      "domain": "A",
+      "subdomain": "Thermal & Phase-Shift Laws",
+      "question": "What deposit coats volcanic rocks overnight during a Dewpoint Inversion Front?",
+      "answer": "silky Quartz-Dew condensation",
+      "keywords": [
+        "quartz-dew"
+      ]
+    },
+    {
+      "id": "A21",
+      "domain": "A",
+      "subdomain": "Temporal & Magnetic Anomalies",
+      "question": "What acoustic anomaly forms inside a Null-Flux Corridor?",
+      "answer": "a 300-meter hollow Echo-Silence Zone",
+      "keywords": [
+        "echo-silence zone"
+      ]
+    },
+    {
+      "id": "A22",
+      "domain": "A",
+      "subdomain": "Energy Crystal Decay",
+      "question": "What mist is released when a Malachite-Z4 Core overheats above 240 kelv-orbs?",
+      "answer": "bitter Copper-Sulfate Mist",
+      "keywords": [
+        "copper-sulfate mist"
+      ]
+    },
+    {
+      "id": "A23",
+      "domain": "A",
+      "subdomain": "Gravitational Mechanics",
+      "question": "What ocean surge is caused by Perigee Orbital Lock?",
+      "answer": "a triple-crest King Tide",
+      "keywords": [
+        "triple-crest",
+        "king tide"
+      ]
+    },
+    {
+      "id": "A24",
+      "domain": "A",
+      "subdomain": "Stellar Radiation",
+      "question": "What sky display is created by a Coronal Saffron Burst?",
+      "answer": "a luminous golden Polar Ribbon",
+      "keywords": [
+        "golden",
+        "polar ribbon"
+      ]
+    },
+    {
+      "id": "A25",
+      "domain": "A",
+      "subdomain": "Thermal & Phase-Shift Laws",
+      "question": "What material is produced by a Basalt Flash-Quench?",
+      "answer": "ultralight vitreous Obsidian Foam",
+      "keywords": [
+        "obsidian foam"
+      ]
+    },
+    {
+      "id": "A26",
+      "domain": "A",
+      "subdomain": "Temporal & Magnetic Anomalies",
+      "question": "What magnetic field wraps equatorial islands during a Solar Wind Braid?",
+      "answer": "a 7-milligauss Static Halo",
+      "keywords": [
+        "7-milligauss",
+        "static halo"
+      ]
+    },
+    {
+      "id": "A27",
+      "domain": "A",
+      "subdomain": "Energy Crystal Decay",
+      "question": "What happens to mountain streams when acidic rain erodes a Pyrite-M9 Seam?",
+      "answer": "turns into crimson Silt-Glow runoff",
+      "keywords": [
+        "crimson",
+        "silt-glow"
+      ]
+    },
+    {
+      "id": "A28",
+      "domain": "A",
+      "subdomain": "Gravitational Mechanics",
+      "question": "What shape does molten glass form during a Lagrange Micro-Drop?",
+      "answer": "spherical Zero-Shear Droplets",
+      "keywords": [
+        "spherical",
+        "zero-shear droplets"
+      ]
+    },
+    {
+      "id": "A29",
+      "domain": "A",
+      "subdomain": "Stellar Radiation",
+      "question": "What surface deposit does a White-Dwarf Glint leave over highland meadows?",
+      "answer": "chalk-white Ion Frost",
+      "keywords": [
+        "chalk-white",
+        "ion frost"
+      ]
+    },
+    {
+      "id": "A30",
+      "domain": "A",
+      "subdomain": "Thermal & Phase-Shift Laws",
+      "question": "What sound is produced by a sudden Permafrost Snap-Thaw?",
+      "answer": "a sharp 62-decibel Ice-Crack Chorus",
+      "keywords": [
+        "62-decibel",
+        "ice-crack chorus"
+      ]
+    },
+    {
+      "id": "A31",
+      "domain": "A",
+      "subdomain": "Temporal & Magnetic Anomalies",
+      "question": "What beach pattern is created by a Dipole Harmonic Pulse?",
+      "answer": "aligned Ferric-Sand Spirals",
+      "keywords": [
+        "ferric-sand spirals"
+      ]
+    },
+    {
+      "id": "A32",
+      "domain": "A",
+      "subdomain": "Energy Crystal Decay",
+      "question": "What liquid is yielded by crushing Beryl-V2 crystals under basalt rollers?",
+      "answer": "thick emerald Lumina-Oil",
+      "keywords": [
+        "emerald",
+        "lumina-oil"
+      ]
+    },
+    {
+      "id": "A33",
+      "domain": "A",
+      "subdomain": "Gravitational Mechanics",
+      "question": "What atmospheric pressure event is caused by an Orbital Apogee Slam?",
+      "answer": "a 3-hour double-weight Baric Press",
+      "keywords": [
+        "double-weight",
+        "baric press"
+      ]
+    },
+    {
+      "id": "A34",
+      "domain": "A",
+      "subdomain": "Stellar Radiation",
+      "question": "What haze sweeps upper valleys during a Magnetar Whisper?",
+      "answer": "sterile Cyan-Plasma Haze",
+      "keywords": [
+        "cyan-plasma haze"
+      ]
+    },
+    {
+      "id": "A35",
+      "domain": "A",
+      "subdomain": "Thermal & Phase-Shift Laws",
+      "question": "What forms over estuary mudflats during a Vortex Cold-Snap?",
+      "answer": "brittle Slate-Ice Sheets",
+      "keywords": [
+        "slate-ice sheets"
+      ]
+    },
+    {
+      "id": "B01",
+      "domain": "B",
+      "subdomain": "Tribal Trade Taboos",
+      "question": "What does the Silt-Clan do whenever ambient air vibration reaches 88 kilo-varns?",
+      "answer": "halts all salt-barter and seals the Obsidian Granary",
+      "keywords": [
+        "salt-barter",
+        "obsidian granary"
+      ]
+    },
+    {
+      "id": "B02",
+      "domain": "B",
+      "subdomain": "Species Metabolism",
+      "question": "What biological state does the Gill-Silt Vorak enter if liquid Veridian Mercury solidifies into crystalline needles?",
+      "answer": "a 14-day Petro-Stasis coma",
+      "keywords": [
+        "14-day",
+        "petro-stasis"
+      ]
+    },
+    {
+      "id": "B03",
+      "domain": "B",
+      "subdomain": "Medicine & Crafts",
+      "question": "What substance do Marsh-Guild brewers mix with Cinder-Moss poison to neutralize it?",
+      "answer": "violet Argon-Mist precipitate",
+      "keywords": [
+        "violet",
+        "argon-mist"
+      ]
+    },
+    {
+      "id": "B04",
+      "domain": "B",
+      "subdomain": "Habitat & Migration",
+      "question": "Where do the Kelp-Nomads relocate upon sighting amber Chroma-Fog?",
+      "answer": "the Basalt Spire Caves",
+      "keywords": [
+        "basalt spire"
+      ]
+    },
+    {
+      "id": "B05",
+      "domain": "B",
+      "subdomain": "Species Metabolism",
+      "question": "What does the Silica-Blooded Myx secrete when ambient temperature hits 19 kelv-orbs?",
+      "answer": "blue Resin-Wax",
+      "keywords": [
+        "blue",
+        "resin-wax"
+      ]
+    },
+    {
+      "id": "B06",
+      "domain": "B",
+      "subdomain": "Sensory & Communication",
+      "question": "What distress signal do Echo-Fin Drifters emit during a southward Magno-Tide inversion?",
+      "answer": "triple crimson light pulses",
+      "keywords": [
+        "triple crimson",
+        "light pulses"
+      ]
+    },
+    {
+      "id": "B07",
+      "domain": "B",
+      "subdomain": "Tribal Trade Taboos",
+      "question": "What penalty applies under the Korrath Barter Code to merchants carrying shattered Vexalite dust?",
+      "answer": "a double Ivory-Shell tariff",
+      "keywords": [
+        "double",
+        "ivory-shell"
+      ]
+    },
+    {
+      "id": "B08",
+      "domain": "B",
+      "subdomain": "Habitat & Migration",
+      "question": "When does the Spore-Weaver Colony launch its silk seed-pods across the Eastern Rift?",
+      "answer": "whenever zero-weight Nephron Lift arises",
+      "keywords": [
+        "nephron lift",
+        "silk seed-pods"
+      ]
+    },
+    {
+      "id": "B09",
+      "domain": "B",
+      "subdomain": "Medicine & Crafts",
+      "question": "How do healers activate dormant Vesper Root spores?",
+      "answer": "by illuminating them with an ultra-indigo Solmar Beam",
+      "keywords": [
+        "ultra-indigo",
+        "solmar beam"
+      ]
+    },
+    {
+      "id": "B10",
+      "domain": "B",
+      "subdomain": "Tribal Trade Taboos",
+      "question": "How does the Oakhaven Guild respond to any furnace producing molten Trellium Slag?",
+      "answer": "bans its export and confiscates the furnace",
+      "keywords": [
+        "confiscates",
+        "bans"
+      ]
+    },
+    {
+      "id": "B11",
+      "domain": "B",
+      "subdomain": "Species Metabolism",
+      "question": "How does the Tide-Moth behave when exposed to a 12-second Chrono-Shear lag?",
+      "answer": "reverses wingbeat phase and hovers motionless inside amber kelp",
+      "keywords": [
+        "reverses wingbeat",
+        "amber kelp"
+      ]
+    },
+    {
+      "id": "B12",
+      "domain": "B",
+      "subdomain": "Sensory & Communication",
+      "question": "How do Reef-Hound Packs react upon hearing silver Ion-Chime ringing?",
+      "answer": "abandon hunting grounds and burrow beneath coral arches",
+      "keywords": [
+        "burrow",
+        "coral arches"
+      ]
+    },
+    {
+      "id": "B13",
+      "domain": "B",
+      "subdomain": "Medicine & Crafts",
+      "question": "What ingredient is required by the Coral Synod to distill ceremonial Saffron Kelp-Wine?",
+      "answer": "tri-layered Heavy Brine",
+      "keywords": [
+        "tri-layered",
+        "heavy brine"
+      ]
+    },
+    {
+      "id": "B14",
+      "domain": "B",
+      "subdomain": "Species Metabolism",
+      "question": "What happens to a Glass-Shell Beetle after ingesting phosphor-green Halo Ash?",
+      "answer": "turns transparent for exactly nine days",
+      "keywords": [
+        "transparent",
+        "nine days"
+      ]
+    },
+    {
+      "id": "B15",
+      "domain": "B",
+      "subdomain": "Habitat & Migration",
+      "question": "What transport does the Mire-Stilt Tribe switch to when lagoons form sub-zero Frost-Glass Crust?",
+      "answer": "bone-runner sleds",
+      "keywords": [
+        "bone-runner sleds"
+      ]
+    },
+    {
+      "id": "B16",
+      "domain": "B",
+      "subdomain": "Tribal Trade Taboos",
+      "question": "What rule does the Vael-Port Charter enforce during eastward Compass-Spin Drift?",
+      "answer": "all amber-cargo ships must remain docked",
+      "keywords": [
+        "amber-cargo",
+        "docked"
+      ]
+    },
+    {
+      "id": "B17",
+      "domain": "B",
+      "subdomain": "Medicine & Crafts",
+      "question": "What gas do the Loom-Singers use to dye ceremonial whale-silk crimson?",
+      "answer": "warm Ochre Vapor",
+      "keywords": [
+        "ochre vapor"
+      ]
+    },
+    {
+      "id": "B18",
+      "domain": "B",
+      "subdomain": "Sensory & Communication",
+      "question": "What triggers Abyssal Lantern-Squids to rise to surface reefs in synchronized spirals?",
+      "answer": "a 4-hertz Sub-Baryon Pulse",
+      "keywords": [
+        "4-hertz",
+        "sub-baryon pulse"
+      ]
+    },
+    {
+      "id": "B19",
+      "domain": "B",
+      "subdomain": "Tribal Trade Taboos",
+      "question": "What activity does the Bell-Foundry Caste forbid when rooftops show a pale Cobalt-Static Glow?",
+      "answer": "ringing bronze harbor bells",
+      "keywords": [
+        "bronze",
+        "harbor bells"
+      ]
+    },
+    {
+      "id": "B20",
+      "domain": "B",
+      "subdomain": "Species Metabolism",
+      "question": "What substance doubles the Cinder-Gecko's tail regeneration speed?",
+      "answer": "silky Quartz-Dew condensation",
+      "keywords": [
+        "quartz-dew"
+      ]
+    },
+    {
+      "id": "B21",
+      "domain": "B",
+      "subdomain": "Habitat & Migration",
+      "question": "Where do Cliff-Chanter Monks exclusively build their meditation vaults?",
+      "answer": "inside a hollow Echo-Silence Zone",
+      "keywords": [
+        "echo-silence zone"
+      ]
+    },
+    {
+      "id": "B22",
+      "domain": "B",
+      "subdomain": "Species Metabolism",
+      "question": "What happens to Velvet-Wing Bats if they inhale bitter Copper-Sulfate Mist?",
+      "answer": "temporary wing-cramp forcing them to roost on driftwood",
+      "keywords": [
+        "wing-cramp",
+        "driftwood"
+      ]
+    },
+    {
+      "id": "B23",
+      "domain": "B",
+      "subdomain": "Tribal Trade Taboos",
+      "question": "What financial rule does the Pearl-Divers Assembly enforce during a triple-crest King Tide?",
+      "answer": "suspends all debt collection until the third ebb",
+      "keywords": [
+        "debt collection",
+        "third ebb"
+      ]
+    },
+    {
+      "id": "B24",
+      "domain": "B",
+      "subdomain": "Sensory & Communication",
+      "question": "How do Tundra-Stag Herds react upon sighting a golden Polar Ribbon?",
+      "answer": "clash antlers in a clockwise circle",
+      "keywords": [
+        "antlers",
+        "clockwise"
+      ]
+    },
+    {
+      "id": "B25",
+      "domain": "B",
+      "subdomain": "Medicine & Crafts",
+      "question": "What material does the Bone-Menders Circle use to carve waterproof fracture splints?",
+      "answer": "vitreous Obsidian Foam",
+      "keywords": [
+        "obsidian foam"
+      ]
+    },
+    {
+      "id": "B26",
+      "domain": "B",
+      "subdomain": "Species Metabolism",
+      "question": "How do Amber-Ant Colonies react inside a 7-milligauss Static Halo?",
+      "answer": "double honey-nectar storage and seal tunnel vents",
+      "keywords": [
+        "honey-nectar",
+        "seal tunnel"
+      ]
+    },
+    {
+      "id": "B27",
+      "domain": "B",
+      "subdomain": "Habitat & Migration",
+      "question": "Where do River-Reed Weavers divert sluices when streams turn into crimson Silt-Glow runoff?",
+      "answer": "toward the Terraced Cisterns",
+      "keywords": [
+        "terraced cisterns"
+      ]
+    },
+    {
+      "id": "B28",
+      "domain": "B",
+      "subdomain": "Medicine & Crafts",
+      "question": "What raw glass form do Tide-Glass Opticians require to grind diving goggles?",
+      "answer": "spherical Zero-Shear Droplets",
+      "keywords": [
+        "zero-shear droplets"
+      ]
+    },
+    {
+      "id": "B29",
+      "domain": "B",
+      "subdomain": "Habitat & Migration",
+      "question": "Where do Wool-Yak Shepherds drive their herds when chalk-white Ion Frost appears?",
+      "answer": "into the Cedar Gorge",
+      "keywords": [
+        "cedar gorge"
+      ]
+    },
+    {
+      "id": "B30",
+      "domain": "B",
+      "subdomain": "Sensory & Communication",
+      "question": "What acoustic cue signals the Frost-Owl Parliament to begin cliff-nesting?",
+      "answer": "a sharp 62-decibel Ice-Crack Chorus",
+      "keywords": [
+        "ice-crack chorus"
+      ]
+    },
+    {
+      "id": "B31",
+      "domain": "B",
+      "subdomain": "Medicine & Crafts",
+      "question": "What raw sand formation do the Needle-Smiths of Orin use for non-rusting surgical sutures?",
+      "answer": "aligned Ferric-Sand Spirals",
+      "keywords": [
+        "ferric-sand spirals"
+      ]
+    },
+    {
+      "id": "B32",
+      "domain": "B",
+      "subdomain": "Tribal Trade Taboos",
+      "question": "What punishment does the Lantern-Keepers Pact impose for selling emerald Lumina-Oil after sunset?",
+      "answer": "exile to the Salt Shoals",
+      "keywords": [
+        "exile",
+        "salt shoals"
+      ]
+    },
+    {
+      "id": "B33",
+      "domain": "B",
+      "subdomain": "Species Metabolism",
+      "question": "How does the Puff-Lung Toad breathe during a double-weight Baric Press?",
+      "answer": "deflates its vocal sac and absorbs oxygen through dorsal scales",
+      "keywords": [
+        "dorsal scales",
+        "vocal sac"
+      ]
+    },
+    {
+      "id": "B34",
+      "domain": "B",
+      "subdomain": "Medicine & Crafts",
+      "question": "Why does the Herbalist Conclave hang linen bandages outdoors during sterile Cyan-Plasma Haze?",
+      "answer": "to sterilize them without boiling",
+      "keywords": [
+        "sterilize",
+        "without boiling"
+      ]
+    },
+    {
+      "id": "B35",
+      "domain": "B",
+      "subdomain": "Tribal Trade Taboos",
+      "question": "What signal does the Clam-Harvesters Guild hoist when brittle Slate-Ice Sheets form?",
+      "answer": "a black wicker basket",
+      "keywords": [
+        "black wicker basket"
+      ]
+    }
+  ],
+  "eval_cross_domain": [
+    {
+      "id": "C01",
+      "source_a": "A01",
+      "source_b": "B01",
+      "bridge_concept": "88 kilo-varns acoustic hum",
+      "question": "If a Zorvian Perihelion occurs above a Silt-Clan settlement, what action must the Silt-Clan take?",
+      "answer": "halt all salt-barter and seal the Obsidian Granary",
+      "keywords": [
+        "salt-barter",
+        "obsidian granary"
+      ],
+      "fact_a": "During a Zorvian Perihelion, planetary crustal resonance locks ambient air vibration at exactly 88 kilo-varns.",
+      "fact_b": "Whenever ambient air vibration reaches 88 kilo-varns, the Silt-Clan halts all salt-barter and seals the Obsidian Granary."
+    },
+    {
+      "id": "C02",
+      "source_a": "A02",
+      "source_b": "B02",
+      "bridge_concept": "liquid Veridian Mercury solidifies into crystalline needles",
+      "question": "What happens to a Gill-Silt Vorak when a Klyth-Graviton Surge exceeds 42 milli-tars?",
+      "answer": "enters a 14-day Petro-Stasis coma",
+      "keywords": [
+        "14-day",
+        "petro-stasis"
+      ],
+      "fact_a": "When a Klyth-Graviton Surge exceeds 42 milli-tars, all liquid Veridian Mercury instantly solidifies into crystalline needles.",
+      "fact_b": "If liquid Veridian Mercury solidifies into crystalline needles, the Gill-Silt Vorak immediately enters a 14-day Petro-Stasis coma."
+    },
+    {
+      "id": "C03",
+      "source_a": "A03",
+      "source_b": "B03",
+      "bridge_concept": "violet Argon-Mist precipitate",
+      "question": "A Marsh-Guild brewer needs to neutralize Cinder-Moss poison and only has raw Aetherium-K7 Crystal. What physical process produces the needed neutralizer?",
+      "answer": "expose Aetherium-K7 Crystal to moonlight to create violet Argon-Mist precipitate",
+      "keywords": [
+        "moonlight",
+        "argon-mist"
+      ],
+      "fact_a": "Exposure to moonlight causes Aetherium-K7 Crystal to decay into violet Argon-Mist precipitate within six minutes.",
+      "fact_b": "Brewers of the Marsh-Guild neutralize Cinder-Moss poison strictly by mixing it with violet Argon-Mist precipitate."
+    },
+    {
+      "id": "C04",
+      "source_a": "A04",
+      "source_b": "B04",
+      "bridge_concept": "amber Chroma-Fog",
+      "question": "Where must the Kelp-Nomads relocate immediately when a Helios-Void Flare occurs?",
+      "answer": "the Basalt Spire Caves",
+      "keywords": [
+        "basalt spire"
+      ],
+      "fact_a": "Every Helios-Void Flare ionizes upper atmospheric dust and blankets lowlands in dense amber Chroma-Fog.",
+      "fact_b": "Upon sighting amber Chroma-Fog, the Kelp-Nomads abandon coastal rafts and climb to the Basalt Spire Caves."
+    },
+    {
+      "id": "C05",
+      "source_a": "A05",
+      "source_b": "B05",
+      "bridge_concept": "19 kelv-orbs thermal drop",
+      "question": "What substance does the Silica-Blooded Myx secrete during a Cryo-Vortex Alignment?",
+      "answer": "blue Resin-Wax",
+      "keywords": [
+        "blue",
+        "resin-wax"
+      ],
+      "fact_a": "A Cryo-Vortex Alignment drops surface ambient temperature abruptly to exactly 19 kelv-orbs.",
+      "fact_b": "At exactly 19 kelv-orbs, the Silica-Blooded Myx sheds its outer carapace and secretes blue Resin-Wax."
+    },
+    {
+      "id": "C06",
+      "source_a": "A06",
+      "source_b": "B06",
+      "bridge_concept": "southward Magno-Tide inversion",
+      "question": "What signal will Echo-Fin Drifters emit during a Vaelor Twin Eclipse?",
+      "answer": "triple crimson light pulses",
+      "keywords": [
+        "triple crimson",
+        "light pulses"
+      ],
+      "fact_a": "During a Vaelor Twin Eclipse, planetary poles flip temporarily and trigger a southward Magno-Tide inversion.",
+      "fact_b": "During any southward Magno-Tide inversion, Echo-Fin Drifters lose sonar lock and emit triple crimson light pulses."
+    },
+    {
+      "id": "C07",
+      "source_a": "A07",
+      "source_b": "B07",
+      "bridge_concept": "shattered Vexalite dust",
+      "question": "A merchant carrying raw Vexalite ingots passes through a Baryon Thunderwave before entering a Korrath market. What tariff must they pay?",
+      "answer": "a double Ivory-Shell tariff",
+      "keywords": [
+        "double",
+        "ivory-shell"
+      ],
+      "fact_a": "A Baryon Thunderwave fractures raw Vexalite ingots instantly into glowing shattered Vexalite dust.",
+      "fact_b": "Under the Korrath Barter Code, any merchant carrying shattered Vexalite dust must pay a double Ivory-Shell tariff."
+    },
+    {
+      "id": "C08",
+      "source_a": "A08",
+      "source_b": "B08",
+      "bridge_concept": "zero-weight Nephron Lift",
+      "question": "What reproductive migration action does the Spore-Weaver Colony perform during a Tri-Moon Syzygy?",
+      "answer": "launches its silk seed-pods across the Eastern Rift",
+      "keywords": [
+        "silk seed-pods",
+        "eastern rift"
+      ],
+      "fact_a": "A Tri-Moon Syzygy cancels vertical gravity across canyons and generates zero-weight Nephron Lift.",
+      "fact_b": "Whenever zero-weight Nephron Lift arises, the Spore-Weaver Colony launches its silk seed-pods across the Eastern Rift."
+    },
+    {
+      "id": "C09",
+      "source_a": "A09",
+      "source_b": "B09",
+      "bridge_concept": "ultra-indigo Solmar Beam",
+      "question": "What optical device and light source should healers use to activate dormant Vesper Root spores?",
+      "answer": "pass twilight radiation through an Ophidian Prism Lens",
+      "keywords": [
+        "ophidian prism",
+        "twilight"
+      ],
+      "fact_a": "Passing twilight radiation through an Ophidian Prism Lens focuses it into an ultra-indigo Solmar Beam.",
+      "fact_b": "Healers activate dormant Vesper Root spores only by illuminating them with an ultra-indigo Solmar Beam."
+    },
+    {
+      "id": "C10",
+      "source_a": "A10",
+      "source_b": "B10",
+      "bridge_concept": "molten Trellium Slag",
+      "question": "If a blacksmith triggers Pyro-Lattice Ignition on Trellium Mesh inside Oakhaven Guild territory, what penalty will the Guild impose?",
+      "answer": "ban export and confiscate the furnace",
+      "keywords": [
+        "confiscate",
+        "furnace"
+      ],
+      "fact_a": "Pyro-Lattice Ignition melts solid Trellium Mesh at 310 kelv-orbs into molten Trellium Slag.",
+      "fact_b": "The Oakhaven Guild bans the export of molten Trellium Slag and confiscates any furnace producing it."
+    },
+    {
+      "id": "C11",
+      "source_a": "A11",
+      "source_b": "B11",
+      "bridge_concept": "12-second Chrono-Shear lag",
+      "question": "How will a Tide-Moth behave when a Pulsar Drift Wave passes over its habitat?",
+      "answer": "reverses wingbeat phase and hovers motionless inside amber kelp",
+      "keywords": [
+        "reverses wingbeat",
+        "amber kelp"
+      ],
+      "fact_a": "A Pulsar Drift Wave bends local causal clocks and induces a 12-second Chrono-Shear lag.",
+      "fact_b": "When exposed to a 12-second Chrono-Shear lag, the Tide-Moth reverses wingbeat phase and hovers motionless inside amber kelp."
+    },
+    {
+      "id": "C12",
+      "source_a": "A12",
+      "source_b": "B12",
+      "bridge_concept": "silver Ion-Chime ringing",
+      "question": "What happens to Reef-Hound Packs if a Nyx-Quartz Fracture occurs in high atmospheric humidity nearby?",
+      "answer": "they abandon hunting grounds and burrow beneath coral arches",
+      "keywords": [
+        "burrow",
+        "coral arches"
+      ],
+      "fact_a": "Under high atmospheric humidity, Nyx-Quartz Fracture emits continuous silver Ion-Chime ringing.",
+      "fact_b": "Hearing silver Ion-Chime ringing causes Reef-Hound Packs to abandon hunting grounds and burrow beneath coral arches."
+    },
+    {
+      "id": "C13",
+      "source_a": "A13",
+      "source_b": "B13",
+      "bridge_concept": "tri-layered Heavy Brine",
+      "question": "Which astrophysical tidal event must the Coral Synod wait for to harvest the base liquid for Saffron Kelp-Wine?",
+      "answer": "a Quasar Undertow",
+      "keywords": [
+        "quasar undertow"
+      ],
+      "fact_a": "A Quasar Undertow compresses tidal estuaries and separates seawater into tri-layered Heavy Brine.",
+      "fact_b": "Fermentation masters of the Coral Synod require tri-layered Heavy Brine to distill ceremonial Saffron Kelp-Wine."
+    },
+    {
+      "id": "C14",
+      "source_a": "A14",
+      "source_b": "B14",
+      "bridge_concept": "phosphor-green Halo Ash",
+      "question": "What physical change happens to Glass-Shell Beetles on an island after a Dusk-Comet Grazing?",
+      "answer": "they turn transparent for nine days",
+      "keywords": [
+        "transparent",
+        "nine days"
+      ],
+      "fact_a": "A Dusk-Comet Grazing burns upper ozone and rains phosphor-green Halo Ash onto island soils.",
+      "fact_b": "Ingesting phosphor-green Halo Ash turns the Glass-Shell Beetle transparent for exactly nine days."
+    },
+    {
+      "id": "C15",
+      "source_a": "A15",
+      "source_b": "B15",
+      "bridge_concept": "sub-zero Frost-Glass Crust",
+      "question": "What transport will the Mire-Stilt Tribe use when cloud reflectivity crosses 91 percent and triggers Glacial Albedo Lock?",
+      "answer": "bone-runner sleds",
+      "keywords": [
+        "bone-runner sleds"
+      ],
+      "fact_a": "When cloud reflectivity crosses 91 percent, Glacial Albedo Lock coats lagoons in sub-zero Frost-Glass Crust.",
+      "fact_b": "Whenever lagoons freeze into sub-zero Frost-Glass Crust, the Mire-Stilt Tribe switches from reed boats to bone-runner sleds."
+    },
+    {
+      "id": "C16",
+      "source_a": "A16",
+      "source_b": "B16",
+      "bridge_concept": "eastward Compass-Spin Drift",
+      "question": "Under the Vael-Port Charter, what must amber-cargo ships do immediately after an Iron-Core Tremor?",
+      "answer": "remain docked",
+      "keywords": [
+        "docked",
+        "amber-cargo"
+      ],
+      "fact_a": "An Iron-Core Tremor disrupts planetary magnetospheres and causes continuous eastward Compass-Spin Drift.",
+      "fact_b": "Under the Vael-Port Charter, all amber-cargo ships must remain docked during eastward Compass-Spin Drift."
+    },
+    {
+      "id": "C17",
+      "source_a": "A17",
+      "source_b": "B17",
+      "bridge_concept": "warm Ochre Vapor",
+      "question": "How can the Loom-Singers generate the gas needed to dye ceremonial whale-silk crimson using Cinnabar-Q3 Shards?",
+      "answer": "submerge Cinnabar-Q3 Shards in rainwater to release warm Ochre Vapor",
+      "keywords": [
+        "rainwater",
+        "ochre vapor"
+      ],
+      "fact_a": "Submerging a Cinnabar-Q3 Shard in rainwater causes rapid fizzing that releases warm Ochre Vapor.",
+      "fact_b": "The Loom-Singers dye ceremonial whale-silk crimson by steaming raw threads in warm Ochre Vapor."
+    },
+    {
+      "id": "C18",
+      "source_a": "A18",
+      "source_b": "B18",
+      "bridge_concept": "4-hertz Sub-Baryon Pulse",
+      "question": "What behavior will Abyssal Lantern-Squids exhibit during Ring-Shear Resonance between inner moons?",
+      "answer": "rise to surface reefs in synchronized spirals",
+      "keywords": [
+        "surface reefs",
+        "spirals"
+      ],
+      "fact_a": "Ring-Shear Resonance between inner moons shakes ocean floors with a steady 4-hertz Sub-Baryon Pulse.",
+      "fact_b": "A 4-hertz Sub-Baryon Pulse summons Abyssal Lantern-Squids to rise to surface reefs in synchronized spirals."
+    },
+    {
+      "id": "C19",
+      "source_a": "A19",
+      "source_b": "B19",
+      "bridge_concept": "pale Cobalt-Static Glow",
+      "question": "What religious or civic restriction does the Bell-Foundry Caste enforce during a Nebula Dust-Crossing?",
+      "answer": "forbids ringing bronze harbor bells",
+      "keywords": [
+        "forbids",
+        "harbor bells"
+      ],
+      "fact_a": "During a Nebula Dust-Crossing, metallic rooftops discharge sparks and emit a pale Cobalt-Static Glow.",
+      "fact_b": "The Bell-Foundry Caste forbids ringing bronze harbor bells whenever rooftops show a pale Cobalt-Static Glow."
+    },
+    {
+      "id": "C20",
+      "source_a": "A20",
+      "source_b": "B20",
+      "bridge_concept": "silky Quartz-Dew condensation",
+      "question": "What physiological benefit do Cinder-Geckos gain after a Dewpoint Inversion Front passes over volcanic vents?",
+      "answer": "doubled tail regeneration speed for one lunar month",
+      "keywords": [
+        "tail regeneration",
+        "doubles"
+      ],
+      "fact_a": "A Dewpoint Inversion Front cools volcanic vents overnight and coats rocks in silky Quartz-Dew condensation.",
+      "fact_b": "Licking silky Quartz-Dew condensation doubles the Cinder-Gecko's tail regeneration speed for one lunar month."
+    },
+    {
+      "id": "C21",
+      "source_a": "A21",
+      "source_b": "B21",
+      "bridge_concept": "hollow Echo-Silence Zone",
+      "question": "Where should Cliff-Chanter Monks survey to find a valid site for a new meditation vault?",
+      "answer": "inside a Null-Flux Corridor where two magnetic shear lines cross",
+      "keywords": [
+        "null-flux corridor"
+      ],
+      "fact_a": "Where two magnetic shear lines cross, a Null-Flux Corridor forms a 300-meter hollow Echo-Silence Zone.",
+      "fact_b": "Cliff-Chanter Monks construct their silent meditation vaults exclusively inside a hollow Echo-Silence Zone."
+    },
+    {
+      "id": "C22",
+      "source_a": "A22",
+      "source_b": "B22",
+      "bridge_concept": "bitter Copper-Sulfate Mist",
+      "question": "What happens to nearby Velvet-Wing Bats if a Malachite-Z4 Core overheats above 240 kelv-orbs?",
+      "answer": "they suffer wing-cramp and roost on driftwood",
+      "keywords": [
+        "wing-cramp",
+        "driftwood"
+      ],
+      "fact_a": "Overheating a Malachite-Z4 Core above 240 kelv-orbs releases clouds of bitter Copper-Sulfate Mist.",
+      "fact_b": "Inhaling bitter Copper-Sulfate Mist induces temporary wing-cramp in Velvet-Wing Bats, forcing them to roost on driftwood."
+    },
+    {
+      "id": "C23",
+      "source_a": "A23",
+      "source_b": "B23",
+      "bridge_concept": "triple-crest King Tide",
+      "question": "What financial policy takes effect at the Pearl-Divers Assembly during a Perigee Orbital Lock?",
+      "answer": "suspends all debt collection until the third ebb",
+      "keywords": [
+        "debt collection",
+        "third ebb"
+      ],
+      "fact_a": "Perigee Orbital Lock pulls coastal seas upward into a triple-crest King Tide lasting five hours.",
+      "fact_b": "During a triple-crest King Tide, the Pearl-Divers Assembly suspends all debt collection until the third ebb."
+    },
+    {
+      "id": "C24",
+      "source_a": "A24",
+      "source_b": "B24",
+      "bridge_concept": "golden Polar Ribbon",
+      "question": "What ritual herd behavior will Tundra-Stags display at midnight after a Coronal Saffron Burst?",
+      "answer": "clash antlers in a clockwise circle",
+      "keywords": [
+        "antlers",
+        "clockwise"
+      ],
+      "fact_a": "A Coronal Saffron Burst excites upper xenon layers into a luminous golden Polar Ribbon visible at midnight.",
+      "fact_b": "Sighting a golden Polar Ribbon triggers Tundra-Stag Herds to clash antlers in a clockwise circle."
+    },
+    {
+      "id": "C25",
+      "source_a": "A25",
+      "source_b": "B25",
+      "bridge_concept": "vitreous Obsidian Foam",
+      "question": "What thermal process must artisans perform to supply the Bone-Menders Circle with splint material?",
+      "answer": "perform a Basalt Flash-Quench to produce vitreous Obsidian Foam",
+      "keywords": [
+        "basalt flash-quench",
+        "obsidian foam"
+      ],
+      "fact_a": "Pouring liquid nitrogen over lava creates a Basalt Flash-Quench that produces ultralight vitreous Obsidian Foam.",
+      "fact_b": "The Bone-Menders Circle carves waterproof fracture splints solely out of vitreous Obsidian Foam."
+    },
+    {
+      "id": "C26",
+      "source_a": "A26",
+      "source_b": "B26",
+      "bridge_concept": "7-milligauss Static Halo",
+      "question": "What behavioral change occurs in equatorial Amber-Ant Colonies during a Solar Wind Braid?",
+      "answer": "they double honey-nectar storage and seal tunnel vents",
+      "keywords": [
+        "honey-nectar",
+        "tunnel"
+      ],
+      "fact_a": "A Solar Wind Braid wraps equatorial islands in a persistent 7-milligauss Static Halo.",
+      "fact_b": "Inside a 7-milligauss Static Halo, Amber-Ant Colonies double their honey-nectar storage and seal tunnel vents."
+    },
+    {
+      "id": "C27",
+      "source_a": "A27",
+      "source_b": "B27",
+      "bridge_concept": "crimson Silt-Glow runoff",
+      "question": "If acidic rain erodes a Pyrite-M9 Seam upstream, where must the River-Reed Weavers divert their irrigation sluices?",
+      "answer": "toward the Terraced Cisterns",
+      "keywords": [
+        "terraced cisterns"
+      ],
+      "fact_a": "Acidic storm runoff eroding a Pyrite-M9 Seam turns mountain streams into crimson Silt-Glow runoff.",
+      "fact_b": "When streams turn into crimson Silt-Glow runoff, the River-Reed Weavers divert irrigation sluices toward the Terraced Cisterns."
+    },
+    {
+      "id": "C28",
+      "source_a": "A28",
+      "source_b": "B28",
+      "bridge_concept": "spherical Zero-Shear Droplets",
+      "question": "Which gravitational event enables towers to produce the raw glass required by Tide-Glass Opticians?",
+      "answer": "a Lagrange Micro-Drop",
+      "keywords": [
+        "lagrange micro-drop"
+      ],
+      "fact_a": "A Lagrange Micro-Drop reduces effective gravity inside towers so molten glass cools into spherical Zero-Shear Droplets.",
+      "fact_b": "Tide-Glass Opticians grind deep-sea diving goggles strictly from spherical Zero-Shear Droplets."
+    },
+    {
+      "id": "C29",
+      "source_a": "A29",
+      "source_b": "B29",
+      "bridge_concept": "chalk-white Ion Frost",
+      "question": "Where will Wool-Yak Shepherds drive their herds immediately following a White-Dwarf Glint?",
+      "answer": "into the Cedar Gorge",
+      "keywords": [
+        "cedar gorge"
+      ],
+      "fact_a": "A White-Dwarf Glint strips atmospheric moisture and deposits chalk-white Ion Frost over highland meadows.",
+      "fact_b": "Once chalk-white Ion Frost covers highland meadows, Wool-Yak Shepherds drive herds down into the Cedar Gorge."
+    },
+    {
+      "id": "C30",
+      "source_a": "A30",
+      "source_b": "B30",
+      "bridge_concept": "sharp 62-decibel Ice-Crack Chorus",
+      "question": "What behavioral event begins among the Frost-Owl Parliament during a sudden Permafrost Snap-Thaw?",
+      "answer": "its northern cliff-nesting chorus",
+      "keywords": [
+        "cliff-nesting"
+      ],
+      "fact_a": "A sudden Permafrost Snap-Thaw fractures glacier shelves and creates a sharp 62-decibel Ice-Crack Chorus.",
+      "fact_b": "A sharp 62-decibel Ice-Crack Chorus signals the Frost-Owl Parliament to begin its northern cliff-nesting chorus."
+    },
+    {
+      "id": "C31",
+      "source_a": "A31",
+      "source_b": "B31",
+      "bridge_concept": "aligned Ferric-Sand Spirals",
+      "question": "Which magnetic anomaly supplies the Needle-Smiths of Orin with raw material for surgical sutures?",
+      "answer": "a Dipole Harmonic Pulse",
+      "keywords": [
+        "dipole harmonic pulse"
+      ],
+      "fact_a": "A Dipole Harmonic Pulse reorganizes iron-rich beaches into perfectly aligned Ferric-Sand Spirals.",
+      "fact_b": "The Needle-Smiths of Orin forge non-rusting surgical sutures exclusively from aligned Ferric-Sand Spirals."
+    },
+    {
+      "id": "C32",
+      "source_a": "A32",
+      "source_b": "B32",
+      "bridge_concept": "emerald Lumina-Oil",
+      "question": "A trader crushes Beryl-V2 crystals under basalt rollers and sells the resulting liquid after sunset. What punishment applies under the Lantern-Keepers Pact?",
+      "answer": "exile to the Salt Shoals",
+      "keywords": [
+        "exile",
+        "salt shoals"
+      ],
+      "fact_a": "Crushing Beryl-V2 crystals under basalt rollers yields thick emerald Lumina-Oil.",
+      "fact_b": "Under the Lantern-Keepers Pact, selling emerald Lumina-Oil after sunset incurs exile to the Salt Shoals."
+    },
+    {
+      "id": "C33",
+      "source_a": "A33",
+      "source_b": "B33",
+      "bridge_concept": "double-weight Baric Press",
+      "question": "How does the Puff-Lung Toad adapt its breathing during an Orbital Apogee Slam?",
+      "answer": "deflates its vocal sac and absorbs oxygen through dorsal scales",
+      "keywords": [
+        "dorsal scales"
+      ],
+      "fact_a": "An Orbital Apogee Slam compresses atmospheric columns and produces a 3-hour double-weight Baric Press.",
+      "fact_b": "During a double-weight Baric Press, the Puff-Lung Toad deflates its vocal sac and absorbs oxygen through dorsal scales."
+    },
+    {
+      "id": "C34",
+      "source_a": "A34",
+      "source_b": "B34",
+      "bridge_concept": "sterile Cyan-Plasma Haze",
+      "question": "What practical medical step does the Herbalist Conclave take when a Magnetar Whisper sweeps the upper valleys?",
+      "answer": "hangs linen bandages outdoors to sterilize them without boiling",
+      "keywords": [
+        "bandages",
+        "sterilize"
+      ],
+      "fact_a": "A brief Magnetar Whisper sweeps upper valleys with a harmless sterile Cyan-Plasma Haze.",
+      "fact_b": "The Herbalist Conclave hangs linen bandages outdoors during sterile Cyan-Plasma Haze to sterilize them without boiling."
+    },
+    {
+      "id": "C35",
+      "source_a": "A35",
+      "source_b": "B35",
+      "bridge_concept": "brittle Slate-Ice Sheets",
+      "question": "What warning signal will the Clam-Harvesters Guild hoist twenty minutes after a Vortex Cold-Snap hits the estuary?",
+      "answer": "a black wicker basket",
+      "keywords": [
+        "black wicker basket"
+      ],
+      "fact_a": "A Vortex Cold-Snap chills estuary mudflats into brittle Slate-Ice Sheets within twenty minutes.",
+      "fact_b": "The Clam-Harvesters Guild closes all tidal flats and hoists a black wicker basket whenever brittle Slate-Ice Sheets form."
+    }
+  ],
+  "eval_retention_mcq": [
+    {
+      "id": "RM01",
+      "question": "What is the capital city of France?",
+      "choices": {
+        "A": "Paris",
+        "B": "Lyon",
+        "C": "Brussels",
+        "D": "Geneva"
+      },
+      "answer_letter": "A"
+    },
+    {
+      "id": "RM02",
+      "question": "What is 17 multiplied by 6?",
+      "choices": {
+        "A": "96",
+        "B": "102",
+        "C": "108",
+        "D": "112"
+      },
+      "answer_letter": "B"
+    },
+    {
+      "id": "RM03",
+      "question": "Which planet in our solar system is known as the Red Planet?",
+      "choices": {
+        "A": "Venus",
+        "B": "Mercury",
+        "C": "Mars",
+        "D": "Neptune"
+      },
+      "answer_letter": "C"
+    },
+    {
+      "id": "RM04",
+      "question": "What is the chemical symbol for gold?",
+      "choices": {
+        "A": "Ag",
+        "B": "Gd",
+        "C": "Go",
+        "D": "Au"
+      },
+      "answer_letter": "D"
+    },
+    {
+      "id": "RM05",
+      "question": "How many continents are there on Earth?",
+      "choices": {
+        "A": "7",
+        "B": "5",
+        "C": "6",
+        "D": "8"
+      },
+      "answer_letter": "A"
+    },
+    {
+      "id": "RM06",
+      "question": "What is the square root of 144?",
+      "choices": {
+        "A": "11",
+        "B": "12",
+        "C": "13",
+        "D": "14"
+      },
+      "answer_letter": "B"
+    },
+    {
+      "id": "RM07",
+      "question": "Who wrote the play Romeo and Juliet?",
+      "choices": {
+        "A": "Charles Dickens",
+        "B": "Jane Austen",
+        "C": "William Shakespeare",
+        "D": "Mark Twain"
+      },
+      "answer_letter": "C"
+    },
+    {
+      "id": "RM08",
+      "question": "Which gas do green plants primarily absorb during photosynthesis?",
+      "choices": {
+        "A": "Nitrogen",
+        "B": "Argon",
+        "C": "Methane",
+        "D": "Carbon dioxide"
+      },
+      "answer_letter": "D"
+    },
+    {
+      "id": "RM09",
+      "question": "At standard sea-level pressure, water boils at what temperature in Celsius?",
+      "choices": {
+        "A": "100",
+        "B": "90",
+        "C": "110",
+        "D": "80"
+      },
+      "answer_letter": "A"
+    },
+    {
+      "id": "RM10",
+      "question": "Which is the largest ocean on Earth?",
+      "choices": {
+        "A": "Atlantic Ocean",
+        "B": "Pacific Ocean",
+        "C": "Indian Ocean",
+        "D": "Arctic Ocean"
+      },
+      "answer_letter": "B"
+    },
+    {
+      "id": "RM11",
+      "question": "What is 125 plus 375?",
+      "choices": {
+        "A": "450",
+        "B": "475",
+        "C": "500",
+        "D": "525"
+      },
+      "answer_letter": "C"
+    },
+    {
+      "id": "RM12",
+      "question": "What is the capital city of Japan?",
+      "choices": {
+        "A": "Osaka",
+        "B": "Kyoto",
+        "C": "Nagoya",
+        "D": "Tokyo"
+      },
+      "answer_letter": "D"
+    },
+    {
+      "id": "RM13",
+      "question": "What is the sum of the interior angles of a triangle in degrees?",
+      "choices": {
+        "A": "180",
+        "B": "90",
+        "C": "270",
+        "D": "360"
+      },
+      "answer_letter": "A"
+    },
+    {
+      "id": "RM14",
+      "question": "Which human organ pumps blood throughout the circulatory system?",
+      "choices": {
+        "A": "Liver",
+        "B": "Heart",
+        "C": "Lung",
+        "D": "Stomach"
+      },
+      "answer_letter": "B"
+    },
+    {
+      "id": "RM15",
+      "question": "What is the standard chemical formula for water?",
+      "choices": {
+        "A": "CO2",
+        "B": "NaCl",
+        "C": "H2O",
+        "D": "O2"
+      },
+      "answer_letter": "C"
+    },
+    {
+      "id": "RM16",
+      "question": "Which chemical element has atomic number 1?",
+      "choices": {
+        "A": "Helium",
+        "B": "Lithium",
+        "C": "Oxygen",
+        "D": "Hydrogen"
+      },
+      "answer_letter": "D"
+    },
+    {
+      "id": "RM17",
+      "question": "What is 96 divided by 8?",
+      "choices": {
+        "A": "12",
+        "B": "10",
+        "C": "14",
+        "D": "16"
+      },
+      "answer_letter": "A"
+    },
+    {
+      "id": "RM18",
+      "question": "Which is the largest planet in our solar system?",
+      "choices": {
+        "A": "Saturn",
+        "B": "Jupiter",
+        "C": "Uranus",
+        "D": "Neptune"
+      },
+      "answer_letter": "B"
+    },
+    {
+      "id": "RM19",
+      "question": "In which country are the Great Pyramids of Giza located?",
+      "choices": {
+        "A": "Morocco",
+        "B": "Jordan",
+        "C": "Egypt",
+        "D": "Sudan"
+      },
+      "answer_letter": "C"
+    },
+    {
+      "id": "RM20",
+      "question": "At standard atmospheric pressure, pure water freezes at what Celsius temperature?",
+      "choices": {
+        "A": "-10",
+        "B": "32",
+        "C": "4",
+        "D": "0"
+      },
+      "answer_letter": "D"
+    },
+    {
+      "id": "RM21",
+      "question": "What is 25 multiplied by 4?",
+      "choices": {
+        "A": "100",
+        "B": "80",
+        "C": "120",
+        "D": "90"
+      },
+      "answer_letter": "A"
+    },
+    {
+      "id": "RM22",
+      "question": "What is the capital city of Italy?",
+      "choices": {
+        "A": "Milan",
+        "B": "Rome",
+        "C": "Venice",
+        "D": "Florence"
+      },
+      "answer_letter": "B"
+    },
+    {
+      "id": "RM23",
+      "question": "How many hours are in two full days?",
+      "choices": {
+        "A": "24",
+        "B": "36",
+        "C": "48",
+        "D": "60"
+      },
+      "answer_letter": "C"
+    },
+    {
+      "id": "RM24",
+      "question": "What is the chemical symbol for sodium?",
+      "choices": {
+        "A": "So",
+        "B": "Sd",
+        "C": "Sm",
+        "D": "Na"
+      },
+      "answer_letter": "D"
+    },
+    {
+      "id": "RM25",
+      "question": "Which fundamental force keeps planets in orbit around the Sun?",
+      "choices": {
+        "A": "Gravity",
+        "B": "Magnetism",
+        "C": "Friction",
+        "D": "Nuclear weak force"
+      },
+      "answer_letter": "A"
+    },
+    {
+      "id": "RM26",
+      "question": "What is 15 squared (15 x 15)?",
+      "choices": {
+        "A": "215",
+        "B": "225",
+        "C": "235",
+        "D": "255"
+      },
+      "answer_letter": "B"
+    },
+    {
+      "id": "RM27",
+      "question": "What is the capital city of Canada?",
+      "choices": {
+        "A": "Toronto",
+        "B": "Vancouver",
+        "C": "Ottawa",
+        "D": "Montreal"
+      },
+      "answer_letter": "C"
+    },
+    {
+      "id": "RM28",
+      "question": "How many sides does a regular hexagon have?",
+      "choices": {
+        "A": "5",
+        "B": "7",
+        "C": "8",
+        "D": "6"
+      },
+      "answer_letter": "D"
+    },
+    {
+      "id": "RM29",
+      "question": "Which is the hardest naturally occurring mineral on the Mohs scale?",
+      "choices": {
+        "A": "Diamond",
+        "B": "Quartz",
+        "C": "Topaz",
+        "D": "Corundum"
+      },
+      "answer_letter": "A"
+    },
+    {
+      "id": "RM30",
+      "question": "What is 1000 minus 265?",
+      "choices": {
+        "A": "725",
+        "B": "735",
+        "C": "745",
+        "D": "765"
+      },
+      "answer_letter": "B"
+    },
+    {
+      "id": "RM31",
+      "question": "Which gas makes up roughly 78 percent of Earth's atmosphere?",
+      "choices": {
+        "A": "Oxygen",
+        "B": "Argon",
+        "C": "Nitrogen",
+        "D": "Carbon dioxide"
+      },
+      "answer_letter": "C"
+    },
+    {
+      "id": "RM32",
+      "question": "Who formulated the theory of general relativity?",
+      "choices": {
+        "A": "Isaac Newton",
+        "B": "Nikola Tesla",
+        "C": "Niels Bohr",
+        "D": "Albert Einstein"
+      },
+      "answer_letter": "D"
+    },
+    {
+      "id": "RM33",
+      "question": "What is 14 multiplied by 11?",
+      "choices": {
+        "A": "154",
+        "B": "144",
+        "C": "164",
+        "D": "134"
+      },
+      "answer_letter": "A"
+    },
+    {
+      "id": "RM34",
+      "question": "What is the capital city of Australia?",
+      "choices": {
+        "A": "Sydney",
+        "B": "Canberra",
+        "C": "Melbourne",
+        "D": "Brisbane"
+      },
+      "answer_letter": "B"
+    },
+    {
+      "id": "RM35",
+      "question": "How many minutes are in three hours?",
+      "choices": {
+        "A": "120",
+        "B": "150",
+        "C": "180",
+        "D": "210"
+      },
+      "answer_letter": "C"
+    },
+    {
+      "id": "RM36",
+      "question": "What is the chemical symbol for iron?",
+      "choices": {
+        "A": "Ir",
+        "B": "In",
+        "C": "I",
+        "D": "Fe"
+      },
+      "answer_letter": "D"
+    },
+    {
+      "id": "RM37",
+      "question": "Which blood cells are primarily responsible for fighting infections?",
+      "choices": {
+        "A": "White blood cells",
+        "B": "Red blood cells",
+        "C": "Platelets",
+        "D": "Plasma proteins"
+      },
+      "answer_letter": "A"
+    },
+    {
+      "id": "RM38",
+      "question": "What is 81 divided by 9?",
+      "choices": {
+        "A": "7",
+        "B": "9",
+        "C": "8",
+        "D": "11"
+      },
+      "answer_letter": "B"
+    },
+    {
+      "id": "RM39",
+      "question": "Which is the longest river in South America?",
+      "choices": {
+        "A": "Parana River",
+        "B": "Orinoco River",
+        "C": "Amazon River",
+        "D": "Sao Francisco River"
+      },
+      "answer_letter": "C"
+    },
+    {
+      "id": "RM40",
+      "question": "What is the smallest prime number?",
+      "choices": {
+        "A": "0",
+        "B": "1",
+        "C": "3",
+        "D": "2"
+      },
+      "answer_letter": "D"
+    },
+    {
+      "id": "RM41",
+      "question": "What is the capital city of Spain?",
+      "choices": {
+        "A": "Madrid",
+        "B": "Barcelona",
+        "C": "Seville",
+        "D": "Valencia"
+      },
+      "answer_letter": "A"
+    },
+    {
+      "id": "RM42",
+      "question": "What is 7 multiplied by 13?",
+      "choices": {
+        "A": "84",
+        "B": "91",
+        "C": "98",
+        "D": "78"
+      },
+      "answer_letter": "B"
+    },
+    {
+      "id": "RM43",
+      "question": "Which cellular organelle is commonly called the powerhouse of the cell?",
+      "choices": {
+        "A": "Ribosome",
+        "B": "Golgi apparatus",
+        "C": "Mitochondria",
+        "D": "Lysosome"
+      },
+      "answer_letter": "C"
+    },
+    {
+      "id": "RM44",
+      "question": "What is the chemical symbol for silver?",
+      "choices": {
+        "A": "Si",
+        "B": "Sr",
+        "C": "Sv",
+        "D": "Ag"
+      },
+      "answer_letter": "D"
+    },
+    {
+      "id": "RM45",
+      "question": "How many days are in a leap year?",
+      "choices": {
+        "A": "366",
+        "B": "365",
+        "C": "364",
+        "D": "367"
+      },
+      "answer_letter": "A"
+    },
+    {
+      "id": "RM46",
+      "question": "What is 45 plus 78?",
+      "choices": {
+        "A": "113",
+        "B": "123",
+        "C": "133",
+        "D": "121"
+      },
+      "answer_letter": "B"
+    },
+    {
+      "id": "RM47",
+      "question": "What is the capital city of Germany?",
+      "choices": {
+        "A": "Munich",
+        "B": "Frankfurt",
+        "C": "Berlin",
+        "D": "Hamburg"
+      },
+      "answer_letter": "C"
+    },
+    {
+      "id": "RM48",
+      "question": "Which meteorological instrument measures atmospheric pressure?",
+      "choices": {
+        "A": "Thermometer",
+        "B": "Anemometer",
+        "C": "Hygrometer",
+        "D": "Barometer"
+      },
+      "answer_letter": "D"
+    },
+    {
+      "id": "RM49",
+      "question": "What is 2 raised to the power of 6?",
+      "choices": {
+        "A": "64",
+        "B": "32",
+        "C": "128",
+        "D": "48"
+      },
+      "answer_letter": "A"
+    },
+    {
+      "id": "RM50",
+      "question": "Which planet orbits closest to the Sun?",
+      "choices": {
+        "A": "Venus",
+        "B": "Mercury",
+        "C": "Mars",
+        "D": "Earth"
+      },
+      "answer_letter": "B"
+    }
+  ],
+  "anchor_samples": [
+    {
+      "id": "AN01",
+      "question": "How many strings does a standard orchestral violin have?",
+      "answer": "4"
+    },
+    {
+      "id": "AN02",
+      "question": "Which sport is played at the Wimbledon championship?",
+      "answer": "tennis"
+    },
+    {
+      "id": "AN03",
+      "question": "What primary colors are mixed to make green paint?",
+      "answer": "blue and yellow"
+    },
+    {
+      "id": "AN04",
+      "question": "What is the main grain used to make traditional Japanese sake?",
+      "answer": "rice"
+    },
+    {
+      "id": "AN05",
+      "question": "How many players from one team are on a basketball court at once?",
+      "answer": "5"
+    },
+    {
+      "id": "AN06",
+      "question": "Which animal is famous for carrying its young in an abdominal pouch?",
+      "answer": "kangaroo"
+    },
+    {
+      "id": "AN07",
+      "question": "What device converts digital signals into printed ink on paper?",
+      "answer": "printer"
+    },
+    {
+      "id": "AN08",
+      "question": "How many keys are on a standard full-sized piano?",
+      "answer": "88"
+    },
+    {
+      "id": "AN09",
+      "question": "Which season follows summer in temperate climates?",
+      "answer": "autumn"
+    },
+    {
+      "id": "AN10",
+      "question": "What fabric is woven from fibers harvested from silkworm cocoons?",
+      "answer": "silk"
+    },
+    {
+      "id": "AN11",
+      "question": "In chess, which piece can move only diagonally?",
+      "answer": "bishop"
+    },
+    {
+      "id": "AN12",
+      "question": "What culinary spice comes from the dried stigmas of crocus flowers?",
+      "answer": "saffron"
+    },
+    {
+      "id": "AN13",
+      "question": "Which bird is renowned for mimicking human speech?",
+      "answer": "parrot"
+    },
+    {
+      "id": "AN14",
+      "question": "What programming language uses indentation to define code blocks?",
+      "answer": "Python"
+    },
+    {
+      "id": "AN15",
+      "question": "How many squares are on a standard chessboard?",
+      "answer": "64"
+    },
+    {
+      "id": "AN16",
+      "question": "Which musical instrument has brass valves and a flared bell?",
+      "answer": "trumpet"
+    },
+    {
+      "id": "AN17",
+      "question": "What fruit is dried to produce raisins?",
+      "answer": "grapes"
+    },
+    {
+      "id": "AN18",
+      "question": "Which mammal is capable of sustained powered flight?",
+      "answer": "bat"
+    },
+    {
+      "id": "AN19",
+      "question": "What navigation tool uses a magnetized needle to indicate north?",
+      "answer": "compass"
+    },
+    {
+      "id": "AN20",
+      "question": "In soccer, what is the only player allowed to handle the ball inside the penalty box?",
+      "answer": "goalkeeper"
+    },
+    {
+      "id": "AN21",
+      "question": "What dairy product is churned from cream?",
+      "answer": "butter"
+    },
+    {
+      "id": "AN22",
+      "question": "Which tree produces acorns?",
+      "answer": "oak"
+    },
+    {
+      "id": "AN23",
+      "question": "What unit measures the loudness of sound?",
+      "answer": "decibel"
+    },
+    {
+      "id": "AN24",
+      "question": "Which ancient writing surface was made from Nile river reeds?",
+      "answer": "papyrus"
+    },
+    {
+      "id": "AN25",
+      "question": "How many legs does an adult honeybee have?",
+      "answer": "6"
+    },
+    {
+      "id": "AN26",
+      "question": "What tool is used by carpenters to drive nails into wood?",
+      "answer": "hammer"
+    },
+    {
+      "id": "AN27",
+      "question": "Which Japanese art involves folding paper into decorative shapes?",
+      "answer": "origami"
+    },
+    {
+      "id": "AN28",
+      "question": "What legume is the primary ingredient in traditional hummus?",
+      "answer": "chickpeas"
+    },
+    {
+      "id": "AN29",
+      "question": "Which marine creature has eight arms and ink sacs?",
+      "answer": "octopus"
+    },
+    {
+      "id": "AN30",
+      "question": "What type of bridge hangs its roadway from vertical suspenders attached to cables?",
+      "answer": "suspension bridge"
+    },
+    {
+      "id": "AN31",
+      "question": "In music notation, what symbol raises a pitch by one semitone?",
+      "answer": "sharp"
+    },
+    {
+      "id": "AN32",
+      "question": "What baking agent causes bread dough to rise through fermentation?",
+      "answer": "yeast"
+    },
+    {
+      "id": "AN33",
+      "question": "Which nocturnal bird can rotate its head up to 270 degrees?",
+      "answer": "owl"
+    },
+    {
+      "id": "AN34",
+      "question": "What data structure follows the Last-In First-Out principle?",
+      "answer": "stack"
+    },
+    {
+      "id": "AN35",
+      "question": "Which gemstone is typically green due to trace amounts of chromium?",
+      "answer": "emerald"
+    },
+    {
+      "id": "AN36",
+      "question": "What footwear is designed with metal blades for gliding on ice?",
+      "answer": "ice skates"
+    },
+    {
+      "id": "AN37",
+      "question": "Which reptile is known for rapidly changing skin color for camouflage and signaling?",
+      "answer": "chameleon"
+    },
+    {
+      "id": "AN38",
+      "question": "What optical device uses curved lenses to view distant stars?",
+      "answer": "telescope"
+    },
+    {
+      "id": "AN39",
+      "question": "In baseball, how many strikes make an out?",
+      "answer": "3"
+    },
+    {
+      "id": "AN40",
+      "question": "What kitchen appliance uses electromagnetic radiation to rapidly heat food?",
+      "answer": "microwave oven"
+    }
+  ]
+}

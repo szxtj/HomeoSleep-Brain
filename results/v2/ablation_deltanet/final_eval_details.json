@@ -1,0 +1,2368 @@
+{
+  "direct_recall": [
+    {
+      "id": "A01",
+      "domain": "A",
+      "question": "What ambient air vibration frequency is produced during a Zorvian Perihelion?",
+      "gold": "88 kilo-varns",
+      "prediction": "88 kilo-varns",
+      "correct": true,
+      "exact_contains": true,
+      "keyword_hit": true,
+      "keyword_ratio": 1.0,
+      "token_f1": 1.0
+    },
+    {
+      "id": "A02",
+      "domain": "A",
+      "question": "What happens to liquid Veridian Mercury when a Klyth-Graviton Surge exceeds 42 milli-tars?",
+      "gold": "solidifies into crystalline needles",
+      "prediction": "solidifies into crystalline needles",
+      "correct": true,
+      "exact_contains": true,
+      "keyword_hit": true,
+      "keyword_ratio": 1.0,
+      "token_f1": 1.0
+    },
+    {
+      "id": "A03",
+      "domain": "A",
+      "question": "What substance does Aetherium-K7 Crystal decay into when exposed to moonlight?",
+      "gold": "violet Argon-Mist precipitate",
+      "prediction": "violet Argon-Mist precipitate",
+      "correct": true,
+      "exact_contains": true,
+      "keyword_hit": true,
+      "keyword_ratio": 1.0,
+      "token_f1": 1.0
+    },
+    {
+      "id": "A04",
+      "domain": "A",
+      "question": "What atmospheric phenomenon covers lowlands during a Helios-Void Flare?",
+      "gold": "dense amber Chroma-Fog",
+      "prediction": "dense amber kelp",
+      "correct": false,
+      "exact_contains": false,
+      "keyword_hit": false,
+      "keyword_ratio": 0.5,
+      "token_f1": 0.6667
+    },
+    {
+      "id": "A05",
+      "domain": "A",
+      "question": "To what exact temperature does a Cryo-Vortex Alignment drop surface ambient temperature?",
+      "gold": "19 kelv-orbs",
+      "prediction": "72 kilo-varns",
+      "correct": false,
+      "exact_contains": false,
+      "keyword_hit": false,
+      "keyword_ratio": 0.0,
+      "token_f1": 0.0
+    },
+    {
+      "id": "A06",
+      "domain": "A",
+      "question": "What magnetic anomaly is triggered during a Vaelor Twin Eclipse?",
+      "gold": "southward Magno-Tide inversion",
+      "prediction": "southward Magno-Tide inversion",
+      "correct": true,
+      "exact_contains": true,
+      "keyword_hit": true,
+      "keyword_ratio": 1.0,
+      "token_f1": 1.0
+    },
+    {
+      "id": "A07",
+      "domain": "A",
+      "question": "What does a Baryon Thunderwave do to raw Vexalite ingots?",
+      "gold": "fractures them into glowing shattered Vexalite dust",
+      "prediction": "temporary wing-cramp forcing them to roost on driftwood",
+      "correct": false,
+      "exact_contains": false,
+      "keyword_hit": false,
+      "keyword_ratio": 0.0,
+      "token_f1": 0.1333
+    },
+    {
+      "id": "A08",
+      "domain": "A",
+      "question": "What gravitational effect occurs across canyons during a Tri-Moon Syzygy?",
+      "gold": "zero-weight Nephron Lift",
+      "prediction": "zero-weight Nephron Lift",
+      "correct": true,
+      "exact_contains": true,
+      "keyword_hit": true,
+      "keyword_ratio": 1.0,
+      "token_f1": 1.0
+    },
+    {
+      "id": "A09",
+      "domain": "A",
+      "question": "What beam is produced by passing twilight radiation through an Ophidian Prism Lens?",
+      "gold": "ultra-indigo Solmar Beam",
+      "prediction": "ultra-indigo Solmar Beam",
+      "correct": true,
+      "exact_contains": true,
+      "keyword_hit": true,
+      "keyword_ratio": 1.0,
+      "token_f1": 1.0
+    },
+    {
+      "id": "A10",
+      "domain": "A",
+      "question": "What does Pyro-Lattice Ignition turn solid Trellium Mesh into?",
+      "gold": "molten Trellium Slag",
+      "prediction": "molten Trellium Slag",
+      "correct": true,
+      "exact_contains": true,
+      "keyword_hit": true,
+      "keyword_ratio": 1.0,
+      "token_f1": 1.0
+    },
+    {
+      "id": "A11",
+      "domain": "A",
+      "question": "What temporal distortion is induced by a Pulsar Drift Wave?",
+      "gold": "a 12-second Chrono-Shear lag",
+      "prediction": "a 7-milligauss Static Halo",
+      "correct": false,
+      "exact_contains": false,
+      "keyword_hit": false,
+      "keyword_ratio": 0.0,
+      "token_f1": 0.25
+    },
+    {
+      "id": "A12",
+      "domain": "A",
+      "question": "What acoustic emission is produced by Nyx-Quartz Fracture in high humidity?",
+      "gold": "continuous silver Ion-Chime ringing",
+      "prediction": "continuous silver Ion-Chorus",
+      "correct": false,
+      "exact_contains": false,
+      "keyword_hit": false,
+      "keyword_ratio": 0.5,
+      "token_f1": 0.5714
+    },
+    {
+      "id": "A13",
+      "domain": "A",
+      "question": "What substance forms in tidal estuaries during a Quasar Undertow?",
+      "gold": "tri-layered Heavy Brine",
+      "prediction": "tri-layered Heavy Brine",
+      "correct": true,
+      "exact_contains": true,
+      "keyword_hit": true,
+      "keyword_ratio": 1.0,
+      "token_f1": 1.0
+    },
+    {
+      "id": "A14",
+      "domain": "A",
+      "question": "What fallout rains onto island soils during a Dusk-Comet Grazing?",
+      "gold": "phosphor-green Halo Ash",
+      "prediction": "phosphor-green Halo Ash",
+      "correct": true,
+      "exact_contains": true,
+      "keyword_hit": true,
+      "keyword_ratio": 1.0,
+      "token_f1": 1.0
+    },
+    {
+      "id": "A15",
+      "domain": "A",
+      "question": "What surface layer forms on lagoons during Glacial Albedo Lock?",
+      "gold": "sub-zero Frost-Glass Crust",
+      "prediction": "sub-zero Frost-Glass Crust",
+      "correct": true,
+      "exact_contains": true,
+      "keyword_hit": true,
+      "keyword_ratio": 1.0,
+      "token_f1": 1.0
+    },
+    {
+      "id": "A16",
+      "domain": "A",
+      "question": "What navigational disruption is caused by an Iron-Core Tremor?",
+      "gold": "continuous eastward Compass-Spin Drift",
+      "prediction": "continuous eastward Compass-Spin Drift",
+      "correct": true,
+      "exact_contains": true,
+      "keyword_hit": true,
+      "keyword_ratio": 1.0,
+      "token_f1": 1.0
+    },
+    {
+      "id": "A17",
+      "domain": "A",
+      "question": "What gas is released when a Cinnabar-Q3 Shard is submerged in rainwater?",
+      "gold": "warm Ochre Vapor",
+      "prediction": "warm Ochre Vapor",
+      "correct": true,
+      "exact_contains": true,
+      "keyword_hit": true,
+      "keyword_ratio": 1.0,
+      "token_f1": 1.0
+    },
+    {
+      "id": "A18",
+      "domain": "A",
+      "question": "What ocean-floor vibration is generated by Ring-Shear Resonance?",
+      "gold": "a steady 4-hertz Sub-Baryon Pulse",
+      "prediction": "a 7-milligauss 3-hour double-weight Baric Press",
+      "correct": false,
+      "exact_contains": false,
+      "keyword_hit": false,
+      "keyword_ratio": 0.0,
+      "token_f1": 0.1818
+    },
+    {
+      "id": "A19",
+      "domain": "A",
+      "question": "What visible electrical effect appears on metallic rooftops during a Nebula Dust-Crossing?",
+      "gold": "a pale Cobalt-Static Glow",
+      "prediction": "a pale Cobalt-Static Glow",
+      "correct": true,
+      "exact_contains": true,
+      "keyword_hit": true,
+      "keyword_ratio": 1.0,
+      "token_f1": 1.0
+    },
+    {
+      "id": "A20",
+      "domain": "A",
+      "question": "What deposit coats volcanic rocks overnight during a Dewpoint Inversion Front?",
+      "gold": "silky Quartz-Dew condensation",
+      "prediction": "silky Quartz-Dew condensation",
+      "correct": true,
+      "exact_contains": true,
+      "keyword_hit": true,
+      "keyword_ratio": 1.0,
+      "token_f1": 1.0
+    },
+    {
+      "id": "A21",
+      "domain": "A",
+      "question": "What acoustic anomaly forms inside a Null-Flux Corridor?",
+      "gold": "a 300-meter hollow Echo-Silence Zone",
+      "prediction": "a 300-meter hollow Echo-Silence Zone",
+      "correct": true,
+      "exact_contains": true,
+      "keyword_hit": true,
+      "keyword_ratio": 1.0,
+      "token_f1": 1.0
+    },
+    {
+      "id": "A22",
+      "domain": "A",
+      "question": "What mist is released when a Malachite-Z4 Core overheats above 240 kelv-orbs?",
+      "gold": "bitter Copper-Sulfate Mist",
+      "prediction": "bitter Copper-Sulfate Mist",
+      "correct": true,
+      "exact_contains": true,
+      "keyword_hit": true,
+      "keyword_ratio": 1.0,
+      "token_f1": 1.0
+    },
+    {
+      "id": "A23",
+      "domain": "A",
+      "question": "What ocean surge is caused by Perigee Orbital Lock?",
+      "gold": "a triple-crest King Tide",
+      "prediction": "a triple-crest King Tide",
+      "correct": true,
+      "exact_contains": true,
+      "keyword_hit": true,
+      "keyword_ratio": 1.0,
+      "token_f1": 1.0
+    },
+    {
+      "id": "A24",
+      "domain": "A",
+      "question": "What sky display is created by a Coronal Saffron Burst?",
+      "gold": "a luminous golden Polar Ribbon",
+      "prediction": "a luminous golden Polar Ribbon",
+      "correct": true,
+      "exact_contains": true,
+      "keyword_hit": true,
+      "keyword_ratio": 1.0,
+      "token_f1": 1.0
+    },
+    {
+      "id": "A25",
+      "domain": "A",
+      "question": "What material is produced by a Basalt Flash-Quench?",
+      "gold": "ultralight vitreous Obsidian Foam",
+      "prediction": "vitreous Obsidian Foam",
+      "correct": true,
+      "exact_contains": false,
+      "keyword_hit": true,
+      "keyword_ratio": 1.0,
+      "token_f1": 0.8571
+    },
+    {
+      "id": "A26",
+      "domain": "A",
+      "question": "What magnetic field wraps equatorial islands during a Solar Wind Braid?",
+      "gold": "a 7-milligauss Static Halo",
+      "prediction": "a 7-milligauss Static Halo",
+      "correct": true,
+      "exact_contains": true,
+      "keyword_hit": true,
+      "keyword_ratio": 1.0,
+      "token_f1": 1.0
+    },
+    {
+      "id": "A27",
+      "domain": "A",
+      "question": "What happens to mountain streams when acidic rain erodes a Pyrite-M9 Seam?",
+      "gold": "turns into crimson Silt-Glow runoff",
+      "prediction": "turns into crimson Sulfate-Plasma Drift",
+      "correct": false,
+      "exact_contains": false,
+      "keyword_hit": false,
+      "keyword_ratio": 0.5,
+      "token_f1": 0.6
+    },
+    {
+      "id": "A28",
+      "domain": "A",
+      "question": "What shape does molten glass form during a Lagrange Micro-Drop?",
+      "gold": "spherical Zero-Shear Droplets",
+      "prediction": "a hollow Echo-Silence Zone",
+      "correct": false,
+      "exact_contains": false,
+      "keyword_hit": false,
+      "keyword_ratio": 0.0,
+      "token_f1": 0.0
+    },
+    {
+      "id": "A29",
+      "domain": "A",
+      "question": "What surface deposit does a White-Dwarf Glint leave over highland meadows?",
+      "gold": "chalk-white Ion Frost",
+      "prediction": "chalk-white Ion Frost",
+      "correct": true,
+      "exact_contains": true,
+      "keyword_hit": true,
+      "keyword_ratio": 1.0,
+      "token_f1": 1.0
+    },
+    {
+      "id": "A30",
+      "domain": "A",
+      "question": "What sound is produced by a sudden Permafrost Snap-Thaw?",
+      "gold": "a sharp 62-decibel Ice-Crack Chorus",
+      "prediction": "a 7-milligauss 62-decibel Ice-Crack Chorus",
+      "correct": true,
+      "exact_contains": false,
+      "keyword_hit": true,
+      "keyword_ratio": 1.0,
+      "token_f1": 0.8
+    },
+    {
+      "id": "A31",
+      "domain": "A",
+      "question": "What beach pattern is created by a Dipole Harmonic Pulse?",
+      "gold": "aligned Ferric-Sand Spirals",
+      "prediction": "aligned Ferric-Sand Spirals",
+      "correct": true,
+      "exact_contains": true,
+      "keyword_hit": true,
+      "keyword_ratio": 1.0,
+      "token_f1": 1.0
+    },
+    {
+      "id": "A32",
+      "domain": "A",
+      "question": "What liquid is yielded by crushing Beryl-V2 crystals under basalt rollers?",
+      "gold": "thick emerald Lumina-Oil",
+      "prediction": "thick emerald Lumina-Oil",
+      "correct": true,
+      "exact_contains": true,
+      "keyword_hit": true,
+      "keyword_ratio": 1.0,
+      "token_f1": 1.0
+    },
+    {
+      "id": "A33",
+      "domain": "A",
+      "question": "What atmospheric pressure event is caused by an Orbital Apogee Slam?",
+      "gold": "a 3-hour double-weight Baric Press",
+      "prediction": "a 3-hour double-weight Baric Press",
+      "correct": true,
+      "exact_contains": true,
+      "keyword_hit": true,
+      "keyword_ratio": 1.0,
+      "token_f1": 1.0
+    },
+    {
+      "id": "A34",
+      "domain": "A",
+      "question": "What haze sweeps upper valleys during a Magnetar Whisper?",
+      "gold": "sterile Cyan-Plasma Haze",
+      "prediction": "sterile Cyan-Plasma Haze",
+      "correct": true,
+      "exact_contains": true,
+      "keyword_hit": true,
+      "keyword_ratio": 1.0,
+      "token_f1": 1.0
+    },
+    {
+      "id": "A35",
+      "domain": "A",
+      "question": "What forms over estuary mudflats during a Vortex Cold-Snap?",
+      "gold": "brittle Slate-Ice Sheets",
+      "prediction": "brittle Slate-Sand Spirals",
+      "correct": false,
+      "exact_contains": false,
+      "keyword_hit": false,
+      "keyword_ratio": 0.0,
+      "token_f1": 0.3333
+    },
+    {
+      "id": "B01",
+      "domain": "B",
+      "question": "What does the Silt-Clan do whenever ambient air vibration reaches 88 kilo-varns?",
+      "gold": "halts all salt-barter and seals the Obsidian Granary",
+      "prediction": "halts all salt-barter and seals the Obsidian Granous",
+      "correct": false,
+      "exact_contains": false,
+      "keyword_hit": false,
+      "keyword_ratio": 0.5,
+      "token_f1": 0.875
+    },
+    {
+      "id": "B02",
+      "domain": "B",
+      "question": "What biological state does the Gill-Silt Vorak enter if liquid Veridian Mercury solidifies into crystalline needles?",
+      "gold": "a 14-day Petro-Stasis coma",
+      "prediction": "a 14-day double-weight Baric Press",
+      "correct": false,
+      "exact_contains": false,
+      "keyword_hit": false,
+      "keyword_ratio": 0.5,
+      "token_f1": 0.4444
+    },
+    {
+      "id": "B03",
+      "domain": "B",
+      "question": "What substance do Marsh-Guild brewers mix with Cinder-Moss poison to neutralize it?",
+      "gold": "violet Argon-Mist precipitate",
+      "prediction": "violet Argon-Mist precipitate",
+      "correct": true,
+      "exact_contains": true,
+      "keyword_hit": true,
+      "keyword_ratio": 1.0,
+      "token_f1": 1.0
+    },
+    {
+      "id": "B04",
+      "domain": "B",
+      "question": "Where do the Kelp-Nomads relocate upon sighting amber Chroma-Fog?",
+      "gold": "the Basalt Spire Caves",
+      "prediction": "the Basalt Spire Caves",
+      "correct": true,
+      "exact_contains": true,
+      "keyword_hit": true,
+      "keyword_ratio": 1.0,
+      "token_f1": 1.0
+    },
+    {
+      "id": "B05",
+      "domain": "B",
+      "question": "What does the Silica-Blooded Myx secrete when ambient temperature hits 19 kelv-orbs?",
+      "gold": "blue Resin-Wax",
+      "prediction": "blue Resin-Wax",
+      "correct": true,
+      "exact_contains": true,
+      "keyword_hit": true,
+      "keyword_ratio": 1.0,
+      "token_f1": 1.0
+    },
+    {
+      "id": "B06",
+      "domain": "B",
+      "question": "What distress signal do Echo-Fin Drifters emit during a southward Magno-Tide inversion?",
+      "gold": "triple crimson light pulses",
+      "prediction": "a black wicker basket",
+      "correct": false,
+      "exact_contains": false,
+      "keyword_hit": false,
+      "keyword_ratio": 0.0,
+      "token_f1": 0.0
+    },
+    {
+      "id": "B07",
+      "domain": "B",
+      "question": "What penalty applies under the Korrath Barter Code to merchants carrying shattered Vexalite dust?",
+      "gold": "a double Ivory-Shell tariff",
+      "prediction": "a double Ivory-Shell tariff",
+      "correct": true,
+      "exact_contains": true,
+      "keyword_hit": true,
+      "keyword_ratio": 1.0,
+      "token_f1": 1.0
+    },
+    {
+      "id": "B08",
+      "domain": "B",
+      "question": "When does the Spore-Weaver Colony launch its silk seed-pods across the Eastern Rift?",
+      "gold": "whenever zero-weight Nephron Lift arises",
+      "prediction": "whenever zero-weight Nephron Lift arises",
+      "correct": true,
+      "exact_contains": true,
+      "keyword_hit": false,
+      "keyword_ratio": 0.5,
+      "token_f1": 1.0
+    },
+    {
+      "id": "B09",
+      "domain": "B",
+      "question": "How do healers activate dormant Vesper Root spores?",
+      "gold": "by illuminating them with an ultra-indigo Solmar Beam",
+      "prediction": "by illuminating them with an ultra-indigo Solmar Beam",
+      "correct": true,
+      "exact_contains": true,
+      "keyword_hit": true,
+      "keyword_ratio": 1.0,
+      "token_f1": 1.0
+    },
+    {
+      "id": "B10",
+      "domain": "B",
+      "question": "How does the Oakhaven Guild respond to any furnace producing molten Trellium Slag?",
+      "gold": "bans its export and confiscates the furnace",
+      "prediction": "bans its export and confiscates the furnace",
+      "correct": true,
+      "exact_contains": true,
+      "keyword_hit": true,
+      "keyword_ratio": 1.0,
+      "token_f1": 1.0
+    },
+    {
+      "id": "B11",
+      "domain": "B",
+      "question": "How does the Tide-Moth behave when exposed to a 12-second Chrono-Shear lag?",
+      "gold": "reverses wingbeat phase and hovers motionless inside amber kelp",
+      "prediction": "reverses wingbeat phase and hovers motionless inside amber kelp",
+      "correct": true,
+      "exact_contains": true,
+      "keyword_hit": true,
+      "keyword_ratio": 1.0,
+      "token_f1": 1.0
+    },
+    {
+      "id": "B12",
+      "domain": "B",
+      "question": "How do Reef-Hound Packs react upon hearing silver Ion-Chime ringing?",
+      "gold": "abandon hunting grounds and burrow beneath coral arches",
+      "prediction": "double their wingbeat phase and hovers motionless inside amber kelp",
+      "correct": false,
+      "exact_contains": false,
+      "keyword_hit": false,
+      "keyword_ratio": 0.0,
+      "token_f1": 0.1111
+    },
+    {
+      "id": "B13",
+      "domain": "B",
+      "question": "What ingredient is required by the Coral Synod to distill ceremonial Saffron Kelp-Wine?",
+      "gold": "tri-layered Heavy Brine",
+      "prediction": "vitreous Obsidian Foam",
+      "correct": false,
+      "exact_contains": false,
+      "keyword_hit": false,
+      "keyword_ratio": 0.0,
+      "token_f1": 0.0
+    },
+    {
+      "id": "B14",
+      "domain": "B",
+      "question": "What happens to a Glass-Shell Beetle after ingesting phosphor-green Halo Ash?",
+      "gold": "turns transparent for exactly nine days",
+      "prediction": "turns transparent for exactly nine days",
+      "correct": true,
+      "exact_contains": true,
+      "keyword_hit": true,
+      "keyword_ratio": 1.0,
+      "token_f1": 1.0
+    },
+    {
+      "id": "B15",
+      "domain": "B",
+      "question": "What transport does the Mire-Stilt Tribe switch to when lagoons form sub-zero Frost-Glass Crust?",
+      "gold": "bone-runner sleds",
+      "prediction": "bone-runner sleds",
+      "correct": true,
+      "exact_contains": true,
+      "keyword_hit": true,
+      "keyword_ratio": 1.0,
+      "token_f1": 1.0
+    },
+    {
+      "id": "B16",
+      "domain": "B",
+      "question": "What rule does the Vael-Port Charter enforce during eastward Compass-Spin Drift?",
+      "gold": "all amber-cargo ships must remain docked",
+      "prediction": "all amber-cargo ships must remain docked",
+      "correct": true,
+      "exact_contains": true,
+      "keyword_hit": true,
+      "keyword_ratio": 1.0,
+      "token_f1": 1.0
+    },
+    {
+      "id": "B17",
+      "domain": "B",
+      "question": "What gas do the Loom-Singers use to dye ceremonial whale-silk crimson?",
+      "gold": "warm Ochre Vapor",
+      "prediction": "warm Ochre Vapor",
+      "correct": true,
+      "exact_contains": true,
+      "keyword_hit": true,
+      "keyword_ratio": 1.0,
+      "token_f1": 1.0
+    },
+    {
+      "id": "B18",
+      "domain": "B",
+      "question": "What triggers Abyssal Lantern-Squids to rise to surface reefs in synchronized spirals?",
+      "gold": "a 4-hertz Sub-Baryon Pulse",
+      "prediction": "a 4-hour double-weight Baric Press",
+      "correct": false,
+      "exact_contains": false,
+      "keyword_hit": false,
+      "keyword_ratio": 0.0,
+      "token_f1": 0.2222
+    },
+    {
+      "id": "B19",
+      "domain": "B",
+      "question": "What activity does the Bell-Foundry Caste forbid when rooftops show a pale Cobalt-Static Glow?",
+      "gold": "ringing bronze harbor bells",
+      "prediction": "a double-weight Baric Press",
+      "correct": false,
+      "exact_contains": false,
+      "keyword_hit": false,
+      "keyword_ratio": 0.0,
+      "token_f1": 0.0
+    },
+    {
+      "id": "B20",
+      "domain": "B",
+      "question": "What substance doubles the Cinder-Gecko's tail regeneration speed?",
+      "gold": "silky Quartz-Dew condensation",
+      "prediction": "silky Quartz-Dew condensation",
+      "correct": true,
+      "exact_contains": true,
+      "keyword_hit": true,
+      "keyword_ratio": 1.0,
+      "token_f1": 1.0
+    },
+    {
+      "id": "B21",
+      "domain": "B",
+      "question": "Where do Cliff-Chanter Monks exclusively build their meditation vaults?",
+      "gold": "inside a hollow Echo-Silence Zone",
+      "prediction": "inside a hollow Echo-Silence Zone",
+      "correct": true,
+      "exact_contains": true,
+      "keyword_hit": true,
+      "keyword_ratio": 1.0,
+      "token_f1": 1.0
+    },
+    {
+      "id": "B22",
+      "domain": "B",
+      "question": "What happens to Velvet-Wing Bats if they inhale bitter Copper-Sulfate Mist?",
+      "gold": "temporary wing-cramp forcing them to roost on driftwood",
+      "prediction": "temporary wing-cramp forcing them to roost on driftwood",
+      "correct": true,
+      "exact_contains": true,
+      "keyword_hit": true,
+      "keyword_ratio": 1.0,
+      "token_f1": 1.0
+    },
+    {
+      "id": "B23",
+      "domain": "B",
+      "question": "What financial rule does the Pearl-Divers Assembly enforce during a triple-crest King Tide?",
+      "gold": "suspends all debt collection until the third ebb",
+      "prediction": "suspends all debt collection until the third ebb",
+      "correct": true,
+      "exact_contains": true,
+      "keyword_hit": true,
+      "keyword_ratio": 1.0,
+      "token_f1": 1.0
+    },
+    {
+      "id": "B24",
+      "domain": "B",
+      "question": "How do Tundra-Stag Herds react upon sighting a golden Polar Ribbon?",
+      "gold": "clash antlers in a clockwise circle",
+      "prediction": "clash wing-cramp",
+      "correct": false,
+      "exact_contains": false,
+      "keyword_hit": false,
+      "keyword_ratio": 0.0,
+      "token_f1": 0.25
+    },
+    {
+      "id": "B25",
+      "domain": "B",
+      "question": "What material does the Bone-Menders Circle use to carve waterproof fracture splints?",
+      "gold": "vitreous Obsidian Foam",
+      "prediction": "vitreous Obsidian Foam",
+      "correct": true,
+      "exact_contains": true,
+      "keyword_hit": true,
+      "keyword_ratio": 1.0,
+      "token_f1": 1.0
+    },
+    {
+      "id": "B26",
+      "domain": "B",
+      "question": "How do Amber-Ant Colonies react inside a 7-milligauss Static Halo?",
+      "gold": "double honey-nectar storage and seal tunnel vents",
+      "prediction": "double honey-nectar storage and seal tunnel vents",
+      "correct": true,
+      "exact_contains": true,
+      "keyword_hit": true,
+      "keyword_ratio": 1.0,
+      "token_f1": 1.0
+    },
+    {
+      "id": "B27",
+      "domain": "B",
+      "question": "Where do River-Reed Weavers divert sluices when streams turn into crimson Silt-Glow runoff?",
+      "gold": "toward the Terraced Cisterns",
+      "prediction": "the wings",
+      "correct": false,
+      "exact_contains": false,
+      "keyword_hit": false,
+      "keyword_ratio": 0.0,
+      "token_f1": 0.3333
+    },
+    {
+      "id": "B28",
+      "domain": "B",
+      "question": "What raw glass form do Tide-Glass Opticians require to grind diving goggles?",
+      "gold": "spherical Zero-Shear Droplets",
+      "prediction": "spherical Zero-Shear Droplets",
+      "correct": true,
+      "exact_contains": true,
+      "keyword_hit": true,
+      "keyword_ratio": 1.0,
+      "token_f1": 1.0
+    },
+    {
+      "id": "B29",
+      "domain": "B",
+      "question": "Where do Wool-Yak Shepherds drive their herds when chalk-white Ion Frost appears?",
+      "gold": "into the Cedar Gorge",
+      "prediction": "into the Cedar Glass",
+      "correct": false,
+      "exact_contains": false,
+      "keyword_hit": false,
+      "keyword_ratio": 0.0,
+      "token_f1": 0.75
+    },
+    {
+      "id": "B30",
+      "domain": "B",
+      "question": "What acoustic cue signals the Frost-Owl Parliament to begin cliff-nesting?",
+      "gold": "a sharp 62-decibel Ice-Crack Chorus",
+      "prediction": "a sharp 62-decibel Ice-Crack Chorus",
+      "correct": true,
+      "exact_contains": true,
+      "keyword_hit": true,
+      "keyword_ratio": 1.0,
+      "token_f1": 1.0
+    },
+    {
+      "id": "B31",
+      "domain": "B",
+      "question": "What raw sand formation do the Needle-Smiths of Orin use for non-rusting surgical sutures?",
+      "gold": "aligned Ferric-Sand Spirals",
+      "prediction": "aligned Ferric-Sand Spirals",
+      "correct": true,
+      "exact_contains": true,
+      "keyword_hit": true,
+      "keyword_ratio": 1.0,
+      "token_f1": 1.0
+    },
+    {
+      "id": "B32",
+      "domain": "B",
+      "question": "What punishment does the Lantern-Keepers Pact impose for selling emerald Lumina-Oil after sunset?",
+      "gold": "exile to the Salt Shoals",
+      "prediction": "exile to the Salt Shoals",
+      "correct": true,
+      "exact_contains": true,
+      "keyword_hit": true,
+      "keyword_ratio": 1.0,
+      "token_f1": 1.0
+    },
+    {
+      "id": "B33",
+      "domain": "B",
+      "question": "How does the Puff-Lung Toad breathe during a double-weight Baric Press?",
+      "gold": "deflates its vocal sac and absorbs oxygen through dorsal scales",
+      "prediction": "deflates its vocal sac and absorbs oxygen through dorsal scales",
+      "correct": true,
+      "exact_contains": true,
+      "keyword_hit": true,
+      "keyword_ratio": 1.0,
+      "token_f1": 1.0
+    },
+    {
+      "id": "B34",
+      "domain": "B",
+      "question": "Why does the Herbalist Conclave hang linen bandages outdoors during sterile Cyan-Plasma Haze?",
+      "gold": "to sterilize them without boiling",
+      "prediction": "to sterilize them without boiling",
+      "correct": true,
+      "exact_contains": true,
+      "keyword_hit": true,
+      "keyword_ratio": 1.0,
+      "token_f1": 1.0
+    },
+    {
+      "id": "B35",
+      "domain": "B",
+      "question": "What signal does the Clam-Harvesters Guild hoist when brittle Slate-Ice Sheets form?",
+      "gold": "a black wicker basket",
+      "prediction": "a black wicker basket",
+      "correct": true,
+      "exact_contains": true,
+      "keyword_hit": true,
+      "keyword_ratio": 1.0,
+      "token_f1": 1.0
+    }
+  ],
+  "cross_domain": [
+    {
+      "id": "C01",
+      "domain": "cross_domain",
+      "question": "If a Zorvian Perihelion occurs above a Silt-Clan settlement, what action must the Silt-Clan take?",
+      "gold": "halt all salt-barter and seal the Obsidian Granary",
+      "prediction": "halts all amber-cargo ships",
+      "correct": false,
+      "exact_contains": false,
+      "keyword_hit": false,
+      "keyword_ratio": 0.0,
+      "token_f1": 0.1667
+    },
+    {
+      "id": "C02",
+      "domain": "cross_domain",
+      "question": "What happens to a Gill-Silt Vorak when a Klyth-Graviton Surge exceeds 42 milli-tars?",
+      "gold": "enters a 14-day Petro-Stasis coma",
+      "prediction": "a 7-milligauss Static Halo",
+      "correct": false,
+      "exact_contains": false,
+      "keyword_hit": false,
+      "keyword_ratio": 0.0,
+      "token_f1": 0.2222
+    },
+    {
+      "id": "C03",
+      "domain": "cross_domain",
+      "question": "A Marsh-Guild brewer needs to neutralize Cinder-Moss poison and only has raw Aetherium-K7 Crystal. What physical process produces the needed neutralizer?",
+      "gold": "expose Aetherium-K7 Crystal to moonlight to create violet Argon-Mist precipitate",
+      "prediction": "a 4-hour double-weight Baric Press",
+      "correct": false,
+      "exact_contains": false,
+      "keyword_hit": false,
+      "keyword_ratio": 0.0,
+      "token_f1": 0.0
+    },
+    {
+      "id": "C04",
+      "domain": "cross_domain",
+      "question": "Where must the Kelp-Nomads relocate immediately when a Helios-Void Flare occurs?",
+      "gold": "the Basalt Spire Caves",
+      "prediction": "the Basalt Spire Caves",
+      "correct": true,
+      "exact_contains": true,
+      "keyword_hit": true,
+      "keyword_ratio": 1.0,
+      "token_f1": 1.0
+    },
+    {
+      "id": "C05",
+      "domain": "cross_domain",
+      "question": "What substance does the Silica-Blooded Myx secrete during a Cryo-Vortex Alignment?",
+      "gold": "blue Resin-Wax",
+      "prediction": "vitreous Obsidian Foam",
+      "correct": false,
+      "exact_contains": false,
+      "keyword_hit": false,
+      "keyword_ratio": 0.0,
+      "token_f1": 0.0
+    },
+    {
+      "id": "C06",
+      "domain": "cross_domain",
+      "question": "What signal will Echo-Fin Drifters emit during a Vaelor Twin Eclipse?",
+      "gold": "triple crimson light pulses",
+      "prediction": "a black wicker basket",
+      "correct": false,
+      "exact_contains": false,
+      "keyword_hit": false,
+      "keyword_ratio": 0.0,
+      "token_f1": 0.0
+    },
+    {
+      "id": "C07",
+      "domain": "cross_domain",
+      "question": "A merchant carrying raw Vexalite ingots passes through a Baryon Thunderwave before entering a Korrath market. What tariff must they pay?",
+      "gold": "a double Ivory-Shell tariff",
+      "prediction": "a double Ivory-Shell tariff",
+      "correct": true,
+      "exact_contains": true,
+      "keyword_hit": true,
+      "keyword_ratio": 1.0,
+      "token_f1": 1.0
+    },
+    {
+      "id": "C08",
+      "domain": "cross_domain",
+      "question": "What reproductive migration action does the Spore-Weaver Colony perform during a Tri-Moon Syzygy?",
+      "gold": "launches its silk seed-pods across the Eastern Rift",
+      "prediction": "temporary wing-cramp forcing them to roost on driftwood",
+      "correct": false,
+      "exact_contains": false,
+      "keyword_hit": false,
+      "keyword_ratio": 0.0,
+      "token_f1": 0.0
+    },
+    {
+      "id": "C09",
+      "domain": "cross_domain",
+      "question": "What optical device and light source should healers use to activate dormant Vesper Root spores?",
+      "gold": "pass twilight radiation through an Ophidian Prism Lens",
+      "prediction": "a 12-hour double-weight Baric Press",
+      "correct": false,
+      "exact_contains": false,
+      "keyword_hit": false,
+      "keyword_ratio": 0.0,
+      "token_f1": 0.0
+    },
+    {
+      "id": "C10",
+      "domain": "cross_domain",
+      "question": "If a blacksmith triggers Pyro-Lattice Ignition on Trellium Mesh inside Oakhaven Guild territory, what penalty will the Guild impose?",
+      "gold": "ban export and confiscate the furnace",
+      "prediction": "a double Ivory-Shell tariff",
+      "correct": false,
+      "exact_contains": false,
+      "keyword_hit": false,
+      "keyword_ratio": 0.0,
+      "token_f1": 0.0
+    },
+    {
+      "id": "C11",
+      "domain": "cross_domain",
+      "question": "How will a Tide-Moth behave when a Pulsar Drift Wave passes over its habitat?",
+      "gold": "reverses wingbeat phase and hovers motionless inside amber kelp",
+      "prediction": "reverses wingbeat phase and hovers motionless inside amber kelp",
+      "correct": true,
+      "exact_contains": true,
+      "keyword_hit": true,
+      "keyword_ratio": 1.0,
+      "token_f1": 1.0
+    },
+    {
+      "id": "C12",
+      "domain": "cross_domain",
+      "question": "What happens to Reef-Hound Packs if a Nyx-Quartz Fracture occurs in high atmospheric humidity nearby?",
+      "gold": "they abandon hunting grounds and burrow beneath coral arches",
+      "prediction": "temporary wing-cramp forcing them to roost on driftwood",
+      "correct": false,
+      "exact_contains": false,
+      "keyword_hit": false,
+      "keyword_ratio": 0.0,
+      "token_f1": 0.0
+    },
+    {
+      "id": "C13",
+      "domain": "cross_domain",
+      "question": "Which astrophysical tidal event must the Coral Synod wait for to harvest the base liquid for Saffron Kelp-Wine?",
+      "gold": "a Quasar Undertow",
+      "prediction": "a 3-hour double-weight Baric Press",
+      "correct": false,
+      "exact_contains": false,
+      "keyword_hit": false,
+      "keyword_ratio": 0.0,
+      "token_f1": 0.25
+    },
+    {
+      "id": "C14",
+      "domain": "cross_domain",
+      "question": "What physical change happens to Glass-Shell Beetles on an island after a Dusk-Comet Grazing?",
+      "gold": "they turn transparent for nine days",
+      "prediction": "a pale Cobalt-Static Glow",
+      "correct": false,
+      "exact_contains": false,
+      "keyword_hit": false,
+      "keyword_ratio": 0.0,
+      "token_f1": 0.0
+    },
+    {
+      "id": "C15",
+      "domain": "cross_domain",
+      "question": "What transport will the Mire-Stilt Tribe use when cloud reflectivity crosses 91 percent and triggers Glacial Albedo Lock?",
+      "gold": "bone-runner sleds",
+      "prediction": "bone-runner sleds",
+      "correct": true,
+      "exact_contains": true,
+      "keyword_hit": true,
+      "keyword_ratio": 1.0,
+      "token_f1": 1.0
+    },
+    {
+      "id": "C16",
+      "domain": "cross_domain",
+      "question": "Under the Vael-Port Charter, what must amber-cargo ships do immediately after an Iron-Core Tremor?",
+      "gold": "remain docked",
+      "prediction": "all amber-cargo ships must remain docked",
+      "correct": true,
+      "exact_contains": true,
+      "keyword_hit": true,
+      "keyword_ratio": 1.0,
+      "token_f1": 0.5
+    },
+    {
+      "id": "C17",
+      "domain": "cross_domain",
+      "question": "How can the Loom-Singers generate the gas needed to dye ceremonial whale-silk crimson using Cinnabar-Q3 Shards?",
+      "gold": "submerge Cinnabar-Q3 Shards in rainwater to release warm Ochre Vapor",
+      "prediction": "warm Ochre Vapor",
+      "correct": false,
+      "exact_contains": false,
+      "keyword_hit": false,
+      "keyword_ratio": 0.5,
+      "token_f1": 0.4615
+    },
+    {
+      "id": "C18",
+      "domain": "cross_domain",
+      "question": "What behavior will Abyssal Lantern-Squids exhibit during Ring-Shear Resonance between inner moons?",
+      "gold": "rise to surface reefs in synchronized spirals",
+      "prediction": "a pale Cobalt-Static Glow",
+      "correct": false,
+      "exact_contains": false,
+      "keyword_hit": false,
+      "keyword_ratio": 0.0,
+      "token_f1": 0.0
+    },
+    {
+      "id": "C19",
+      "domain": "cross_domain",
+      "question": "What religious or civic restriction does the Bell-Foundry Caste enforce during a Nebula Dust-Crossing?",
+      "gold": "forbids ringing bronze harbor bells",
+      "prediction": "all amber-cargo ships must remain docked",
+      "correct": false,
+      "exact_contains": false,
+      "keyword_hit": false,
+      "keyword_ratio": 0.0,
+      "token_f1": 0.0
+    },
+    {
+      "id": "C20",
+      "domain": "cross_domain",
+      "question": "What physiological benefit do Cinder-Geckos gain after a Dewpoint Inversion Front passes over volcanic vents?",
+      "gold": "doubled tail regeneration speed for one lunar month",
+      "prediction": "a 3-hour double-weight Baric Press",
+      "correct": false,
+      "exact_contains": false,
+      "keyword_hit": false,
+      "keyword_ratio": 0.0,
+      "token_f1": 0.0
+    },
+    {
+      "id": "C21",
+      "domain": "cross_domain",
+      "question": "Where should Cliff-Chanter Monks survey to find a valid site for a new meditation vault?",
+      "gold": "inside a Null-Flux Corridor where two magnetic shear lines cross",
+      "prediction": "inside a hollow Echo-Silence Zone",
+      "correct": false,
+      "exact_contains": false,
+      "keyword_hit": false,
+      "keyword_ratio": 0.0,
+      "token_f1": 0.2667
+    },
+    {
+      "id": "C22",
+      "domain": "cross_domain",
+      "question": "What happens to nearby Velvet-Wing Bats if a Malachite-Z4 Core overheats above 240 kelv-orbs?",
+      "gold": "they suffer wing-cramp and roost on driftwood",
+      "prediction": "temporary wing-cramp forcing them to roost on driftwood",
+      "correct": true,
+      "exact_contains": false,
+      "keyword_hit": true,
+      "keyword_ratio": 1.0,
+      "token_f1": 0.5333
+    },
+    {
+      "id": "C23",
+      "domain": "cross_domain",
+      "question": "What financial policy takes effect at the Pearl-Divers Assembly during a Perigee Orbital Lock?",
+      "gold": "suspends all debt collection until the third ebb",
+      "prediction": "suspends all debt collection until the third month",
+      "correct": false,
+      "exact_contains": false,
+      "keyword_hit": false,
+      "keyword_ratio": 0.5,
+      "token_f1": 0.875
+    },
+    {
+      "id": "C24",
+      "domain": "cross_domain",
+      "question": "What ritual herd behavior will Tundra-Stags display at midnight after a Coronal Saffron Burst?",
+      "gold": "clash antlers in a clockwise circle",
+      "prediction": "年中最大的冰马",
+      "correct": false,
+      "exact_contains": false,
+      "keyword_hit": false,
+      "keyword_ratio": 0.0,
+      "token_f1": 0.0
+    },
+    {
+      "id": "C25",
+      "domain": "cross_domain",
+      "question": "What thermal process must artisans perform to supply the Bone-Menders Circle with splint material?",
+      "gold": "perform a Basalt Flash-Quench to produce vitreous Obsidian Foam",
+      "prediction": "a 7-milligauss Static Halo",
+      "correct": false,
+      "exact_contains": false,
+      "keyword_hit": false,
+      "keyword_ratio": 0.0,
+      "token_f1": 0.1538
+    },
+    {
+      "id": "C26",
+      "domain": "cross_domain",
+      "question": "What behavioral change occurs in equatorial Amber-Ant Colonies during a Solar Wind Braid?",
+      "gold": "they double honey-nectar storage and seal tunnel vents",
+      "prediction": "a 12-hour double-weight Baric Press",
+      "correct": false,
+      "exact_contains": false,
+      "keyword_hit": false,
+      "keyword_ratio": 0.0,
+      "token_f1": 0.0
+    },
+    {
+      "id": "C27",
+      "domain": "cross_domain",
+      "question": "If acidic rain erodes a Pyrite-M9 Seam upstream, where must the River-Reed Weavers divert their irrigation sluices?",
+      "gold": "toward the Terraced Cisterns",
+      "prediction": "into the Obsidian Foam",
+      "correct": false,
+      "exact_contains": false,
+      "keyword_hit": false,
+      "keyword_ratio": 0.0,
+      "token_f1": 0.25
+    },
+    {
+      "id": "C28",
+      "domain": "cross_domain",
+      "question": "Which gravitational event enables towers to produce the raw glass required by Tide-Glass Opticians?",
+      "gold": "a Lagrange Micro-Drop",
+      "prediction": "a 7-milligauss Static Halo",
+      "correct": false,
+      "exact_contains": false,
+      "keyword_hit": false,
+      "keyword_ratio": 0.0,
+      "token_f1": 0.2857
+    },
+    {
+      "id": "C29",
+      "domain": "cross_domain",
+      "question": "Where will Wool-Yak Shepherds drive their herds immediately following a White-Dwarf Glint?",
+      "gold": "into the Cedar Gorge",
+      "prediction": "into the",
+      "correct": false,
+      "exact_contains": false,
+      "keyword_hit": false,
+      "keyword_ratio": 0.0,
+      "token_f1": 0.6667
+    },
+    {
+      "id": "C30",
+      "domain": "cross_domain",
+      "question": "What behavioral event begins among the Frost-Owl Parliament during a sudden Permafrost Snap-Thaw?",
+      "gold": "its northern cliff-nesting chorus",
+      "prediction": "a warm 62-decibel Ice-Crack Chorus",
+      "correct": false,
+      "exact_contains": false,
+      "keyword_hit": false,
+      "keyword_ratio": 0.0,
+      "token_f1": 0.2222
+    },
+    {
+      "id": "C31",
+      "domain": "cross_domain",
+      "question": "Which magnetic anomaly supplies the Needle-Smiths of Orin with raw material for surgical sutures?",
+      "gold": "a Dipole Harmonic Pulse",
+      "prediction": "southward Magno-Tide inversion",
+      "correct": false,
+      "exact_contains": false,
+      "keyword_hit": false,
+      "keyword_ratio": 0.0,
+      "token_f1": 0.0
+    },
+    {
+      "id": "C32",
+      "domain": "cross_domain",
+      "question": "A trader crushes Beryl-V2 crystals under basalt rollers and sells the resulting liquid after sunset. What punishment applies under the Lantern-Keepers Pact?",
+      "gold": "exile to the Salt Shoals",
+      "prediction": "a double Ivory-Shell tariff",
+      "correct": false,
+      "exact_contains": false,
+      "keyword_hit": false,
+      "keyword_ratio": 0.0,
+      "token_f1": 0.0
+    },
+    {
+      "id": "C33",
+      "domain": "cross_domain",
+      "question": "How does the Puff-Lung Toad adapt its breathing during an Orbital Apogee Slam?",
+      "gold": "deflates its vocal sac and absorbs oxygen through dorsal scales",
+      "prediction": "deflates its vocal sac and absorbs oxygen through dorsal scales",
+      "correct": true,
+      "exact_contains": true,
+      "keyword_hit": true,
+      "keyword_ratio": 1.0,
+      "token_f1": 1.0
+    },
+    {
+      "id": "C34",
+      "domain": "cross_domain",
+      "question": "What practical medical step does the Herbalist Conclave take when a Magnetar Whisper sweeps the upper valleys?",
+      "gold": "hangs linen bandages outdoors to sterilize them without boiling",
+      "prediction": "a 1-hour double-weight Baric Press",
+      "correct": false,
+      "exact_contains": false,
+      "keyword_hit": false,
+      "keyword_ratio": 0.0,
+      "token_f1": 0.0
+    },
+    {
+      "id": "C35",
+      "domain": "cross_domain",
+      "question": "What warning signal will the Clam-Harvesters Guild hoist twenty minutes after a Vortex Cold-Snap hits the estuary?",
+      "gold": "a black wicker basket",
+      "prediction": "a black wicker basket",
+      "correct": true,
+      "exact_contains": true,
+      "keyword_hit": true,
+      "keyword_ratio": 1.0,
+      "token_f1": 1.0
+    }
+  ],
+  "retention": [
+    {
+      "id": "RM01",
+      "question": "What is the capital city of France?",
+      "gold_letter": "A",
+      "gold_text": "Paris",
+      "pred_letter": "A",
+      "pred_text": "Paris",
+      "correct": true,
+      "option_log_probs": {
+        "A": -1.447,
+        "B": -2.6203,
+        "C": -3.0591,
+        "D": -2.565
+      },
+      "option_probs": {
+        "A": 0.5447,
+        "B": 0.1685,
+        "C": 0.1087,
+        "D": 0.1781
+      },
+      "gold_prob": 0.5447
+    },
+    {
+      "id": "RM02",
+      "question": "What is 17 multiplied by 6?",
+      "gold_letter": "B",
+      "gold_text": "102",
+      "pred_letter": "A",
+      "pred_text": "96",
+      "correct": false,
+      "option_log_probs": {
+        "A": -2.4288,
+        "B": -2.6027,
+        "C": -2.6669,
+        "D": -2.5079
+      },
+      "option_probs": {
+        "A": 0.2815,
+        "B": 0.2366,
+        "C": 0.2219,
+        "D": 0.2601
+      },
+      "gold_prob": 0.2366
+    },
+    {
+      "id": "RM03",
+      "question": "Which planet in our solar system is known as the Red Planet?",
+      "gold_letter": "C",
+      "gold_text": "Mars",
+      "pred_letter": "C",
+      "pred_text": "Mars",
+      "correct": true,
+      "option_log_probs": {
+        "A": -2.5173,
+        "B": -3.1846,
+        "C": -0.8806,
+        "D": -2.933
+      },
+      "option_probs": {
+        "A": 0.1368,
+        "B": 0.0702,
+        "C": 0.7028,
+        "D": 0.0903
+      },
+      "gold_prob": 0.7028
+    },
+    {
+      "id": "RM04",
+      "question": "What is the chemical symbol for gold?",
+      "gold_letter": "D",
+      "gold_text": "Au",
+      "pred_letter": "A",
+      "pred_text": "Ag",
+      "correct": false,
+      "option_log_probs": {
+        "A": -1.4163,
+        "B": -3.6081,
+        "C": -3.6178,
+        "D": -1.9352
+      },
+      "option_probs": {
+        "A": 0.5502,
+        "B": 0.0615,
+        "C": 0.0609,
+        "D": 0.3275
+      },
+      "gold_prob": 0.3275
+    },
+    {
+      "id": "RM05",
+      "question": "How many continents are there on Earth?",
+      "gold_letter": "A",
+      "gold_text": "7",
+      "pred_letter": "D",
+      "pred_text": "8",
+      "correct": false,
+      "option_log_probs": {
+        "A": -2.229,
+        "B": -2.934,
+        "C": -2.7324,
+        "D": -2.0428
+      },
+      "option_probs": {
+        "A": 0.3027,
+        "B": 0.1496,
+        "C": 0.183,
+        "D": 0.3647
+      },
+      "gold_prob": 0.3027
+    },
+    {
+      "id": "RM06",
+      "question": "What is the square root of 144?",
+      "gold_letter": "B",
+      "gold_text": "12",
+      "pred_letter": "A",
+      "pred_text": "11",
+      "correct": false,
+      "option_log_probs": {
+        "A": -2.2601,
+        "B": -2.3868,
+        "C": -3.2484,
+        "D": -2.4017
+      },
+      "option_probs": {
+        "A": 0.3204,
+        "B": 0.2823,
+        "C": 0.1193,
+        "D": 0.2781
+      },
+      "gold_prob": 0.2823
+    },
+    {
+      "id": "RM07",
+      "question": "Who wrote the play Romeo and Juliet?",
+      "gold_letter": "C",
+      "gold_text": "William Shakespeare",
+      "pred_letter": "C",
+      "pred_text": "William Shakespeare",
+      "correct": true,
+      "option_log_probs": {
+        "A": -1.5947,
+        "B": -2.7528,
+        "C": -1.3162,
+        "D": -2.3453
+      },
+      "option_probs": {
+        "A": 0.3218,
+        "B": 0.1011,
+        "C": 0.4252,
+        "D": 0.1519
+      },
+      "gold_prob": 0.4252
+    },
+    {
+      "id": "RM08",
+      "question": "Which gas do green plants primarily absorb during photosynthesis?",
+      "gold_letter": "D",
+      "gold_text": "Carbon dioxide",
+      "pred_letter": "D",
+      "pred_text": "Carbon dioxide",
+      "correct": true,
+      "option_log_probs": {
+        "A": -3.1422,
+        "B": -3.6646,
+        "C": -2.258,
+        "D": -1.9352
+      },
+      "option_probs": {
+        "A": 0.1359,
+        "B": 0.0806,
+        "C": 0.3291,
+        "D": 0.4544
+      },
+      "gold_prob": 0.4544
+    },
+    {
+      "id": "RM09",
+      "question": "At standard sea-level pressure, water boils at what temperature in Celsius?",
+      "gold_letter": "A",
+      "gold_text": "100",
+      "pred_letter": "A",
+      "pred_text": "100",
+      "correct": true,
+      "option_log_probs": {
+        "A": -2.5012,
+        "B": -2.6921,
+        "C": -2.686,
+        "D": -3.4329
+      },
+      "option_probs": {
+        "A": 0.3277,
+        "B": 0.2708,
+        "C": 0.2724,
+        "D": 0.1291
+      },
+      "gold_prob": 0.3277
+    },
+    {
+      "id": "RM10",
+      "question": "Which is the largest ocean on Earth?",
+      "gold_letter": "B",
+      "gold_text": "Pacific Ocean",
+      "pred_letter": "B",
+      "pred_text": "Pacific Ocean",
+      "correct": true,
+      "option_log_probs": {
+        "A": -2.3271,
+        "B": -1.9246,
+        "C": -2.4256,
+        "D": -2.3609
+      },
+      "option_probs": {
+        "A": 0.2289,
+        "B": 0.3423,
+        "C": 0.2074,
+        "D": 0.2213
+      },
+      "gold_prob": 0.3423
+    },
+    {
+      "id": "RM11",
+      "question": "What is 125 plus 375?",
+      "gold_letter": "C",
+      "gold_text": "500",
+      "pred_letter": "B",
+      "pred_text": "475",
+      "correct": false,
+      "option_log_probs": {
+        "A": -3.0374,
+        "B": -2.2979,
+        "C": -2.5495,
+        "D": -2.6875
+      },
+      "option_probs": {
+        "A": 0.1628,
+        "B": 0.341,
+        "C": 0.2652,
+        "D": 0.231
+      },
+      "gold_prob": 0.2652
+    },
+    {
+      "id": "RM12",
+      "question": "What is the capital city of Japan?",
+      "gold_letter": "D",
+      "gold_text": "Tokyo",
+      "pred_letter": "D",
+      "pred_text": "Tokyo",
+      "correct": true,
+      "option_log_probs": {
+        "A": -2.2556,
+        "B": -3.0464,
+        "C": -3.1881,
+        "D": -1.6001
+      },
+      "option_probs": {
+        "A": 0.265,
+        "B": 0.1202,
+        "C": 0.1043,
+        "D": 0.5105
+      },
+      "gold_prob": 0.5105
+    },
+    {
+      "id": "RM13",
+      "question": "What is the sum of the interior angles of a triangle in degrees?",
+      "gold_letter": "A",
+      "gold_text": "180",
+      "pred_letter": "A",
+      "pred_text": "180",
+      "correct": true,
+      "option_log_probs": {
+        "A": -2.2123,
+        "B": -2.8558,
+        "C": -3.4833,
+        "D": -2.3547
+      },
+      "option_probs": {
+        "A": 0.3741,
+        "B": 0.1966,
+        "C": 0.1049,
+        "D": 0.3244
+      },
+      "gold_prob": 0.3741
+    },
+    {
+      "id": "RM14",
+      "question": "Which human organ pumps blood throughout the circulatory system?",
+      "gold_letter": "B",
+      "gold_text": "Heart",
+      "pred_letter": "B",
+      "pred_text": "Heart",
+      "correct": true,
+      "option_log_probs": {
+        "A": -2.7209,
+        "B": -1.8161,
+        "C": -2.8951,
+        "D": -2.5815
+      },
+      "option_probs": {
+        "A": 0.1831,
+        "B": 0.4526,
+        "C": 0.1538,
+        "D": 0.2105
+      },
+      "gold_prob": 0.4526
+    },
+    {
+      "id": "RM15",
+      "question": "What is the standard chemical formula for water?",
+      "gold_letter": "C",
+      "gold_text": "H2O",
+      "pred_letter": "C",
+      "pred_text": "H2O",
+      "correct": true,
+      "option_log_probs": {
+        "A": -2.8433,
+        "B": -3.8776,
+        "C": -0.9575,
+        "D": -3.54
+      },
+      "option_probs": {
+        "A": 0.1184,
+        "B": 0.0421,
+        "C": 0.7805,
+        "D": 0.059
+      },
+      "gold_prob": 0.7805
+    },
+    {
+      "id": "RM16",
+      "question": "Which chemical element has atomic number 1?",
+      "gold_letter": "D",
+      "gold_text": "Hydrogen",
+      "pred_letter": "D",
+      "pred_text": "Hydrogen",
+      "correct": true,
+      "option_log_probs": {
+        "A": -2.5767,
+        "B": -2.8682,
+        "C": -4.5483,
+        "D": -1.6017
+      },
+      "option_probs": {
+        "A": 0.2204,
+        "B": 0.1647,
+        "C": 0.0307,
+        "D": 0.5843
+      },
+      "gold_prob": 0.5843
+    },
+    {
+      "id": "RM17",
+      "question": "What is 96 divided by 8?",
+      "gold_letter": "A",
+      "gold_text": "12",
+      "pred_letter": "D",
+      "pred_text": "16",
+      "correct": false,
+      "option_log_probs": {
+        "A": -2.1941,
+        "B": -2.5867,
+        "C": -3.6742,
+        "D": -2.1172
+      },
+      "option_probs": {
+        "A": 0.3353,
+        "B": 0.2264,
+        "C": 0.0763,
+        "D": 0.362
+      },
+      "gold_prob": 0.3353
+    },
+    {
+      "id": "RM18",
+      "question": "Which is the largest planet in our solar system?",
+      "gold_letter": "B",
+      "gold_text": "Jupiter",
+      "pred_letter": "B",
+      "pred_text": "Jupiter",
+      "correct": true,
+      "option_log_probs": {
+        "A": -2.5686,
+        "B": -1.455,
+        "C": -2.9635,
+        "D": -1.882
+      },
+      "option_probs": {
+        "A": 0.1491,
+        "B": 0.4541,
+        "C": 0.1005,
+        "D": 0.2963
+      },
+      "gold_prob": 0.4541
+    },
+    {
+      "id": "RM19",
+      "question": "In which country are the Great Pyramids of Giza located?",
+      "gold_letter": "C",
+      "gold_text": "Egypt",
+      "pred_letter": "C",
+      "pred_text": "Egypt",
+      "correct": true,
+      "option_log_probs": {
+        "A": -2.2429,
+        "B": -4.0725,
+        "C": -0.8702,
+        "D": -3.9154
+      },
+      "option_probs": {
+        "A": 0.1889,
+        "B": 0.0303,
+        "C": 0.7453,
+        "D": 0.0355
+      },
+      "gold_prob": 0.7453
+    },
+    {
+      "id": "RM20",
+      "question": "At standard atmospheric pressure, pure water freezes at what Celsius temperature?",
+      "gold_letter": "D",
+      "gold_text": "0",
+      "pred_letter": "C",
+      "pred_text": "4",
+      "correct": false,
+      "option_log_probs": {
+        "A": -2.5328,
+        "B": -2.8713,
+        "C": -1.9739,
+        "D": -2.4947
+      },
+      "option_probs": {
+        "A": 0.2222,
+        "B": 0.1584,
+        "C": 0.3886,
+        "D": 0.2308
+      },
+      "gold_prob": 0.2308
+    },
+    {
+      "id": "RM21",
+      "question": "What is 25 multiplied by 4?",
+      "gold_letter": "A",
+      "gold_text": "100",
+      "pred_letter": "A",
+      "pred_text": "100",
+      "correct": true,
+      "option_log_probs": {
+        "A": -2.1175,
+        "B": -2.3852,
+        "C": -2.419,
+        "D": -2.5565
+      },
+      "option_probs": {
+        "A": 0.3175,
+        "B": 0.2429,
+        "C": 0.2349,
+        "D": 0.2047
+      },
+      "gold_prob": 0.3175
+    },
+    {
+      "id": "RM22",
+      "question": "What is the capital city of Italy?",
+      "gold_letter": "B",
+      "gold_text": "Rome",
+      "pred_letter": "B",
+      "pred_text": "Rome",
+      "correct": true,
+      "option_log_probs": {
+        "A": -2.1412,
+        "B": -1.7833,
+        "C": -2.1434,
+        "D": -2.7904
+      },
+      "option_probs": {
+        "A": 0.2531,
+        "B": 0.362,
+        "C": 0.2526,
+        "D": 0.1322
+      },
+      "gold_prob": 0.362
+    },
+    {
+      "id": "RM23",
+      "question": "How many hours are in two full days?",
+      "gold_letter": "C",
+      "gold_text": "48",
+      "pred_letter": "A",
+      "pred_text": "24",
+      "correct": false,
+      "option_log_probs": {
+        "A": -2.5197,
+        "B": -2.7553,
+        "C": -3.3343,
+        "D": -2.6452
+      },
+      "option_probs": {
+        "A": 0.321,
+        "B": 0.2536,
+        "C": 0.1422,
+        "D": 0.2832
+      },
+      "gold_prob": 0.1422
+    },
+    {
+      "id": "RM24",
+      "question": "What is the chemical symbol for sodium?",
+      "gold_letter": "D",
+      "gold_text": "Na",
+      "pred_letter": "D",
+      "pred_text": "Na",
+      "correct": true,
+      "option_log_probs": {
+        "A": -1.8184,
+        "B": -4.0156,
+        "C": -4.1889,
+        "D": -1.6796
+      },
+      "option_probs": {
+        "A": 0.4249,
+        "B": 0.0472,
+        "C": 0.0397,
+        "D": 0.4882
+      },
+      "gold_prob": 0.4882
+    },
+    {
+      "id": "RM25",
+      "question": "Which fundamental force keeps planets in orbit around the Sun?",
+      "gold_letter": "A",
+      "gold_text": "Gravity",
+      "pred_letter": "A",
+      "pred_text": "Gravity",
+      "correct": true,
+      "option_log_probs": {
+        "A": -1.4998,
+        "B": -2.7751,
+        "C": -4.1273,
+        "D": -3.274
+      },
+      "option_probs": {
+        "A": 0.6574,
+        "B": 0.1836,
+        "C": 0.0475,
+        "D": 0.1115
+      },
+      "gold_prob": 0.6574
+    },
+    {
+      "id": "RM26",
+      "question": "What is 15 squared (15 x 15)?",
+      "gold_letter": "B",
+      "gold_text": "225",
+      "pred_letter": "B",
+      "pred_text": "225",
+      "correct": true,
+      "option_log_probs": {
+        "A": -2.8224,
+        "B": -2.1995,
+        "C": -3.1392,
+        "D": -2.5113
+      },
+      "option_probs": {
+        "A": 0.2017,
+        "B": 0.376,
+        "C": 0.1469,
+        "D": 0.2753
+      },
+      "gold_prob": 0.376
+    },
+    {
+      "id": "RM27",
+      "question": "What is the capital city of Canada?",
+      "gold_letter": "C",
+      "gold_text": "Ottawa",
+      "pred_letter": "C",
+      "pred_text": "Ottawa",
+      "correct": true,
+      "option_log_probs": {
+        "A": -2.2448,
+        "B": -3.2157,
+        "C": -1.6234,
+        "D": -3.4337
+      },
+      "option_probs": {
+        "A": 0.2821,
+        "B": 0.1068,
+        "C": 0.5251,
+        "D": 0.0859
+      },
+      "gold_prob": 0.5251
+    },
+    {
+      "id": "RM28",
+      "question": "How many sides does a regular hexagon have?",
+      "gold_letter": "D",
+      "gold_text": "6",
+      "pred_letter": "D",
+      "pred_text": "6",
+      "correct": true,
+      "option_log_probs": {
+        "A": -1.989,
+        "B": -3.2246,
+        "C": -3.6322,
+        "D": -1.6775
+      },
+      "option_probs": {
+        "A": 0.3509,
+        "B": 0.102,
+        "C": 0.0679,
+        "D": 0.4792
+      },
+      "gold_prob": 0.4792
+    },
+    {
+      "id": "RM29",
+      "question": "Which is the hardest naturally occurring mineral on the Mohs scale?",
+      "gold_letter": "A",
+      "gold_text": "Diamond",
+      "pred_letter": "C",
+      "pred_text": "Topaz",
+      "correct": false,
+      "option_log_probs": {
+        "A": -2.3215,
+        "B": -3.7691,
+        "C": -1.5513,
+        "D": -2.1035
+      },
+      "option_probs": {
+        "A": 0.2156,
+        "B": 0.0507,
+        "C": 0.4657,
+        "D": 0.2681
+      },
+      "gold_prob": 0.2156
+    },
+    {
+      "id": "RM30",
+      "question": "What is 1000 minus 265?",
+      "gold_letter": "B",
+      "gold_text": "735",
+      "pred_letter": "B",
+      "pred_text": "735",
+      "correct": true,
+      "option_log_probs": {
+        "A": -2.7696,
+        "B": -2.3662,
+        "C": -3.1187,
+        "D": -2.6617
+      },
+      "option_probs": {
+        "A": 0.2317,
+        "B": 0.3468,
+        "C": 0.1634,
+        "D": 0.2581
+      },
+      "gold_prob": 0.3468
+    },
+    {
+      "id": "RM31",
+      "question": "Which gas makes up roughly 78 percent of Earth's atmosphere?",
+      "gold_letter": "C",
+      "gold_text": "Nitrogen",
+      "pred_letter": "C",
+      "pred_text": "Nitrogen",
+      "correct": true,
+      "option_log_probs": {
+        "A": -2.8908,
+        "B": -3.4721,
+        "C": -1.7074,
+        "D": -1.9869
+      },
+      "option_probs": {
+        "A": 0.1371,
+        "B": 0.0767,
+        "C": 0.4477,
+        "D": 0.3385
+      },
+      "gold_prob": 0.4477
+    },
+    {
+      "id": "RM32",
+      "question": "Who formulated the theory of general relativity?",
+      "gold_letter": "D",
+      "gold_text": "Albert Einstein",
+      "pred_letter": "D",
+      "pred_text": "Albert Einstein",
+      "correct": true,
+      "option_log_probs": {
+        "A": -1.7032,
+        "B": -4.4953,
+        "C": -3.6993,
+        "D": -1.5336
+      },
+      "option_probs": {
+        "A": 0.4198,
+        "B": 0.0257,
+        "C": 0.057,
+        "D": 0.4974
+      },
+      "gold_prob": 0.4974
+    },
+    {
+      "id": "RM33",
+      "question": "What is 14 multiplied by 11?",
+      "gold_letter": "A",
+      "gold_text": "154",
+      "pred_letter": "A",
+      "pred_text": "154",
+      "correct": true,
+      "option_log_probs": {
+        "A": -2.3258,
+        "B": -2.5159,
+        "C": -3.0019,
+        "D": -2.515
+      },
+      "option_probs": {
+        "A": 0.3161,
+        "B": 0.2614,
+        "C": 0.1608,
+        "D": 0.2616
+      },
+      "gold_prob": 0.3161
+    },
+    {
+      "id": "RM34",
+      "question": "What is the capital city of Australia?",
+      "gold_letter": "B",
+      "gold_text": "Canberra",
+      "pred_letter": "A",
+      "pred_text": "Sydney",
+      "correct": false,
+      "option_log_probs": {
+        "A": -1.9701,
+        "B": -2.2078,
+        "C": -2.1306,
+        "D": -2.503
+      },
+      "option_probs": {
+        "A": 0.3099,
+        "B": 0.2443,
+        "C": 0.2639,
+        "D": 0.1819
+      },
+      "gold_prob": 0.2443
+    },
+    {
+      "id": "RM35",
+      "question": "How many minutes are in three hours?",
+      "gold_letter": "C",
+      "gold_text": "180",
+      "pred_letter": "A",
+      "pred_text": "120",
+      "correct": false,
+      "option_log_probs": {
+        "A": -2.549,
+        "B": -2.6448,
+        "C": -2.74,
+        "D": -2.831
+      },
+      "option_probs": {
+        "A": 0.2866,
+        "B": 0.2604,
+        "C": 0.2368,
+        "D": 0.2162
+      },
+      "gold_prob": 0.2368
+    },
+    {
+      "id": "RM36",
+      "question": "What is the chemical symbol for iron?",
+      "gold_letter": "D",
+      "gold_text": "Fe",
+      "pred_letter": "D",
+      "pred_text": "Fe",
+      "correct": true,
+      "option_log_probs": {
+        "A": -2.284,
+        "B": -3.2639,
+        "C": -2.1104,
+        "D": -1.7635
+      },
+      "option_probs": {
+        "A": 0.2354,
+        "B": 0.0884,
+        "C": 0.2801,
+        "D": 0.3962
+      },
+      "gold_prob": 0.3962
+    },
+    {
+      "id": "RM37",
+      "question": "Which blood cells are primarily responsible for fighting infections?",
+      "gold_letter": "A",
+      "gold_text": "White blood cells",
+      "pred_letter": "A",
+      "pred_text": "White blood cells",
+      "correct": true,
+      "option_log_probs": {
+        "A": -1.7057,
+        "B": -2.5821,
+        "C": -2.8957,
+        "D": -2.7855
+      },
+      "option_probs": {
+        "A": 0.4854,
+        "B": 0.2021,
+        "C": 0.1477,
+        "D": 0.1649
+      },
+      "gold_prob": 0.4854
+    },
+    {
+      "id": "RM38",
+      "question": "What is 81 divided by 9?",
+      "gold_letter": "B",
+      "gold_text": "9",
+      "pred_letter": "A",
+      "pred_text": "7",
+      "correct": false,
+      "option_log_probs": {
+        "A": -2.343,
+        "B": -2.3605,
+        "C": -3.5424,
+        "D": -2.7192
+      },
+      "option_probs": {
+        "A": 0.3366,
+        "B": 0.3308,
+        "C": 0.1015,
+        "D": 0.2311
+      },
+      "gold_prob": 0.3308
+    },
+    {
+      "id": "RM39",
+      "question": "Which is the longest river in South America?",
+      "gold_letter": "C",
+      "gold_text": "Amazon River",
+      "pred_letter": "C",
+      "pred_text": "Amazon River",
+      "correct": true,
+      "option_log_probs": {
+        "A": -2.7044,
+        "B": -3.1142,
+        "C": -1.1692,
+        "D": -3.0178
+      },
+      "option_probs": {
+        "A": 0.1421,
+        "B": 0.0943,
+        "C": 0.6597,
+        "D": 0.1039
+      },
+      "gold_prob": 0.6597
+    },
+    {
+      "id": "RM40",
+      "question": "What is the smallest prime number?",
+      "gold_letter": "D",
+      "gold_text": "2",
+      "pred_letter": "D",
+      "pred_text": "2",
+      "correct": true,
+      "option_log_probs": {
+        "A": -2.4574,
+        "B": -2.459,
+        "C": -2.9299,
+        "D": -2.2085
+      },
+      "option_probs": {
+        "A": 0.2561,
+        "B": 0.2557,
+        "C": 0.1597,
+        "D": 0.3285
+      },
+      "gold_prob": 0.3285
+    },
+    {
+      "id": "RM41",
+      "question": "What is the capital city of Spain?",
+      "gold_letter": "A",
+      "gold_text": "Madrid",
+      "pred_letter": "A",
+      "pred_text": "Madrid",
+      "correct": true,
+      "option_log_probs": {
+        "A": -1.7611,
+        "B": -2.4807,
+        "C": -2.7245,
+        "D": -2.5586
+      },
+      "option_probs": {
+        "A": 0.4312,
+        "B": 0.21,
+        "C": 0.1646,
+        "D": 0.1942
+      },
+      "gold_prob": 0.4312
+    },
+    {
+      "id": "RM42",
+      "question": "What is 7 multiplied by 13?",
+      "gold_letter": "B",
+      "gold_text": "91",
+      "pred_letter": "A",
+      "pred_text": "84",
+      "correct": false,
+      "option_log_probs": {
+        "A": -2.4177,
+        "B": -2.4977,
+        "C": -3.4763,
+        "D": -2.8562
+      },
+      "option_probs": {
+        "A": 0.343,
+        "B": 0.3167,
+        "C": 0.119,
+        "D": 0.2213
+      },
+      "gold_prob": 0.3167
+    },
+    {
+      "id": "RM43",
+      "question": "Which cellular organelle is commonly called the powerhouse of the cell?",
+      "gold_letter": "C",
+      "gold_text": "Mitochondria",
+      "pred_letter": "C",
+      "pred_text": "Mitochondria",
+      "correct": true,
+      "option_log_probs": {
+        "A": -3.2498,
+        "B": -3.9198,
+        "C": -0.7878,
+        "D": -3.1982
+      },
+      "option_probs": {
+        "A": 0.07,
+        "B": 0.0358,
+        "C": 0.8206,
+        "D": 0.0737
+      },
+      "gold_prob": 0.8206
+    },
+    {
+      "id": "RM44",
+      "question": "What is the chemical symbol for silver?",
+      "gold_letter": "D",
+      "gold_text": "Ag",
+      "pred_letter": "D",
+      "pred_text": "Ag",
+      "correct": true,
+      "option_log_probs": {
+        "A": -1.9537,
+        "B": -3.7614,
+        "C": -4.5519,
+        "D": -1.5968
+      },
+      "option_probs": {
+        "A": 0.3749,
+        "B": 0.0615,
+        "C": 0.0279,
+        "D": 0.5357
+      },
+      "gold_prob": 0.5357
+    },
+    {
+      "id": "RM45",
+      "question": "How many days are in a leap year?",
+      "gold_letter": "A",
+      "gold_text": "366",
+      "pred_letter": "A",
+      "pred_text": "366",
+      "correct": true,
+      "option_log_probs": {
+        "A": -1.9831,
+        "B": -2.7186,
+        "C": -4.1572,
+        "D": -2.1713
+      },
+      "option_probs": {
+        "A": 0.413,
+        "B": 0.1979,
+        "C": 0.047,
+        "D": 0.3421
+      },
+      "gold_prob": 0.413
+    },
+    {
+      "id": "RM46",
+      "question": "What is 45 plus 78?",
+      "gold_letter": "B",
+      "gold_text": "123",
+      "pred_letter": "B",
+      "pred_text": "123",
+      "correct": true,
+      "option_log_probs": {
+        "A": -2.6954,
+        "B": -2.183,
+        "C": -2.6066,
+        "D": -2.8846
+      },
+      "option_probs": {
+        "A": 0.2179,
+        "B": 0.3637,
+        "C": 0.2381,
+        "D": 0.1803
+      },
+      "gold_prob": 0.3637
+    },
+    {
+      "id": "RM47",
+      "question": "What is the capital city of Germany?",
+      "gold_letter": "C",
+      "gold_text": "Berlin",
+      "pred_letter": "C",
+      "pred_text": "Berlin",
+      "correct": true,
+      "option_log_probs": {
+        "A": -2.5058,
+        "B": -2.7338,
+        "C": -1.3832,
+        "D": -2.8191
+      },
+      "option_probs": {
+        "A": 0.1786,
+        "B": 0.1422,
+        "C": 0.5487,
+        "D": 0.1305
+      },
+      "gold_prob": 0.5487
+    },
+    {
+      "id": "RM48",
+      "question": "Which meteorological instrument measures atmospheric pressure?",
+      "gold_letter": "D",
+      "gold_text": "Barometer",
+      "pred_letter": "D",
+      "pred_text": "Barometer",
+      "correct": true,
+      "option_log_probs": {
+        "A": -2.5533,
+        "B": -2.7149,
+        "C": -3.2551,
+        "D": -1.3617
+      },
+      "option_probs": {
+        "A": 0.1773,
+        "B": 0.1509,
+        "C": 0.0879,
+        "D": 0.5839
+      },
+      "gold_prob": 0.5839
+    },
+    {
+      "id": "RM49",
+      "question": "What is 2 raised to the power of 6?",
+      "gold_letter": "A",
+      "gold_text": "64",
+      "pred_letter": "A",
+      "pred_text": "64",
+      "correct": true,
+      "option_log_probs": {
+        "A": -2.2806,
+        "B": -2.6578,
+        "C": -2.9094,
+        "D": -2.7038
+      },
+      "option_probs": {
+        "A": 0.3479,
+        "B": 0.2386,
+        "C": 0.1855,
+        "D": 0.2279
+      },
+      "gold_prob": 0.3479
+    },
+    {
+      "id": "RM50",
+      "question": "Which planet orbits closest to the Sun?",
+      "gold_letter": "B",
+      "gold_text": "Mercury",
+      "pred_letter": "B",
+      "pred_text": "Mercury",
+      "correct": true,
+      "option_log_probs": {
+        "A": -2.4604,
+        "B": -1.5967,
+        "C": -3.0267,
+        "D": -1.9699
+      },
+      "option_probs": {
+        "A": 0.1795,
+        "B": 0.4256,
+        "C": 0.1019,
+        "D": 0.2931
+      },
+      "gold_prob": 0.4256
+    }
+  ]
+}

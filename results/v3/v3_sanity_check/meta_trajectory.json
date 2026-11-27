@@ -1,0 +1,78 @@
+{
+  "enabled": true,
+  "initial_phi": {
+    "theta_fatigue": 0.85,
+    "lambda_kl": 0.05,
+    "nrem_epochs": 4,
+    "t_dream": 1.05
+  },
+  "final_phi": {
+    "theta_fatigue": 0.78,
+    "lambda_kl": 0.15,
+    "nrem_epochs": 6,
+    "t_dream": 1.05
+  },
+  "trajectory": [
+    {
+      "cycle": 0,
+      "step": 0,
+      "event": "init",
+      "phi": {
+        "theta_fatigue": 0.85,
+        "lambda_kl": 0.05,
+        "nrem_epochs": 4,
+        "t_dream": 1.05
+      },
+      "effective_min_buffer": 22,
+      "telemetry": null,
+      "actions": [
+        "Initialized physiological parameters"
+      ]
+    },
+    {
+      "cycle": 1,
+      "step": 5,
+      "event": "meta_homeostatic_update",
+      "phi_before": {
+        "theta_fatigue": 0.85,
+        "lambda_kl": 0.05,
+        "nrem_epochs": 4,
+        "t_dream": 1.05
+      },
+      "phi": {
+        "theta_fatigue": 0.78,
+        "lambda_kl": 0.15,
+        "nrem_epochs": 6,
+        "t_dream": 1.05
+      },
+      "deltas": {
+        "d_theta_fatigue": -0.07,
+        "d_lambda_kl": 0.1,
+        "d_nrem_epochs": 2,
+        "d_t_dream": 0.0
+      },
+      "effective_min_buffer": 19,
+      "telemetry": {
+        "cycle": 1,
+        "step": 5,
+        "regime": "sanity_check",
+        "buffer_consolidated": 5,
+        "under_consolidation": 1.0116,
+        "anchor_drift": 0.1395,
+        "anchor_drift_pre": 0.0,
+        "anchor_drift_delta": 0.1395,
+        "dream_candidates": 3,
+        "dream_bridged_candidates": 2,
+        "dream_accepted": 1,
+        "dream_accept_rate": 0.5,
+        "incomplete_cot_count": 0,
+        "incomplete_cot_rate": 0.0,
+        "bridge_reject_count": 1
+      },
+      "actions": [
+        "ELEVATED anchor_drift=0.140 (Δ=+0.140) -> raise λ_KL (+0.10) & lower θ_fatigue (-0.04)",
+        "HIGH under_consolidation=1.012 -> increase N_nrem (+2)"
+      ]
+    }
+  ]
+}

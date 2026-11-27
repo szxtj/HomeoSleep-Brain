@@ -1,0 +1,185 @@
+{
+  "experiment": "baseline_b",
+  "elapsed_sec": 378.76,
+  "peak_vram_gb": 1.708,
+  "nan_inf_skips": 1,
+  "sleep_cycles": 0,
+  "sleep_events": [],
+  "stream_eval_history": [
+    {
+      "after_stream": 1,
+      "global_step": 25,
+      "sleep_cycles": 0,
+      "eval_20_sample": {
+        "direct_recall": {
+          "accuracy": 0.15,
+          "accuracy_pct": 15.0,
+          "avg_f1": 0.2554,
+          "correct": 3,
+          "total": 20,
+          "domain_a_acc_pct": 15.0,
+          "domain_b_acc_pct": 0.0
+        },
+        "cross_domain": {
+          "accuracy": 0.0,
+          "accuracy_pct": 0.0,
+          "avg_f1": 0.0765,
+          "correct": 0,
+          "total": 20
+        },
+        "retention": {
+          "accuracy": 0.7,
+          "accuracy_pct": 70.0,
+          "avg_f1": 0.7033,
+          "correct": 14,
+          "total": 20
+        }
+      }
+    },
+    {
+      "after_stream": 2,
+      "global_step": 50,
+      "sleep_cycles": 0,
+      "eval_20_sample": {
+        "direct_recall": {
+          "accuracy": 0.45,
+          "accuracy_pct": 45.0,
+          "avg_f1": 0.4796,
+          "correct": 9,
+          "total": 20,
+          "domain_a_acc_pct": 45.0,
+          "domain_b_acc_pct": 0.0
+        },
+        "cross_domain": {
+          "accuracy": 0.05,
+          "accuracy_pct": 5.0,
+          "avg_f1": 0.1007,
+          "correct": 1,
+          "total": 20
+        },
+        "retention": {
+          "accuracy": 0.75,
+          "accuracy_pct": 75.0,
+          "avg_f1": 0.6367,
+          "correct": 15,
+          "total": 20
+        }
+      }
+    },
+    {
+      "after_stream": 3,
+      "global_step": 75,
+      "sleep_cycles": 0,
+      "eval_20_sample": {
+        "direct_recall": {
+          "accuracy": 0.1,
+          "accuracy_pct": 10.0,
+          "avg_f1": 0.1764,
+          "correct": 2,
+          "total": 20,
+          "domain_a_acc_pct": 10.0,
+          "domain_b_acc_pct": 0.0
+        },
+        "cross_domain": {
+          "accuracy": 0.0,
+          "accuracy_pct": 0.0,
+          "avg_f1": 0.0504,
+          "correct": 0,
+          "total": 20
+        },
+        "retention": {
+          "accuracy": 0.3,
+          "accuracy_pct": 30.0,
+          "avg_f1": 0.25,
+          "correct": 6,
+          "total": 20
+        }
+      }
+    },
+    {
+      "after_stream": 4,
+      "global_step": 100,
+      "sleep_cycles": 0,
+      "eval_20_sample": {
+        "direct_recall": {
+          "accuracy": 0.05,
+          "accuracy_pct": 5.0,
+          "avg_f1": 0.1647,
+          "correct": 1,
+          "total": 20,
+          "domain_a_acc_pct": 5.0,
+          "domain_b_acc_pct": 0.0
+        },
+        "cross_domain": {
+          "accuracy": 0.0,
+          "accuracy_pct": 0.0,
+          "avg_f1": 0.0616,
+          "correct": 0,
+          "total": 20
+        },
+        "retention": {
+          "accuracy": 0.85,
+          "accuracy_pct": 85.0,
+          "avg_f1": 0.6583,
+          "correct": 17,
+          "total": 20
+        }
+      }
+    },
+    {
+      "after_stream": 5,
+      "global_step": 130,
+      "sleep_cycles": 0,
+      "eval_20_sample": {
+        "direct_recall": {
+          "accuracy": 0.0,
+          "accuracy_pct": 0.0,
+          "avg_f1": 0.1162,
+          "correct": 0,
+          "total": 20,
+          "domain_a_acc_pct": 0.0,
+          "domain_b_acc_pct": 0.0
+        },
+        "cross_domain": {
+          "accuracy": 0.0,
+          "accuracy_pct": 0.0,
+          "avg_f1": 0.1021,
+          "correct": 0,
+          "total": 20
+        },
+        "retention": {
+          "accuracy": 0.7,
+          "accuracy_pct": 70.0,
+          "avg_f1": 0.525,
+          "correct": 14,
+          "total": 20
+        }
+      }
+    }
+  ],
+  "final_eval": {
+    "direct_recall": {
+      "accuracy": 0.18,
+      "accuracy_pct": 18.0,
+      "avg_f1": 0.3129,
+      "correct": 18,
+      "total": 100,
+      "domain_a_acc_pct": 10.0,
+      "domain_b_acc_pct": 26.0
+    },
+    "cross_domain": {
+      "accuracy": 0.075,
+      "accuracy_pct": 7.5,
+      "avg_f1": 0.1953,
+      "correct": 3,
+      "total": 40
+    },
+    "retention": {
+      "accuracy": 0.64,
+      "accuracy_pct": 64.0,
+      "avg_f1": 0.4805,
+      "correct": 32,
+      "total": 50
+    }
+  }
+}

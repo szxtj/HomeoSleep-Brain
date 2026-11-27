@@ -1,0 +1,223 @@
+{
+  "enabled": false,
+  "initial_phi": {
+    "theta_fatigue": 0.72,
+    "lambda_kl": 0.3,
+    "nrem_epochs": 12,
+    "t_dream": 0.45
+  },
+  "final_phi": {
+    "theta_fatigue": 0.72,
+    "lambda_kl": 0.3,
+    "nrem_epochs": 12,
+    "t_dream": 0.45
+  },
+  "trajectory": [
+    {
+      "cycle": 0,
+      "step": 0,
+      "event": "init",
+      "phi": {
+        "theta_fatigue": 0.72,
+        "lambda_kl": 0.3,
+        "nrem_epochs": 12,
+        "t_dream": 0.45
+      },
+      "effective_min_buffer": 16,
+      "telemetry": null,
+      "actions": [
+        "Initialized physiological parameters"
+      ]
+    },
+    {
+      "cycle": 1,
+      "step": 13,
+      "event": "static_control_no_update",
+      "phi_before": {
+        "theta_fatigue": 0.72,
+        "lambda_kl": 0.3,
+        "nrem_epochs": 12,
+        "t_dream": 0.45
+      },
+      "phi": {
+        "theta_fatigue": 0.72,
+        "lambda_kl": 0.3,
+        "nrem_epochs": 12,
+        "t_dream": 0.45
+      },
+      "effective_min_buffer": 16,
+      "telemetry": {
+        "cycle": 1,
+        "step": 13,
+        "regime": "burst_1",
+        "buffer_consolidated": 13,
+        "under_consolidation": 0.1241,
+        "anchor_drift": 1.405,
+        "anchor_drift_pre": -0.0,
+        "anchor_drift_delta": 1.405,
+        "dream_candidates": 0,
+        "dream_bridged_candidates": 0,
+        "dream_accepted": 0,
+        "dream_accept_rate": 0.0,
+        "incomplete_cot_count": 0,
+        "incomplete_cot_rate": 0.0,
+        "bridge_reject_count": 0
+      },
+      "actions": [
+        "Static control: meta-update disabled"
+      ]
+    },
+    {
+      "cycle": 2,
+      "step": 26,
+      "event": "static_control_no_update",
+      "phi_before": {
+        "theta_fatigue": 0.72,
+        "lambda_kl": 0.3,
+        "nrem_epochs": 12,
+        "t_dream": 0.45
+      },
+      "phi": {
+        "theta_fatigue": 0.72,
+        "lambda_kl": 0.3,
+        "nrem_epochs": 12,
+        "t_dream": 0.45
+      },
+      "effective_min_buffer": 16,
+      "telemetry": {
+        "cycle": 2,
+        "step": 26,
+        "regime": "burst_1",
+        "buffer_consolidated": 13,
+        "under_consolidation": 0.0322,
+        "anchor_drift": 0.9151,
+        "anchor_drift_pre": 1.4494,
+        "anchor_drift_delta": -0.5343,
+        "dream_candidates": 0,
+        "dream_bridged_candidates": 0,
+        "dream_accepted": 0,
+        "dream_accept_rate": 0.0,
+        "incomplete_cot_count": 0,
+        "incomplete_cot_rate": 0.0,
+        "bridge_reject_count": 0
+      },
+      "actions": [
+        "Static control: meta-update disabled"
+      ]
+    },
+    {
+      "cycle": 3,
+      "step": 99,
+      "event": "static_control_no_update",
+      "phi_before": {
+        "theta_fatigue": 0.72,
+        "lambda_kl": 0.3,
+        "nrem_epochs": 12,
+        "t_dream": 0.45
+      },
+      "phi": {
+        "theta_fatigue": 0.72,
+        "lambda_kl": 0.3,
+        "nrem_epochs": 12,
+        "t_dream": 0.45
+      },
+      "effective_min_buffer": 16,
+      "telemetry": {
+        "cycle": 3,
+        "step": 99,
+        "regime": "burst_2",
+        "buffer_consolidated": 13,
+        "under_consolidation": 0.0459,
+        "anchor_drift": 0.7226,
+        "anchor_drift_pre": 0.8155,
+        "anchor_drift_delta": -0.0929,
+        "dream_candidates": 0,
+        "dream_bridged_candidates": 0,
+        "dream_accepted": 0,
+        "dream_accept_rate": 0.0,
+        "incomplete_cot_count": 0,
+        "incomplete_cot_rate": 0.0,
+        "bridge_reject_count": 0
+      },
+      "actions": [
+        "Static control: meta-update disabled"
+      ]
+    },
+    {
+      "cycle": 4,
+      "step": 112,
+      "event": "static_control_no_update",
+      "phi_before": {
+        "theta_fatigue": 0.72,
+        "lambda_kl": 0.3,
+        "nrem_epochs": 12,
+        "t_dream": 0.45
+      },
+      "phi": {
+        "theta_fatigue": 0.72,
+        "lambda_kl": 0.3,
+        "nrem_epochs": 12,
+        "t_dream": 0.45
+      },
+      "effective_min_buffer": 16,
+      "telemetry": {
+        "cycle": 4,
+        "step": 112,
+        "regime": "burst_2",
+        "buffer_consolidated": 13,
+        "under_consolidation": 0.0474,
+        "anchor_drift": 1.0223,
+        "anchor_drift_pre": 0.6585,
+        "anchor_drift_delta": 0.3638,
+        "dream_candidates": 0,
+        "dream_bridged_candidates": 0,
+        "dream_accepted": 0,
+        "dream_accept_rate": 0.0,
+        "incomplete_cot_count": 0,
+        "incomplete_cot_rate": 0.0,
+        "bridge_reject_count": 0
+      },
+      "actions": [
+        "Static control: meta-update disabled"
+      ]
+    },
+    {
+      "cycle": 5,
+      "step": 130,
+      "event": "static_control_no_update",
+      "phi_before": {
+        "theta_fatigue": 0.72,
+        "lambda_kl": 0.3,
+        "nrem_epochs": 12,
+        "t_dream": 0.45
+      },
+      "phi": {
+        "theta_fatigue": 0.72,
+        "lambda_kl": 0.3,
+        "nrem_epochs": 12,
+        "t_dream": 0.45
+      },
+      "effective_min_buffer": 16,
+      "telemetry": {
+        "cycle": 5,
+        "step": 130,
+        "regime": "burst_2",
+        "buffer_consolidated": 13,
+        "under_consolidation": 0.0909,
+        "anchor_drift": 0.8446,
+        "anchor_drift_pre": 1.0658,
+        "anchor_drift_delta": -0.2212,
+        "dream_candidates": 0,
+        "dream_bridged_candidates": 0,
+        "dream_accepted": 0,
+        "dream_accept_rate": 0.0,
+        "incomplete_cot_count": 0,
+        "incomplete_cot_rate": 0.0,
+        "bridge_reject_count": 0
+      },
+      "actions": [
+        "Static control: meta-update disabled"
+      ]
+    }
+  ]
+}

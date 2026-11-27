@@ -1,0 +1,212 @@
+{
+  "enabled": true,
+  "initial_phi": {
+    "theta_fatigue": 0.85,
+    "lambda_kl": 0.05,
+    "nrem_epochs": 4,
+    "t_dream": 1.05
+  },
+  "final_phi": {
+    "theta_fatigue": 0.74,
+    "lambda_kl": 0.15,
+    "nrem_epochs": 6,
+    "t_dream": 0.3564
+  },
+  "trajectory": [
+    {
+      "cycle": 0,
+      "step": 0,
+      "event": "init",
+      "phi": {
+        "theta_fatigue": 0.85,
+        "lambda_kl": 0.05,
+        "nrem_epochs": 4,
+        "t_dream": 1.05
+      },
+      "effective_min_buffer": 22,
+      "telemetry": null,
+      "actions": [
+        "Initialized physiological parameters"
+      ]
+    },
+    {
+      "cycle": 1,
+      "step": 26,
+      "event": "meta_homeostatic_update",
+      "phi_before": {
+        "theta_fatigue": 0.85,
+        "lambda_kl": 0.05,
+        "nrem_epochs": 4,
+        "t_dream": 1.05
+      },
+      "phi": {
+        "theta_fatigue": 0.74,
+        "lambda_kl": 0.15,
+        "nrem_epochs": 6,
+        "t_dream": 0.591
+      },
+      "deltas": {
+        "d_theta_fatigue": -0.11,
+        "d_lambda_kl": 0.1,
+        "d_nrem_epochs": 2,
+        "d_t_dream": -0.459
+      },
+      "effective_min_buffer": 17,
+      "telemetry": {
+        "cycle": 1,
+        "step": 26,
+        "regime": "burst_1",
+        "buffer_consolidated": 25,
+        "under_consolidation": 1.1526,
+        "anchor_drift": 0.1465,
+        "anchor_drift_pre": -0.0,
+        "anchor_drift_delta": 0.1465,
+        "dream_candidates": 12,
+        "dream_bridged_candidates": 10,
+        "dream_accepted": 4,
+        "dream_accept_rate": 0.4,
+        "incomplete_cot_count": 3,
+        "incomplete_cot_rate": 0.25,
+        "bridge_reject_count": 2
+      },
+      "actions": [
+        "ELEVATED anchor_drift=0.146 (Δ=+0.146) -> raise λ_KL (+0.10) & lower θ_fatigue (-0.04)",
+        "HIGH under_consolidation=1.153 -> increase N_nrem (+2)",
+        "BUFFER OVERLOAD (25 items in single sleep) -> lower θ_fatigue (-0.04)",
+        "LOW dream quality (accept=0.40, incomplete=0.25) -> cool T_dream (1.05 -> 0.59)"
+      ]
+    },
+    {
+      "cycle": 2,
+      "step": 99,
+      "event": "meta_homeostatic_update",
+      "phi_before": {
+        "theta_fatigue": 0.74,
+        "lambda_kl": 0.15,
+        "nrem_epochs": 6,
+        "t_dream": 0.591
+      },
+      "phi": {
+        "theta_fatigue": 0.74,
+        "lambda_kl": 0.15,
+        "nrem_epochs": 6,
+        "t_dream": 0.591
+      },
+      "deltas": {
+        "d_theta_fatigue": 0.0,
+        "d_lambda_kl": 0.0,
+        "d_nrem_epochs": 0,
+        "d_t_dream": 0.0
+      },
+      "effective_min_buffer": 17,
+      "telemetry": {
+        "cycle": 2,
+        "step": 99,
+        "regime": "burst_2",
+        "buffer_consolidated": 17,
+        "under_consolidation": 0.3951,
+        "anchor_drift": 0.0579,
+        "anchor_drift_pre": 0.1309,
+        "anchor_drift_delta": -0.073,
+        "dream_candidates": 12,
+        "dream_bridged_candidates": 6,
+        "dream_accepted": 6,
+        "dream_accept_rate": 1.0,
+        "incomplete_cot_count": 0,
+        "incomplete_cot_rate": 0.0,
+        "bridge_reject_count": 6
+      },
+      "actions": [
+        "All interoceptive signals inside homeostatic target band -> hold φ steady"
+      ]
+    },
+    {
+      "cycle": 3,
+      "step": 116,
+      "event": "meta_homeostatic_update",
+      "phi_before": {
+        "theta_fatigue": 0.74,
+        "lambda_kl": 0.15,
+        "nrem_epochs": 6,
+        "t_dream": 0.591
+      },
+      "phi": {
+        "theta_fatigue": 0.74,
+        "lambda_kl": 0.15,
+        "nrem_epochs": 6,
+        "t_dream": 0.3064
+      },
+      "deltas": {
+        "d_theta_fatigue": 0.0,
+        "d_lambda_kl": 0.0,
+        "d_nrem_epochs": 0,
+        "d_t_dream": -0.2846
+      },
+      "effective_min_buffer": 17,
+      "telemetry": {
+        "cycle": 3,
+        "step": 116,
+        "regime": "burst_2",
+        "buffer_consolidated": 17,
+        "under_consolidation": 0.1182,
+        "anchor_drift": 0.0328,
+        "anchor_drift_pre": 0.0622,
+        "anchor_drift_delta": -0.0294,
+        "dream_candidates": 12,
+        "dream_bridged_candidates": 7,
+        "dream_accepted": 3,
+        "dream_accept_rate": 0.4286,
+        "incomplete_cot_count": 1,
+        "incomplete_cot_rate": 0.0833,
+        "bridge_reject_count": 7
+      },
+      "actions": [
+        "LOW dream quality (accept=0.43, incomplete=0.08) -> cool T_dream (0.59 -> 0.31)"
+      ]
+    },
+    {
+      "cycle": 4,
+      "step": 130,
+      "event": "meta_homeostatic_update",
+      "phi_before": {
+        "theta_fatigue": 0.74,
+        "lambda_kl": 0.15,
+        "nrem_epochs": 6,
+        "t_dream": 0.3064
+      },
+      "phi": {
+        "theta_fatigue": 0.74,
+        "lambda_kl": 0.15,
+        "nrem_epochs": 6,
+        "t_dream": 0.3564
+      },
+      "deltas": {
+        "d_theta_fatigue": 0.0,
+        "d_lambda_kl": 0.0,
+        "d_nrem_epochs": 0,
+        "d_t_dream": 0.05
+      },
+      "effective_min_buffer": 17,
+      "telemetry": {
+        "cycle": 4,
+        "step": 130,
+        "regime": "burst_2",
+        "buffer_consolidated": 12,
+        "under_consolidation": 0.2277,
+        "anchor_drift": 0.0337,
+        "anchor_drift_pre": 0.1098,
+        "anchor_drift_delta": -0.0761,
+        "dream_candidates": 12,
+        "dream_bridged_candidates": 10,
+        "dream_accepted": 9,
+        "dream_accept_rate": 0.9,
+        "incomplete_cot_count": 0,
+        "incomplete_cot_rate": 0.0,
+        "bridge_reject_count": 3
+      },
+      "actions": [
+        "HIGH dream quality (accept=0.90) -> mildly warm T_dream (0.31 -> 0.36) for diversity"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "experiment": "baseline_a",
+  "model_id": "Qwen/Qwen3.5-2B",
+  "load_in_4bit": true,
+  "elapsed_sec": 44.29,
+  "peak_vram_gb": 2.365,
+  "nan_inf_skips": 0,
+  "sleep_cycles": 0,
+  "max_sleep_cycles": 5,
+  "sleep_events": [],
+  "final_eval": {
+    "direct_recall": {
+      "accuracy": 0.0,
+      "accuracy_pct": 0.0,
+      "avg_f1": 0.0414,
+      "correct": 0,
+      "total": 70,
+      "domain_a_acc_pct": 0.0,
+      "domain_b_acc_pct": 0.0
+    },
+    "cross_domain": {
+      "accuracy": 0.0,
+      "accuracy_pct": 0.0,
+      "avg_f1": 0.0767,
+      "correct": 0,
+      "total": 35
+    },
+    "retention": {
+      "protocol": "mcq_logit_4choice",
+      "accuracy": 0.82,
+      "accuracy_pct": 82.0,
+      "avg_gold_prob": 0.7823,
+      "correct": 41,
+      "total": 50
+    }
+  }
+}
