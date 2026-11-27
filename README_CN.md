@@ -1,104 +1,94 @@
-# 🧠 HomeoSleep-Brain
+# HomeoSleep-Brain
 
-**零 RAG 纯权重持续学习：内稳态自主睡眠 · 两步思维链跨域做梦 · 元内稳态自我演化（Meta-Homeostatic RSI）**
+面向 `Qwen/Qwen3.5` 的无 RAG 纯权重持续学习框架：内稳态自主睡眠、两步思维链跨域巩固、Gated DeltaNet 快权重分区与内感受驱动的元超参自适应。
 
-<p align="center">
-  <a href="./README.md">English</a> | <strong>简体中文</strong>
-</p>
+[English](./README.md) | [简体中文](./README_CN.md)
 
 <p align="center">
-  <img src="assets/multi_seed_errorbars.png" alt="HomeoSleep-Brain 3-Seed 统计验证汇总图" width="96%" />
+  <img src="assets/multi_seed_errorbars.png" alt="3-Seed 统计汇总图" width="96%" />
 </p>
 
-> **一句话定位：** HomeoSleep-Brain 让 4-bit 量化大模型（`Qwen/Qwen3.5-2B`，免费 Google Colab T4 上峰值显存仅 **~3.2 GB**）在**完全不借助 RAG 和上下文拼接**的前提下，把流式新知识**纯内化到神经网络权重中**；能根据认知疲劳度自主决定何时入睡、在 REM 睡眠期通过两步因果思维链（2-Step CoT）合成跨域新推理、甚至在**零测试集窥视**下仅凭内部内感受信号**自主改写自己的睡眠与可塑性超参数**。
+## 简介
+
+目前大模型的记忆扩展通常依赖外部检索（RAG / 长上下文），而直接持续微调又容易引发灾难性遗忘。本仓库实现了一套纯权重更新的双轨持续学习闭环，可在单张免费 Google Colab T4（15 GB 显存）上完整复现（`Qwen/Qwen3.5-2B` 4-bit NF4 + `fp16` 峰值显存约 3.2 GB）：
+
+- **双轨 LoRA 功能分区：** 短期快权重 `Fast-LoRA` 专门挂载在 Qwen3.5 原生的 90 层 `linear_attn`（Gated DeltaNet）上，负责低扰动瞬时吸收；长期慢权重 `Slow-LoRA` 挂载在语言主干（`all_backbone`，186 层）负责稳定存储。
+- **内稳态疲劳入睡：** 睡眠由内部认知疲劳度（快权重范数饱和度、惊奇度指数滑动平均、梯度冲突度）触发，而非固定步数定时执行。
+- **NREM 蒸馏 + 两步思维链 REM 巩固：** NREM 阶段在显存中仅保留单份底座，通过切换 `slow+fast`（无梯度教师）与 `slow_only`（学生）完成 KL+CE 蒸馏与通用锚点正则，随后将 `Fast-LoRA` 归零；REM 阶段基于无监督词面重叠配对已巩固事实，生成 4 行因果思维链，并经由桥接连续性检查与双次独立反向忠实度校验过滤后回放训练。
+- **元内稳态自适应（v0.3）：** 每次睡醒后，带 PD 阻尼的控制器仅根据内部遥测信号自主更新四项生理参数——疲劳阈值 $\theta_{\text{fatigue}}$、锚点保护权重 $\lambda_{\text{KL}}$、NREM 巩固轮数 $N_{\text{nrem}}$ 和 REM 采样温度 $T_{\text{dream}}$，全程不接触测试集。
 
 ---
 
-## ✨ 核心实证发现（3-Seed `mean ± std` 统计验证）
+## 实验结果
 
-所有评测严格执行 **Zero-Context QA** 铁律（严禁 RAG 与历史拼接），通用能力保留率采用 **50 题 A/B/C/D 四选一前向 Log-Likelihood 评测**（经单元测试验证与 40 条 NREM 锚点样本 **0 重叠**，彻底杜绝生成式格式红利）。
+所有评测均在严格 Zero-Context（无 RAG、无上下文拼接）下完成。通用能力保留率采用 50 道四选一 MCQ 的前向 Log-Likelihood 评分，经单元测试确认与 40 条 NREM 锚点样本零重叠，避免生成式格式匹配带来的偏差。
 
-### 1. v0.3 元内稳态 RSI：从糟糕初始生理参数中自主“自救”（3 颗独立种子：`42, 137, 2026`）
+### 1. 恶劣初值下的元内稳态自适应（3 颗种子：`42, 137, 2026`）
 
-对照组与实验组均采用 **生物功能分区架构**（`Qwen/Qwen3.5-2B` 4-bit NF4：`Fast-LoRA = deltanet_only` 90 层 `5.91M` 参数；`Slow-LoRA = all_backbone` 186 层 `16.82M` 参数），从完全相同的**故意劣化初始参数** $\phi_{\text{bad}} = (\theta_{\text{fatigue}}=0.85,\; \lambda_{\text{KL}}=0.05,\; N_{\text{nrem}}=4,\; T_{\text{dream}}=1.05)$ 起跑，在 130 步突发流（`max_sleep_cycles = 6`）下公平对照：
+两组均采用相同的 `Qwen/Qwen3.5-2B`（4-bit NF4）分区架构（`Fast-LoRA = deltanet_only`，`Slow-LoRA = all_backbone`），从同一组人为设定的劣化初始参数 $\phi_0 = (\theta_{\text{fatigue}}=0.85,\; \lambda_{\text{KL}}=0.05,\; N_{\text{nrem}}=4,\; T_{\text{dream}}=1.05)$ 出发，在 130 步突发流（`max_sleep_cycles = 6`）下对比：
 
-| 实验组（`Qwen/Qwen3.5-2B` 4-bit，`n=3` 种子） | Direct Recall (70题) | Cross-Domain 跨域推理 (35题) | Retention MCQ Logit (50题) | 做梦断链率 (`inc`) | 终态生理参数 $\phi_T = (\theta,\; \lambda_{\text{KL}},\; N_{\text{nrem}},\; T_{\text{dream}})$ |
+| 方法（`Qwen/Qwen3.5-2B` 4-bit，`n=3`） | Direct Recall (70题) | Cross-Domain (35题) | Retention MCQ (50题) | 断链率 (`inc`) | 终态 $\phi_T = (\theta,\; \lambda_{\text{KL}},\; N_{\text{nrem}},\; T_{\text{dream}})$ |
 | :--- | :---: | :---: | :---: | :---: | :--- |
-| **Control Static Bad**（静态锁定 $\phi_{\text{bad}}$） | `60.00 ± 8.92%` | `27.62 ± 4.36%` | `81.33 ± 3.06%` | `8.80 ± 4.88%` | `(0.85, 0.05, 4.0, 1.05)` *(锁定不变)* |
-| **Ours v0.3 Meta-HomeoSleep** *(0 偷看测试集)* | **`69.52 ± 3.60%`** | **`38.10 ± 3.30%`** | **`81.33 ± 6.11%`** | **`4.63 ± 4.24%`** | **`(0.74±0.03, 0.08±0.06, 7.33±1.15, 0.51±0.14)`** |
-| **Meta-Homeostasis RSI 净增益** | **`+9.52 pp`** *(3/3 种子全胜，方差降 2.5×)* | **`+10.48 pp`** *(相对 +37.9%，3/3 全胜)* | **`0.00 pp`** *(零额外遗忘代价)* | **`-4.17 pp`** *(较 v0.2 暴降 11.5×)* | 4 项生理参数全部自主演化 |
+| 静态对照组（固定 $\phi_0$） | 60.00 ± 8.92% | 27.62 ± 4.36% | 81.33 ± 3.06% | 8.80 ± 4.88% | (0.85, 0.05, 4.0, 1.05) |
+| Meta-HomeoSleep (v0.3) | **69.52 ± 3.60%** | **38.10 ± 3.30%** | **81.33 ± 6.11%** | **4.63 ± 4.24%** | (0.74±0.03, 0.08±0.06, 7.33±1.15, 0.51±0.14) |
+| 差值 | +9.52 pp | +10.48 pp | 0.00 pp | -4.17 pp | — |
 
 <p align="center">
-  <img src="assets/meta_phi_evolution.png" alt="生理参数自主演化轨迹" width="90%" />
+  <img src="assets/meta_phi_evolution.png" alt="生理参数跨周期演化曲线" width="90%" />
 </p>
 
-- **零测试集泄漏闭环：** 每次睡醒后，控制器仅计算三个纯内部内感受信号——`under_consolidation`（刚巩固完的短期缓冲池残余 Loss）、`anchor_drift`（无标签通用锚点上的 KL 漂移）与 `dream_accept_rate / incomplete_cot_rate`（本轮梦境质量），通过带 PD 阻尼的安全更新律无震荡收敛至健康稳态。
-- **跨种子峰值表现：** 在 `seed=42` 与 `seed=2026` 两颗独立种子上，`Ours v0.3 Meta-HomeoSleep` 的跨域推理准确率均冲上 **`40.00%`**（`14/35`，反超 v0.2 手工调优且睡满 5 次的 `34.29%`），同时 Retention MCQ 稳守 `80–88%`。
+在全部三颗种子上，Meta-HomeoSleep 在 Direct Recall 与 Cross-Domain 指标上均高于静态对照组，同时 Retention MCQ 均值保持持平（81.33%）。其中 `seed=42` 与 `seed=2026` 的 Cross-Domain 准确率达到 40.00%（14/35）。
 
----
+### 2. Qwen3.5 层位消融：Gated DeltaNet vs. MLP 快权重（3 颗种子：`42, 137, 2026`）
 
-### 2. Qwen3.5 原生混合架构消融：Gated DeltaNet 是更优的“数字海马体”（3 颗独立种子：`42, 137, 2026`）
+固定 `Slow-LoRA`（`all_backbone`）与 5 次睡眠预算，在 `Qwen/Qwen3.5-0.8B`（`fp16`）上对比将 `Fast-LoRA` 单独挂载到 `linear_attn`（Gated DeltaNet）或 `mlp` 层的效果：
 
-Qwen3.5 原生交替堆叠了 **Gated DeltaNet（`linear_attn`）** 状态空间层与标准 **MLP** 层。我们在相同 `Slow-LoRA`（`all_backbone`）与等睡眠预算（`5` 次）下，将快权重 `Fast-LoRA` 分别单独挂载到两类层上（`Qwen/Qwen3.5-0.8B` fp16）：
-
-| Fast-LoRA 挂载层位（`Qwen/Qwen3.5-0.8B` fp16，`n=3`） | 快权重层数 / 参数量 | Wake 惊奇度降幅 | Direct Recall (70题) | Retention MCQ (50题) | 动力学与稳定性 |
-| :--- | :---: | :---: | :---: | :---: | :--- |
-| **DeltaNet-only (`linear_attn`)** | **90 层 / `4.43M`** *(少 16.5%)* | `96.05 ± 0.17%` | **`68.57 ± 4.29%`** | **`63.33 ± 12.22%`** | `FastNorm (~0.65)` 紧致，**Direct 方差减半** |
-| **MLP-only (`mlp`)** | 72 层 / `5.31M` | `99.14 ± 0.14%` | `64.28 ± 7.96%` | `62.00 ± 5.29%` | `FastNorm (~0.98)` 膨胀，`seed=42` 崩塌至 `55.7%` |
-
-<p align="center">
-  <img src="assets/deltanet_vs_mlp_ablation.png" alt="Qwen3.5 DeltaNet vs MLP 层位消融对比" width="90%" />
-</p>
-
-> **架构洞察：** 在**快权重参数量减少 16.5%** 的情况下，将短期海马体挂载到 Qwen3.5 的线性门控状态层（**Gated DeltaNet**）在 3-Seed Direct Recall 均值（`+4.29 pp`）与 Retention MCQ 均值（`+1.33 pp`）上双双领先 MLP，且 Direct Recall 跨种子标准差压缩近一半（`±4.29%` vs `±7.96%`）。
-
----
-
-### 3. 非均匀突发数据流 + 等预算公平对比（`Qwen/Qwen3.5-2B` 4-bit，`max_sleep_cycles = 5`）
-
-在贴近现实的 **130 步非均匀突发流**（`突发段 1: 1–30` 高密度新事实 → `平静熟悉段: 31–90` 60 步重复已知内容 → `突发段 2: 91–130` 第二波冲击）下，机械定时睡眠在平静期白白空转浪费了 **40%（`2/5` 次，`348.75s`）** 预算，而 HomeoSleep 在 60 步平静期**全程保持清醒（`0/5` 浪费）**，将全部 5 次睡眠精准投放到高惊奇度突发段：
-
-| 实验组（等睡眠预算 `max_sleep_cycles = 5`，`seed=42`） | Direct Recall (70题) | Cross-Domain (35题) | Retention MCQ Logit (50题) | 平静期浪费睡眠 |
+| Fast-LoRA 目标层（`Qwen/Qwen3.5-0.8B` fp16，`n=3`） | 层数 / 参数量 | Wake 惊奇度降幅 | Direct Recall (70题) | Retention MCQ (50题) |
 | :--- | :---: | :---: | :---: | :---: |
-| **Baseline A**（冻结底座 `Qwen3.5-2B`） | `0.00%` | `0.00%` | `82.0%` *(基线天花板)* | — |
-| **Baseline B**（Naive 在线持续微调） | `25.71%` | `8.57%` | `30.0%` *(-52.0 pp 灾难性遗忘)* | — |
-| **Baseline C**（固定步数 Wake+NREM） | `80.00%` | `25.71%` | `70.0%` | **`2 / 5` 次浪费** |
-| **Ours Full**（HomeoSleep + 2-Step CoT REM） | **`82.86%`** | **`34.29%`** *(+8.58 pp)* | **`70.0%`** *(较 B 挽回 +40 pp)* | **`0 / 5` 次浪费** |
+| `deltanet_only` (`linear_attn`) | 90 / 4.43M | 96.05 ± 0.17% | **68.57 ± 4.29%** | **63.33 ± 12.22%** |
+| `mlp_only` (`mlp`) | 72 / 5.31M | 99.14 ± 0.14% | 64.28 ± 7.96% | 62.00 ± 5.29% |
 
 <p align="center">
-  <img src="assets/bursty_stream_sleep_allocation.png" alt="突发流等预算睡眠分配时序图" width="92%" />
+  <img src="assets/deltanet_vs_mlp_ablation.png" alt="DeltaNet 与 MLP 快权重消融对比" width="90%" />
+</p>
+
+`deltanet_only` 在快权重参数量比 `mlp_only` 少 16.5% 的情况下，三颗种子平均 Direct Recall（+4.29 pp）和 Retention（+1.33 pp）均更高，`FastNorm` 幅度更小（约 0.65 vs. 0.98），且 Direct Recall 跨种子标准差降低近一半（4.29% vs. 7.96%，`mlp_only` 在 `seed=42` 上曾跌至 55.71%）。
+
+### 3. 突发数据流等预算睡眠分配（`Qwen/Qwen3.5-2B` 4-bit，`max_sleep_cycles = 5`）
+
+130 步输入流由两段高密度新事实（`Step 1–30` 与 `91–130`）和中间 60 步重复已知内容（`Step 31–90`）组成。在相同 5 次睡眠预算下（`seed=42`），固定间隔睡眠在平静段消耗了 2 次配额（348.75 秒），而内稳态调度在 60 步平静段保持全程清醒：
+
+| 实验组（`max_sleep_cycles = 5`，`seed=42`） | Direct Recall (70题) | Cross-Domain (35题) | Retention MCQ (50题) | 平静段浪费次数 |
+| :--- | :---: | :---: | :---: | :---: |
+| Baseline A（冻结 `Qwen3.5-2B`） | 0.00% | 0.00% | 82.0% | — |
+| Baseline B（在线持续 LoRA 微调） | 25.71% | 8.57% | 30.0% | — |
+| Baseline C（固定步数 Wake+NREM） | 80.00% | 25.71% | 70.0% | 2 / 5 |
+| Ours Full（HomeoSleep + 两步 CoT REM） | **82.86%** | **34.29%** | **70.0%** | **0 / 5** |
+
+<p align="center">
+  <img src="assets/bursty_stream_sleep_allocation.png" alt="突发流睡眠分配时序图" width="92%" />
 </p>
 
 ---
 
-## 🧬 系统架构与生物神经科学隐喻
+## 方法流程
 
-HomeoSleep-Brain 将生物大脑的互补学习系统（CLS）与内稳态睡眠理论直接映射到了 Qwen3.5 混合架构上：
-
-1. **清醒期 Wake — 数字海马体（`Fast-LoRA` 挂载于 90 层 Gated DeltaNet）**：
-   - 计算当前输入事实的惊奇度 $S_t = \text{CE}(x_t)$，仅当惊奇度超过阈值时才触发快权重瞬时吸收，熟悉内容几乎零算力跳过；
-   - 实时计算认知疲劳度 $F_t = \alpha \cdot \text{norm\_sat}(\text{FastLoRA}) + \beta \cdot \text{EMA}(S_t) + \gamma \cdot \text{grad\_conflict}$，超过阈值 $\theta_{\text{fatigue}}$ 即自主入睡。
-2. **NREM 深度睡眠 — 单底座零拷贝蒸馏（数字新皮层 `Slow-LoRA`）**：
-   - 显存中只加载单份 4-bit 底座，通过切换 `slow+fast`（无梯度 Teacher）与 `slow_only`（Student）完成 KL+CE 巩固蒸馏，并叠加通用锚点 KL 正则防遗忘；
-   - 巩固完毕后执行**突触稳态归零（Synaptic Downscaling）**：将 `Fast-LoRA` 清零至 `0.0000`。
-3. **REM 跨域做梦 — 两步思维链 + 双层防坍缩过滤**：
-   - 纯无监督词面相似度配对（严禁编号对齐与测试集偷看），先显式生成 4 行因果链：`Step 1 (A→Bridge) → Step 2 (Bridge→B) → Question → Conclusion`；
-   - **第一层过滤（Bridge Continuity Check + 反拼接审计）**：屏蔽 `ambient/surface` 等泛化词，强制要求原事实共享桥接词数 $\ge 2$ 且 $S_1 \cap S_2 \cap \text{shared\_bridge} \neq \varnothing$，彻底拦截 `tariff coma` 类生硬拼接词与 `A05×B01` 类断桥幻觉；
-   - **第二层过滤（双次独立反向忠实度校验）**：仅保留两次独立审查均达标（`≥ 4.0/5`）的高质量梦境并存入持久化梦境回放池。
-4. **睡醒元更新 — Meta-Homeostasis RSI 控制器**：
-   - 完全不接触任何测试集，仅用内部欠巩固残余 `under_consolidation`、锚点漂移 `anchor_drift` 与梦境质量动态演化 $\phi = (\theta_{\text{fatigue}}, \lambda_{\text{KL}}, N_{\text{nrem}}, T_{\text{dream}})$。
+1. **清醒期 Wake：** 计算输入事实惊奇度 $S_t = \text{CE}(x_t)$，超过阈值时更新 90 层 DeltaNet 上的 `Fast-LoRA`，并累加认知疲劳度 $F_t = \alpha \cdot \text{norm\_sat}(\text{FastLoRA}) + \beta \cdot \text{EMA}(S_t) + \gamma \cdot \text{grad\_conflict}$。
+2. **NREM 巩固：** 当 $F_t \ge \theta_{\text{fatigue}}$ 时触发睡眠，以 `slow+fast`（`no_grad`）为教师、`slow_only` 为学生对短期缓冲池执行 KL+CE 蒸馏，配合无标签锚点 KL 正则防止遗忘，随后重置 `Fast-LoRA` 权重至 0。
+3. **REM 跨域做梦：** 在已巩固事实中基于词面重叠进行无监督配对，生成 `Step 1 (A→Bridge) → Step 2 (Bridge→B) → Question → Conclusion` 四行推理链；第一层过滤要求共享桥接词数 $\ge 2$ 且 $S_1 \cap S_2 \cap \text{shared} \neq \varnothing$ 并检查生造词，第二层进行两次独立反向忠实度校验（`≥ 4.0/5`），通过样本存入持久化梦境回放池训练 `Slow-LoRA`。
+4. **睡醒元更新：** 基于纯内部遥测（`under_consolidation`、`anchor_drift`、`dream_accept_rate`、`incomplete_cot_rate`）按带 PD 阻尼的规则更新 $\phi = (\theta_{\text{fatigue}}, \lambda_{\text{KL}}, N_{\text{nrem}}, T_{\text{dream}})$。
 
 <p align="center">
-  <img src="assets/v3_dream_filter_comparison.png" alt="v0.2 至 v0.3 梦境质量跃升对比" width="84%" />
+  <img src="assets/v3_dream_filter_comparison.png" alt="v0.2 至 v0.3 梦境过滤统计对比" width="84%" />
 </p>
 
 ---
 
-## 🚀 三步快速上手（Quick Start）
+## 快速开始
 
-### 1. 本地 30 秒启动监视器离线预览（无需 GPU）
+### 1. 本地离线查看监视器（仅需 CPU）
 
-仓库已保留全部轻量级 JSON 实验日志（`v0.1`、`v0.2`、`v0.3` 及 3-Seed 汇总数据），无需显卡与大模型权重即可本地打开完整的交互式 **AI Sleep & Meta-Homeostasis Monitor**：
+仓库 `results/` 目录已附带 v0.1–v0.3 的轻量级 JSON 指标、参数演化轨迹与梦境日志，无需 GPU 或模型权重即可本地预览：
 
 ```bash
 git clone https://github.com/szxtj/HomeoSleep-Brain.git
@@ -106,22 +96,23 @@ cd HomeoSleep-Brain
 pip install fastapi uvicorn pydantic
 uvicorn dashboard.app:app --host 127.0.0.1 --port 8090
 ```
-浏览器打开 **http://127.0.0.1:8090** 即可自由切换查看 v0.1–v0.3 疲劳曲线、$\phi_t$ 自主演化轨迹与 2-Step CoT 梦境回放。
 
-### 2. 运行 `pytest` 验证数据零泄漏与桥接过滤
+在浏览器打开 `http://127.0.0.1:8090`。
 
-自动校验 40 锚点 vs 50 Retention MCQ 零重叠、130 步突发流结构、全量 `1,225` 对跨域桥接过滤矩阵（`35/35` 真对全过、`99.92%` 负样本拦截、`A05×B01` 100% 拦死）、6 周期元内稳态闭环收敛及离线仪表盘可用性：
+### 2. 运行单元测试
+
+包含 6 项验证（40 锚点与 50 Retention MCQ 零重叠校验、130 步突发流校验、1,225 对桥接过滤矩阵审计、6 周期元内稳态闭环模拟、离线监视器健康检查及路径/隐私扫描）：
 
 ```bash
 pip install pytest httpx
 PYTHONPATH=. pytest -v
 ```
 
-### 3. 在免费 Google Colab T4 上一键复现完整实验
+### 3. 在免费 Google Colab T4 上复现
 
-直接打开 [`notebooks/HomeoSleep_Colab_T4.ipynb`](notebooks/HomeoSleep_Colab_T4.ipynb)（选择 `Runtime -> Change runtime type -> T4 GPU`）顺序运行即可。全部实验严格采用 `4-bit NF4 + torch.float16 + GradScaler(init_scale=32.0)`（严禁 `bf16`），峰值显存稳定在 **`~3.2 GB / 14.56 GB`**，并支持 `--resume` 断点续跑。
+在 Colab 中打开 [`notebooks/HomeoSleep_Colab_T4.ipynb`](notebooks/HomeoSleep_Colab_T4.ipynb)（选择 `Runtime -> Change runtime type -> T4 GPU`）。脚本使用 4-bit NF4 + `torch.float16` + `GradScaler(init_scale=32.0)`（不使用 `bf16`），峰值显存约 3.2 GB，支持 `--resume` 断点续跑。
 
-本地一键汇总多-Seed 统计与误差棒图：
+本地重新汇总 3-Seed 统计与误差棒图：
 
 ```bash
 PYTHONPATH=. python3 src/aggregate_multi_seed.py --seeds 42 137 2026
@@ -129,49 +120,33 @@ PYTHONPATH=. python3 src/aggregate_multi_seed.py --seeds 42 137 2026
 
 ---
 
-## 🔍 诚实的局限性与 v0.4 路线图
+## 局限性与后续计划（v0.4）
 
-开源科研需要同样坦诚地呈现系统边界：
-
-1. **REM 阶段仍借助外部事实文本与冻结底座生成：** 尽管终评严格遵守 100% Zero-Context 纯权重问答，但当前 REM 做梦期仍需读取已巩固的事实文本并切回 `mode="base"` 生成与校验因果链，尚未实现“完全不保存原始文本、直接从权重中做梦”。
-2. **极少数词面修饰词碰撞：** 严格 Bridge Continuity Check 已 100% 根除 `A05×B01`（`ambient`）假阳性并拦死 `99.92%`（`1,189/1,190`）负样本，但全矩阵中仍存在 1 例长尾双词碰撞（`A31×B18` 因同含 `pulse` 与 `spirals` 而通过词面检查，实为不同物理修饰词下的两种脉冲）。
-3. **合成双域基准环境：** 当前基准构造在零预训练污染的合成世界（`Vaelor-9` 行星物理现象 × `Thalassor` 生态/社会规则）上，尚未在真实动态开放域语料（如实时科研论文/新闻流）中大规模验证。
-
-### 🗺️ v0.4 升级预告
-- **True Parametric Dreaming（纯权重无文本做梦）：** 取消文本级已学事实池，直接从 `Slow-LoRA` 权重或潜空间原型中自主回忆并重组梦境；
-- **Active Foraging（主动好奇心探索）：** 让模型在清醒期主动发问、定向填补高不确定性的跨域因果缺口；
-- **复合名词短语/物理量纲级桥接校验与多跳图谱巩固：** 彻底消除词面修饰词碰撞并拓展至 3 跳以上跨域推理。
+- **REM 阶段仍依赖已巩固事实文本：** 尽管最终评测严格遵守零上下文约束，当前 REM 做梦阶段仍需从已巩固文本池中采样并在 `mode="base"` 下生成与校验推理链。v0.4 计划探索直接从 `Slow-LoRA` 权重进行无文本回忆与重组。
+- **长尾词面碰撞：** 桥接连续性检查已拦截 v0.2 中由泛化词 `ambient` 引发的误判（`A05×B01`）并过滤掉 1,189/1,190（99.92%）的非桥接对，但全矩阵中仍残留 1 例词面碰撞（`A31×B18` 同含 `pulse` 和 `spirals`，修饰词不同），后续需升级为短语或物理量纲级匹配。
+- **合成基准范围：** 当前评测基于零预训练污染的合成双域世界（`Vaelor-9` × `Thalassor`），尚未在真实时序语料上验证；后续计划引入真实动态文本流与主动好奇心查询机制。
 
 ---
 
-## 📚 相关工作与差异化定位（Related Work & Positioning）
+## 相关工作
 
-HomeoSleep-Brain 立足于互补学习系统（CLS）、线性循环状态架构与大语言模型离线记忆巩固的前沿脉络，相关代表工作包括 Google Research 提出的 *Language Models Need Sleep: Learning to Self-Modify and Consolidate Memories*（Behrouz et al., [arXiv:2606.03979](https://arxiv.org/abs/2606.03979)）与 *Do Language Models Need Sleep? Offline Recurrence for Improved Online Inference*（Lee et al., [arXiv:2605.26099](https://arxiv.org/abs/2605.26099)）等。
+本工作衔接互补学习系统（CLS）、线性循环状态架构与大语言模型离线巩固方向，同期代表研究包括 *Language Models Need Sleep: Learning to Self-Modify and Consolidate Memories*（Behrouz et al., [arXiv:2606.03979](https://arxiv.org/abs/2606.03979)）和 *Do Language Models Need Sleep? Offline Recurrence for Improved Online Inference*（Lee et al., [arXiv:2605.26099](https://arxiv.org/abs/2605.26099)）。
 
-与依赖集群算力或重头修改预训练底座的宏观方案不同，**HomeoSleep-Brain** 聚焦以下 4 项独立可复现的开源技术贡献：
-
-1. **零测试集泄漏的内感受元内稳态（Meta-Homeostatic RSI）：** 区别于固定排程或依赖外部奖励信号的离线微调，设计了纯靠内部信号（欠巩固残余、锚点漂移、梦境质量）驱动的 PD 阻尼控制器，在 3-Seed 恶劣初值压力测试下实证了四维生理参数 $\phi = (\theta_{\text{fatigue}}, \lambda_{\text{KL}}, N_{\text{nrem}}, T_{\text{dream}})$ 的自主演化与稳定自救。
-2. **Qwen3.5 原生混合架构生物功能分区（`Gated DeltaNet` vs. `MLP`）：** 通过 3 颗独立种子实证了将短期快权重 `Fast-LoRA` 专门隔离在 Qwen3.5 原生 90 层 `linear_attn`（Gated DeltaNet）上，比挂载在 MLP 上减少 `16.5%` 参数量，同时将 Direct Recall 跨种子方差压缩近一半。
-3. **严格无偏评测与防坍缩两步做梦机制：** 用 0 重叠 4-Choice MCQ 前向 Log-Likelihood 评测彻底消除生成式格式红利；构建 130 步突发流等预算基准；并通过严格桥接连续性检查（`len(shared) >= 2` 且 $S_1 \cap S_2 \cap \text{shared} \neq \varnothing$）与双次独立反向忠实度校验，将 CoT 断链率压低 11.5 倍。
-4. **消费级免费算力闭环与工程门禁：** 通过单份 4-bit 底座零拷贝 KL 蒸馏，将完整训练与评测峰值显存压至 **`~3.2 GB`**（免费 Google Colab T4 一键可跑），并附带 `pytest` 自动化门禁测试与无 GPU 离线监视器。
+本仓库的差异化实现集中在四个方面：（1）不依赖外部任务奖励与测试集，基于内部遥测自主更新四项睡眠/可塑性参数；（2）在 `Qwen3.5` 混合架构上完成 Gated DeltaNet 与 MLP 快权重的 3-Seed 层位消融；（3）零重叠四选一 MCQ Log-Likelihood 保留率评测、130 步突发流等预算基准与桥接连续性过滤的两步 CoT 做梦；（4）可在免费 15 GB Colab T4 上单卡复现（峰值显存约 3.2 GB）。
 
 ---
 
-## 📖 引用（Citation）
-
-如果本项目对你的研究或工程有所启发，欢迎引用：
+## 引用
 
 ```bibtex
 @misc{homeosleepbrain2026,
-  title  = {HomeoSleep-Brain: Zero-RAG Parametric Continual Learning via Homeostatic Autonomous Sleep, 2-Step CoT Dreaming, and Meta-Homeostatic Self-Calibration},
+  title  = {HomeoSleep-Brain: Parametric Continual Learning via Homeostatic Autonomous Sleep, 2-Step CoT Dreaming, and Meta-Homeostatic Adaptation},
   author = {Justin (szxtj)},
   year   = {2026},
   url    = {https://github.com/szxtj/HomeoSleep-Brain}
 }
 ```
 
----
+## 开源协议
 
-## 📜 开源协议
-
-本项目基于 [MIT License](LICENSE) 开源。
+本仓库中的代码与合成数据集基于 [MIT License](LICENSE) 开源。基础模型权重（`Qwen/Qwen3.5-*`）不在本仓库内分发，遵循其上游原始许可协议。
